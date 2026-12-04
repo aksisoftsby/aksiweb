@@ -1,13 +1,13 @@
 ---
 layout: page
 title: Kebijakan Privasi
-description: Kebijakan privasi aplikasi dan layanan Aksisoft Media, termasuk Crumb Trail, Kasir Stok, dan Kokoh App Bangunan.
+description: Kebijakan privasi aplikasi dan game Aksisoft Media, termasuk Crumb Trail, Kasir Stok, Kokoh App Bangunan, dan Verdant Wing.
 eyebrow: Privasi
 permalink: /privacy-policy/
 og_image: '/assets/img/og/tentang-og.jpg'
 ---
 
-Berlaku sejak: 13 Oktober 2026 — diperbarui 26 November 2026
+Berlaku sejak: 13 Oktober 2026 — diperbarui 4 Desember 2026
 
 Aksisoft Media menghormati privasi pengguna. Halaman ini menjelaskan bagaimana aplikasi dan layanan kami menangani data. Secara umum, aplikasi kami **tidak mengumpulkan data pribadi** dan menyimpan data **hanya di perangkat Anda**. Sebagian aplikasi kami sepenuhnya offline tanpa iklan; aplikasi yang menampilkan iklan dijelaskan pada bagian masing-masing di bawah ini.
 
@@ -102,6 +102,27 @@ Kasir Stok dapat bekerja sepenuhnya **offline** — data usaha Anda (produk, tra
 
 ---
 
+## Verdant Wing (id.aksisoft.verdantwing)
+
+**Ringkasan.** Verdant Wing adalah game shoot 'em up vertikal 20 stage yang dapat dimainkan **sepenuhnya offline**. Progres permainan — stage terbuka, bintang, Bio-Cells, level upgrade Bio-Forge, pilot aktif, dan tier pengulangan stage — disimpan **lokal di perangkat Anda**. Tidak ada akun, server, analitik, atau pembelian dalam aplikasi.
+
+**Data yang disimpan.** Hanya data progres game di atas yang tersimpan di perangkat. Tidak ada nama, email, nomor telepon, kontak, foto, atau lokasi yang diminta maupun disimpan.
+
+**Izin.** Aplikasi hanya memakai izin INTERNET dan ACCESS_NETWORK_STATE, semata-mata agar Google Mobile Ads SDK dapat memuat iklan. Game tetap bisa dimainkan tanpa koneksi internet.
+
+**Iklan (Google AdMob).** Aplikasi menampilkan iklan **banner adaptif** dari **Google AdMob** di layar menu (menu utama, pilih stage, Bio-Forge, pilih pilot, profil pilot, dan layar akhir). Banner berada di bagian bawah layar dan **tidak muncul saat bermain**, termasuk pada layar jeda dan hasil stage.
+
+- Untuk menayangkan iklan, Google Mobile Ads SDK dapat mengakses **ID Iklan (Advertising ID)** perangkat, informasi perangkat/aplikasi, alamat IP, serta data interaksi iklan. Data ini diproses Google sebagai penyedia layanan iklan pihak ketiga.
+- Kami **tidak** mengirim data progres atau data pribadi Anda ke AdMob atau pihak lain.
+- Anda dapat menyetel ulang atau menghapus ID Iklan di **Setelan Android → Google → Iklan**.
+- Ketentuan Google: [Kebijakan Privasi & Persyaratan](https://policies.google.com/technologies/ads) dan [Cara Google menggunakan data](https://policies.google.com/technologies/partner-sites).
+- Di wilayah EEA, Inggris, dan Swiss, persetujuan iklan ditanyakan melalui formulir persetujuan Google (UMP) saat aplikasi pertama kali dibuka. Anda dapat menolak iklan yang dipersonalisasi dan tetap memainkan seluruh isi game.
+- Kebijakan lengkap: [Kebijakan Privasi Verdant Wing](/privacy-policy-verdant-wing/).
+
+**Anak-anak.** Game ini ditujukan untuk pemain berusia 13 tahun ke atas dan tidak mengumpulkan data pribadi siapa pun, termasuk anak-anak.
+
+---
+
 ## Kebijakan Umum
 
 **Data yang kami kumpulkan.** Aplikasi Aksisoft Media pada umumnya tidak mengumpulkan data pribadi. Jika suatu aplikasi memerlukan data tertentu, hal itu akan dijelaskan pada halaman aplikasi di Google Play dan/atau di dalam aplikasi itu sendiri.
@@ -127,6 +148,8 @@ Aksisoft Media respects your privacy. Our apps generally **do not collect person
 **Bimbel Offline** is a fully **offline** tutoring-management app with **no INTERNET permission**, no server, no account, and no online login. All student, teacher, schedule, attendance, and finance data is stored locally in SQLite (`bimbel_offline.sqlite`) and the app is unlocked with a 4-digit PIN you set yourself. There are no third-party ads and no analytics. JSON backup and restore are performed locally by you, and WhatsApp buttons open WhatsApp only when you deliberately tap them. Details: [Bimbel Offline privacy policy](/privacy-policy-bimbel-offline/).
 
 **Kokoh App Bangunan** is a fully **offline** point-of-sale app for building-material stores. All business data (store profile, products, multi-unit prices, sales, purchases, receivables, stock, cash, reports) is stored **locally on your device**; there is no account, no server, and no analytics. The app is unlocked with a locally hashed PIN. Backup, PDF receipts, and delivery notes are created only when you press the export/share button, and those files stay under your control. The app shows ads served by **Google AdMob** (banner and native advanced) on browsing screens; Google acts as a third-party ad service and may use the device **Advertising ID**, device/app information, IP address, and ad-interaction data — see [Google's privacy & terms](https://policies.google.com/technologies/ads). Your business data is never sent to AdMob. Checkout, payment and receipt screens are ad-free.
+
+**Verdant Wing** is a fully **offline** 20-stage vertical shoot 'em up game. Progress (unlocked stages, stars, Bio-Cells, Bio-Forge upgrade levels, active pilot, and repeat tiers) is stored **locally on your device**; there is no account, no server, no analytics, and no in-app purchase. The game shows a **Google AdMob adaptive banner** on the menu screens (main menu, stage select, Bio-Forge shop, pilot select, pilot profile, and ending) — Google acts as a third-party ad service and may use the device **Advertising ID**, device/app information, IP address, and ad-interaction data; see [Google's privacy & terms](https://policies.google.com/technologies/ads). The banner is hidden during gameplay, pause and stage-result screens. In the EEA, UK and Switzerland a Google UMP consent form is shown on first launch. Details: [Verdant Wing privacy policy](/privacy-policy-verdant-wing/).
 ---
 
 ## Kontak
@@ -135,4 +158,4 @@ Pertanyaan tentang kebijakan ini dapat dikirim ke:
 
 - Situs: [aksisoft.web.id](https://aksisoft.web.id)
 - Kontak: [halaman kontak](/kontak/)
-- Kebijakan khusus aplikasi: [PDF Manager Tools](/privacy-policy/pdf-manager-tools/) · [Aksi File Manager](/privacy-policy-aksifile/) · [Bimbel Offline](/privacy-policy-bimbel-offline/)
+- Kebijakan khusus aplikasi: [PDF Manager Tools](/privacy-policy/pdf-manager-tools/) · [Aksi File Manager](/privacy-policy-aksifile/) · [Bimbel Offline](/privacy-policy-bimbel-offline/) · [Verdant Wing](/privacy-policy-verdant-wing/)
