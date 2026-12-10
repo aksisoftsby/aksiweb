@@ -5,6 +5,8 @@ description: Solusi digital marketing dan pembuatan website profesional untuk bi
 eyebrow: Layanan
 permalink: /layanan/
 og_image: '/assets/img/og/layanan-og.jpg'
+alt_url: "/en/services/"
+
 ---
 
 <style>

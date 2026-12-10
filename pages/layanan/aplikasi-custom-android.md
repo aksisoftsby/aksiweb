@@ -4,6 +4,8 @@ title: Jasa Pembuatan Aplikasi Custom & Android
 description: Pengembangan aplikasi custom dan Android untuk mendigitalisasi proses bisnis, melayani pelanggan, dan mengembangkan produk digital.
 permalink: /layanan/aplikasi-custom-android/
 og_image: '/assets/img/og/layanan-aplikasi-custom-android.jpg'
+alt_url: "/en/services/custom-app-android/"
+
 ---
 
 <div class="service-detail-page">

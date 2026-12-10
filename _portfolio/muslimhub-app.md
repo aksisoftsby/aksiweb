@@ -12,6 +12,8 @@ gallery:
   - /assets/img/portfolio/muslimhub-app-jadwal.webp
 order: 7
 og_image: '/assets/img/og/portfolio-muslimhub-app.jpg'
+alt_url: "/en/portfolio/muslimhub-app/"
+
 ---
 
 ## Tentang Proyek

@@ -11,6 +11,8 @@ gallery:
   - /assets/img/portfolio/devicescope-sensor.webp
 order: 6
 og_image: '/assets/img/og/portfolio-devicescope.jpg'
+alt_url: "/en/portfolio/devicescope/"
+
 ---
 
 ## Tentang Proyek

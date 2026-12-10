@@ -11,6 +11,8 @@ gallery:
   - /assets/img/portfolio/aksi-office-pdf.webp
 order: 11
 og_image: '/assets/img/og/portfolio-aksi-office.jpg'
+alt_url: "/en/portfolio/aksi-office/"
+
 ---
 
 ## Tentang Proyek

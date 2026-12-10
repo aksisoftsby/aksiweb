@@ -8,6 +8,8 @@ site_url: https://play.google.com/store/apps/details?id=id.aksisoft.kasirstok
 site_label: Google Play
 order: 5
 og_image: '/assets/img/og/portfolio-kasirstok.jpg'
+alt_url: "/en/portfolio/kasirstok/"
+
 ---
 
 ## Tentang Proyek

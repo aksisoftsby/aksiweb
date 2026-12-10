@@ -5,6 +5,8 @@ description: Koleksi proyek dan produk digital yang telah kami selesaikan untuk 
 eyebrow: Hasil Karya
 permalink: /portfolio/
 og_image: '/assets/img/og/portfolio-og.jpg'
+alt_url: "/en/portfolio/"
+
 ---
 
 {% assign sorted_portfolio = site.portfolio | sort: 'order' %}

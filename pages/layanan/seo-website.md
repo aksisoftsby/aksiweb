@@ -4,6 +4,8 @@ title: Jasa SEO Website
 description: "Jasa SEO website: audit teknis, optimasi on-page, konten, dan local SEO untuk UMKM. Laporan transparan, tanpa janji peringkat."
 permalink: /layanan/seo-website/
 og_image: '/assets/img/og/layanan-seo-website.jpg'
+alt_url: "/en/services/seo-website/"
+
 ---
 
 <div class="service-detail-page">

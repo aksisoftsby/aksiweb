@@ -4,6 +4,8 @@ title: Jasa Pembuatan Website News Dynamic
 description: Layanan pembuatan website berita dinamis dengan CMS lengkap, update konten real-time, dan fitur manajemen artikel profesional.
 permalink: /layanan/website-news-dynamic/
 og_image: '/assets/img/og/layanan-website-news-dynamic.jpg'
+alt_url: "/en/services/website-news-dynamic/"
+
 ---
 
 <div class="service-detail-page">

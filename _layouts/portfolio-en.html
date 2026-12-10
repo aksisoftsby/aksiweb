@@ -1,0 +1,84 @@
+---
+layout: default
+---
+{% comment %} English portfolio layout — mirrors portfolio.html with English copy and /en/ links. {% endcomment %}
+{% assign cat = page.category | default: '' %}
+{% case cat %}
+  {% when 'Android App' %}
+    {% assign cta_service = 'custom-app-android' %}
+    {% assign cta_label = 'Custom &amp; Android App service' %}
+    {% assign cta_title = 'Have an app idea like this? We can build it for your business.' %}
+    {% assign cta_desc = 'We develop Android and web apps from concept to Google Play release — retail POS, news portals, utilities, and internal team systems. Free consultation and cost estimate, no commitment.' %}
+  {% when 'News Website' %}
+    {% assign cta_service = 'website-news-dynamic' %}
+    {% assign cta_label = 'News &amp; Dynamic Website service' %}
+    {% assign cta_title = 'Want a news portal or blog your team can run easily?' %}
+    {% assign cta_desc = 'We build dynamic websites with a CMS that lets your team publish and manage content independently — fast, SEO-friendly, and ready to grow.' %}
+  {% when 'Company Website' %}
+    {% assign cta_service = 'website-static' %}
+    {% assign cta_label = 'Company Profile Website service' %}
+    {% assign cta_title = 'Is your business website as strong as it could be?' %}
+    {% assign cta_desc = 'We design and build professional, responsive, SEO-ready company profile websites — complete with a product catalog, WhatsApp contact, and your business integrations.' %}
+  {% when 'Online Store' %}
+    {% assign cta_service = '' %}
+    {% assign cta_label = 'Online Store development service' %}
+    {% assign cta_title = 'Ready to sell online this week?' %}
+    {% assign cta_desc = 'We build complete online stores — product catalog, cart, QRIS payment, automatic shipping rates, and promo pages. The same system we use ourselves every day.' %}
+  {% when 'Android Game' %}
+    {% assign cta_service = 'custom-app-android' %}
+    {% assign cta_label = 'Custom &amp; Android App service' %}
+    {% assign cta_title = 'Have your own game or Android app idea?' %}
+    {% assign cta_desc = 'We build Android apps from concept to Google Play release — including lightweight 2D games such as Dadu Dungeon: mechanics, assets, progression, and offline local saves without a server. Free consultation and cost estimate.' %}
+  {% when 'Catalog & Directory' %}
+    {% assign cta_service = 'custom-app-android' %}
+    {% assign cta_label = 'Custom App service' %}
+    {% assign cta_title = 'Need a catalog or directory platform like this?' %}
+    {% assign cta_desc = 'We build complete web platforms with a database, submission forms, admin moderation, and an API — from event catalogs and vendor directories to community portals. Free consultation and cost estimate, no commitment.' %}
+  {% else %}
+    {% assign cta_service = '' %}
+    {% assign cta_label = 'See all services' %}
+    {% assign cta_title = 'Have a similar project in mind?' %}
+    {% assign cta_desc = 'Tell us your goals and business challenges. We will help shape the right digital solution — from websites and apps to operational systems.' %}
+{% endcase %}
+
+<section class="page-hero">
+  <p class="eyebrow">{{ cat | default: 'Portfolio' }}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+  <div class="pf-hero-actions">
+    {% if page.site_url %}<a class="btn btn-primary" href="{{ page.site_url }}" target="_blank" rel="noopener noreferrer">{{ page.site_label | default: 'Visit' }} <span aria-hidden="true">→</span></a>{% endif %}
+    <a class="btn btn-outline" href="{{ '/en/contact/' | relative_url }}?subject={{ 'Similar project: ' | append: page.title | url_encode }}">Build a similar project</a>
+  </div>
+</section>
+
+{% if page.image %}{% assign dmain = site.data.imgdims[page.image] %}
+<figure class="pf-feature">
+  <div class="pf-feature-bar"><span></span><span></span><span></span><em>{{ page.site_label | default: page.title }}</em></div>
+  <img src="{{ page.image | relative_url }}" alt="{{ page.title }} interface preview" {% if dmain %}width="{{ dmain.w }}" height="{{ dmain.h }}"{% endif %} loading="eager" fetchpriority="high" decoding="async">
+</figure>
+{% endif %}
+
+<section class="content-wrap">
+  {{ content }}
+</section>
+
+{% if page.gallery %}
+<section class="pf-gallery">
+  <h2>Project gallery</h2>
+  <div class="pf-gallery-grid">
+    {% for g in page.gallery %}{% assign dg = site.data.imgdims[g] %}
+    <img src="{{ g | relative_url }}" alt="{{ page.title }} screenshot — image {{ forloop.index }}" {% if dg %}width="{{ dg.w }}" height="{{ dg.h }}"{% endif %} loading="lazy" decoding="async">
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="cta-section pf-cta">
+  <h2>{{ cta_title }}</h2>
+  <p>{{ cta_desc }}</p>
+  <div class="pf-cta-actions">
+    <a class="btn btn-large" href="{{ '/en/contact/' | relative_url }}?subject={{ 'Consultation: ' | append: cta_label | strip_html | url_encode }}">Free Consultation</a>
+    <a class="btn btn-wa" href="https://wa.me/6281335206389?text={{ 'Hello Aksisoft, I am interested in a project like ' | append: page.title | url_encode }}" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+  </div>
+  <a class="pf-cta-more" href="{% if cta_service != '' %}{{ '/en/services/' | append: cta_service | append: '/' | relative_url }}{% else %}{{ '/en/services/' | relative_url }}{% endif %}">{{ cta_label }} <span aria-hidden="true">→</span></a>
+</section>

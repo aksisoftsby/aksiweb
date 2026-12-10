@@ -8,6 +8,8 @@ site_url: https://editor.id/
 site_label: editor.id
 order: 1
 og_image: '/assets/img/og/portfolio-editor-id.jpg'
+alt_url: "/en/portfolio/editor-id/"
+
 ---
 
 ## Tentang Proyek

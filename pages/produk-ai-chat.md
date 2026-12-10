@@ -16,6 +16,8 @@ hero_image: /assets/img/aksisoft-hero-burgundy.webp
 hero_alt: Antarmuka percakapan kecerdasan buatan dari Aksisoft
 intro: Aksisoft AI Chat adalah asisten percakapan cerdas yang dirancang untuk langsung siap pakai tanpa hambatan pendaftaran. Mulai dari penulisan konten, riset ide, penerjemahan bahasa, hingga bantuan penulisan kode—semuanya dapat diakses secara instan tanpa limit pesan dan tanpa kewajiban login akun.
 og_image: '/assets/img/og/produk-ai-chat.jpg'
+alt_url: "/en/products/ai-chat/"
+
 ---
 
 <section class="product-section reveal-section">

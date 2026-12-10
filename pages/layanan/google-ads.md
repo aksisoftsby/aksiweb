@@ -4,6 +4,8 @@ title: Jasa Google Ads
 description: Layanan manajemen dan optimasi kampanye Google Ads profesional untuk meningkatkan traffic, leads, dan penjualan bisnis Anda.
 permalink: /layanan/google-ads/
 og_image: '/assets/img/og/layanan-google-ads.jpg'
+alt_url: "/en/services/google-ads/"
+
 ---
 
 <div class="service-detail-page">

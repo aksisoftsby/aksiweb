@@ -4,6 +4,8 @@ title: Jasa Email Marketing Profesional
 description: Layanan email marketing terpadu untuk membangun hubungan pelanggan, mengirim penawaran, dan meningkatkan penjualan berulang.
 permalink: /layanan/email-marketing/
 og_image: '/assets/img/og/layanan-email-marketing.jpg'
+alt_url: "/en/services/email-marketing/"
+
 ---
 
 <div class="service-detail-page">

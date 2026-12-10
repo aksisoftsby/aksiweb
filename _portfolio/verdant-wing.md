@@ -11,6 +11,8 @@ gallery:
   - /assets/img/portfolio/verdant-wing-pilot.webp
 order: 14
 og_image: '/assets/img/og/portfolio-verdant-wing.jpg'
+alt_url: "/en/portfolio/verdant-wing/"
+
 ---
 
 ## Tentang Proyek

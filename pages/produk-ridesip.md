@@ -18,6 +18,8 @@ hero_image: /assets/img/products/ridesip-home.webp
 hero_alt: Tampilan beranda RideSip Superapp
 intro: RideSip membantu membangun titik temu antara pengguna, merchant, promosi, dan layanan pengantaran. Antarmuka publiknya memperlihatkan pencarian layanan, katalog partner, voucher, dan jalur akses admin dalam satu ekosistem.
 og_image: '/assets/img/og/produk-ridesip.jpg'
+alt_url: "/en/products/ridesip/"
+
 ---
 
 <!-- Editorial Burgundy product page: RideSip is shown as a connected local-services operating system. -->

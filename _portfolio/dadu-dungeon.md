@@ -11,6 +11,8 @@ gallery:
   - /assets/img/portfolio/dadu-dungeon-pahlawan.webp
 order: 9
 og_image: '/assets/img/og/portfolio-dadu-dungeon.jpg'
+alt_url: "/en/portfolio/dadu-dungeon/"
+
 ---
 
 ## Tentang Proyek

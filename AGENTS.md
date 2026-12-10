@@ -204,6 +204,21 @@ Isi wajib menjual, dengan bagian: `## Tentang Proyek` → `## Fitur yang Jalan` 
 
 Kategori baru ⇒ tambah cabang `{% when '…' %}` di `_layouts/portfolio.html` (`cta_service`, `cta_label`, `cta_title`, `cta_desc`). `cta_service` kosong → tombol menunjuk `/layanan/`.
 
+**Situs Inggris (`/en/`)** — 36 halaman dengan sumber terpisah, bukan terjemahan otomatis saat build:
+
+```
+en/                  # index, services(+8 detail), portfolio, products, about, contact
+_portfolio_en/       # 15 entri  (permalink /en/portfolio/:title/, layout portfolio-en)
+_products_en/        # 7 produk  (permalink /en/products/:name/, layout product-en)
+```
+
+- `_config.yml`: `nav_en` (nav header/footer EN), `service_prices_en` (harga format `IDR …`), koleksi `portfolio_en` + `products_en`.
+- Tiap halaman EN memakai `lang: en` + `alt_url` (URL versi ID); halaman ID yang punya padanan memakai `alt_url` ke versi EN. `_includes/langswitch.html` membaca keduanya (header + footer), `_includes/seo.html` memancarkan `hreflang` en/id/x-default, `og:locale`, dan breadcrumb Inggris.
+- `_includes/header.html`, `footer.html`, `breadcrumb.html` memilih teks dari `page.lang`; jangan menambah string Indonesia baru tanpa cabang `page.lang == 'en'`.
+- Menu EN sengaja tanpa Blog / halaman kota (konten itu hanya bahasa Indonesia); tautan "Store" menuju toko eksternal.
+- Terjemahan: judul, deskripsi, isi, dan alt boleh diterjemahkan, tetapi `image`, `gallery`, `order`, `product_key`, `site_url`, `product_url`, dan path aset **harus identik** dengan versi ID agar gambar dan CTA sama.
+- Galeri video layanan EN memakai `_data/videos_en.json` (judul/kategori/deskripsi Inggris); `_data/videos.json` tetap untuk halaman ID.
+
 ---
 
 ## 8. CSS, JS, dan plugin
@@ -247,6 +262,13 @@ Bahasa Indonesia natural, tanpa hype. "Anda" untuk pembaca. Istilah teknis boleh
 
 Format entri: `YYYY-MM-DD · commit · ringkasan`. Tambah baris baru di **atas** setiap kali deploy. Riwayat penuh: `git log --date=short --pretty="%ad %h %s" source`.
 
+### 2026-12-11
+
+- **Versi bahasa Inggris `/en/` (36 halaman)**: beranda, `/en/services/` + 8 detail layanan, `/en/portfolio/` + 15 detail portofolio, `/en/products/` + 7 detail produk, `/en/about/`, dan `/en/contact/`. Sumber baru: folder `en/`, koleksi `_portfolio_en/` dan `_products_en/`, layout `portfolio-en` + `product-en`, serta `nav_en` dan `service_prices_en` di `_config.yml`.
+- **Pemilih bahasa ID / EN** di header (`.lang-switch`, tetap tampil di mobile) dan footer. Halaman ID yang punya padanan mendapat `alt_url` ke versi EN (36 halaman), `hreflang` en/id/x-default + `og:locale` per halaman; breadcrumb dan CTA mengikuti `page.lang`.
+- **Bug font menu atas diperbaiki**: `.dropdown-toggle{font:inherit}` menimpa aturan `.86rem/600` sehingga item dropdown ("Layanan", "Produk", "Toko Grosir") tampil 16px/400 sementara item lain 13,76px/600. Diganti `font-family:inherit` — kini seluruh item menu seragam 13,76px/600.
+- **Aset & label khusus EN**: `_data/videos_en.json` (12 caption galeri video), label harga `service_prices_en` (IDR), subjek formulir kontak berbahasa Inggris, judul galeri "Project gallery".
+- Build: **373 halaman** (36 di antaranya EN), 2.009 `<img>`, audit **BERSIH**.
 ### 2026-12-10
 
 - **Portofolio aplikasi Android disinkronkan dengan halaman developer Google Play** (8 aplikasi: Kokoh App Bangunan, Bimbel Offline, Aksi File Manager, Aksi Office, DeviceScope, MuslimHub, Dadu Dungeon, Verdant Wing). Tiga entri baru: `_portfolio/bimbelhub.md` (order 12), `kokoh.md` (13), `verdant-wing.md` (14, kategori **Game Android**). Isi diambil dari deskripsi resmi Play; angka unduhan tidak diklaim karena semuanya baru terbit.
@@ -309,6 +331,8 @@ Format entri: `YYYY-MM-DD · commit · ringkasan`. Tambah baris baru di **atas**
 - 29-07 → 29-05: posting blog SEO diperbarui, commit awal repo.
 
 ---
+
+- Teks EN diterjemahkan dari versi ID; bila harga, angka, atau klaim berubah, **perbarui kedua bahasa** (ID + EN) dalam commit yang sama.
 
 ## 13. Masalah yang diketahui (jangan "diperbaiki" tanpa diminta)
 

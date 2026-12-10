@@ -17,6 +17,8 @@ hero_alt: Poster MuslimHub dengan tampilan aplikasi di web dan Android
 image: /assets/img/products/muslimhub-og.webp
 intro: MuslimHub adalah portal Islam yang dapat dipakai tanpa akun dan tanpa biaya. Al-Qur'an 114 surah, mushaf digital 604 halaman, jadwal sholat 518 kota/kabupaten, kiblat, hadits, doa, adzkar, Iqro, kalender hijriah, sampai MuslimHub AI berada dalam satu alur yang ringan dipakai harian — di browser maupun sebagai aplikasi Android.
 og_image: '/assets/img/og/produk-muslimhub.jpg'
+alt_url: "/en/products/muslimhub/"
+
 ---
 
 <!-- Editorial Burgundy product page: MuslimHub is presented as a free, complete worship portal for web and Android. -->

@@ -8,6 +8,8 @@ site_url: https://surendo.co.id/
 site_label: surendo.co.id
 order: 2
 og_image: '/assets/img/og/portfolio-surendo.jpg'
+alt_url: "/en/portfolio/surendo/"
+
 ---
 
 ## Tentang Proyek

@@ -48,6 +48,12 @@ collections:
   portfolio:
     output: true
     permalink: /portfolio/:title/
+  portfolio_en:
+    output: true
+    permalink: /en/portfolio/:title/
+  products_en:
+    output: true
+    permalink: /en/products/:name/
   websites:
     output: true
     permalink: /website/:name/
@@ -125,6 +131,56 @@ nav:
   - title: Kontak
     url: /kontak/
 
+nav_en:
+  - title: Home
+    url: /en/
+  - title: Services
+    url: /en/services/
+    parent_label: All services
+    children:
+      - title: Static Website
+        url: /en/services/website-static/
+      - title: News & Dynamic Website
+        url: /en/services/website-news-dynamic/
+      - title: Website SEO
+        url: /en/services/seo-website/
+      - title: Video Content Creator
+        url: /en/services/video-editing/
+      - title: Custom & Android Apps
+        url: /en/services/custom-app-android/
+      - title: Email Marketing
+        url: /en/services/email-marketing/
+      - title: Google Ads
+        url: /en/services/google-ads/
+      - title: Social Media Ads
+        url: /en/services/social-media-ads/
+  - title: Products
+    url: /en/products/
+    parent_label: All products
+    children:
+      - title: RideSip
+        url: /en/products/ridesip/
+      - title: Aksi CRM
+        url: /en/products/aksi-crm/
+      - title: AksiSoft POS
+        url: /en/products/aksisoft-pos/
+      - title: WebSekolah + PPDB
+        url: /en/products/websekolah/
+      - title: MuslimHub
+        url: /en/products/muslimhub/
+      - title: Aksisoft AI Chat
+        url: /en/products/ai-chat/
+      - title: Aksisoft ERP
+        url: /en/products/aksisoft-erp/
+  - title: Portfolio
+    url: /en/portfolio/
+  - title: Store
+    url: https://tokogrosirbest.aksisoft.web.id/
+  - title: About
+    url: /en/about/
+  - title: Contact
+    url: /en/contact/
+
 service_prices:
   # Harga Layanan Content Creator Video (dapat diedit sewaktu-waktu di config)
   video_short: "Rp 350.000 / video"
@@ -142,6 +198,20 @@ service_prices:
   seo_setup: "Rp 3.500.000 (sekali bayar)"
   seo_starter: "Rp 2.500.000 / bulan"
   seo_growth: "Rp 5.500.000 / bulan"
+
+service_prices_en:
+  video_short: "IDR 350,000 / video"
+  video_promo: "IDR 1,250,000 / video"
+  video_company: "IDR 3,500,000 / video"
+  custom_app: "From IDR 12,000,000"
+  android_app: "From IDR 15,000,000"
+  app_advanced: "Based on scope & features"
+  email_starter: "IDR 1,500,000 (setup & first broadcast)"
+  email_growth: "IDR 3,000,000 / month"
+  email_enterprise: "IDR 6,500,000 / month"
+  seo_setup: "IDR 3,500,000 (one-time)"
+  seo_starter: "IDR 2,500,000 / month"
+  seo_growth: "IDR 5,500,000 / month"
 
 exclude:
   - README.md

@@ -5,6 +5,8 @@ description: Hubungi kami untuk konsultasi pembuatan website bisnis, landing pag
 eyebrow: Hubungi Kami
 permalink: /kontak/
 og_image: '/assets/img/og/kontak-og.jpg'
+alt_url: "/en/contact/"
+
 ---
 
 Siap membuat website untuk bisnis Anda? Kami siap membantu mewujudkan ide Anda menjadi kenyataan dengan solusi digital yang tepat.

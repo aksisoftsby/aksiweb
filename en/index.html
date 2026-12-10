@@ -1,0 +1,191 @@
+---
+layout: default
+title: "Professional Website Development Services"
+description: "Aksisoft helps businesses, communities, and individuals build fast, modern, and reliable websites, applications, and digital solutions."
+og_image: '/assets/img/og/aksisoft-og.jpg'
+permalink: /en/
+lang: en
+alt_url: "/"
+---
+
+<section class="rd-hero reveal-section" id="beranda">
+  <div class="rd-container rd-hero-inner">
+    <div>
+      <p class="rd-kicker">DIGITAL SOLUTIONS FOR THE FUTURE</p>
+      <h1>Turn Your Ideas <span class="hl">Into Real Solutions</span></h1>
+      <p class="rd-lead">Aksisoft helps businesses, communities, and individuals build websites, applications, and digital solutions that are fast, modern, and trusted.</p>
+      <div class="rd-hero-actions">
+        <a class="btn btn-primary" href="{{ '/en/contact/' | relative_url }}">Get Started <span aria-hidden="true">→</span></a>
+        <a class="btn btn-outline" href="{{ '/en/services/' | relative_url }}">View Services</a>
+      </div>
+      <ul class="rd-trust">
+        <li><i>⚡</i> Fast &amp; Responsive</li>
+        <li><i>✓</i> Secure &amp; Trusted</li>
+        <li><i>◉</i> Professional Support</li>
+      </ul>
+    </div>
+    <div class="rd-hero-media">
+      <div class="rd-browser">
+        <div class="rd-browser-bar" aria-hidden="true"><b></b><b></b><b></b></div>
+        <img src="{{ '/assets/img/aksisoft-hero-burgundy.webp' | relative_url }}" alt="Example of a modern website built by Aksisoft" width="1240" height="698" loading="eager" fetchpriority="high" decoding="async">
+      </div>
+      <div class="rd-phone">
+        <img src="{{ '/assets/img/products/ridesip-home.webp' | relative_url }}" alt="Example of a mobile app interface built by Aksisoft" width="760" height="654" loading="lazy" decoding="async">
+      </div>
+      <div class="rd-floating-chip"><b>✓</b> Technology for a better life</div>
+    </div>
+  </div>
+</section>
+
+<section class="rd-section reveal-section" id="layanan">
+  <div class="rd-container">
+    <div class="rd-heading">
+      <p class="rd-label">OUR SERVICES</p>
+      <h2>Complete Solutions for <span class="hl">Your Digital Needs</span></h2>
+      <p>We provide a range of professional services with the highest quality.</p>
+    </div>
+    <div class="rd-service-grid">
+      <article class="rd-service-card">
+        <span class="rd-service-icon" aria-hidden="true">🖥</span>
+        <h3>Professional Websites</h3>
+        <p>Modern, responsive, and SEO-friendly websites for businesses, communities, and personal use.</p>
+        <a class="rd-card-link" href="{{ '/en/services/website-static/' | relative_url }}">Learn More →</a>
+      </article>
+
+      <article class="rd-service-card">
+        <span class="rd-service-icon" aria-hidden="true">🎬</span>
+        <h3>Video Content Creation</h3>
+        <p>Video editing for Reels, promos, and company profiles to look engaging and professional.</p>
+        <a class="rd-card-link" href="{{ '/en/services/video-editing/' | relative_url }}">Learn More →</a>
+      </article>
+
+      <article class="rd-service-card">
+        <span class="rd-service-icon" aria-hidden="true">📱</span>
+        <h3>Custom &amp; Android Apps</h3>
+        <p>Custom web and Android app solutions tailored to your business workflow.</p>
+        <a class="rd-card-link" href="{{ '/en/services/custom-app-android/' | relative_url }}">Learn More →</a>
+      </article>
+
+      <article class="rd-service-card">
+        <span class="rd-service-icon" aria-hidden="true">✉</span>
+        <h3>Email Marketing</h3>
+        <p>Build customer relationships and increase repeat orders through targeted email campaigns.</p>
+        <a class="rd-card-link" href="{{ '/en/services/email-marketing/' | relative_url }}">Learn More →</a>
+      </article>
+
+      <article class="rd-service-card">
+        <span class="rd-service-icon" aria-hidden="true">⚙</span>
+        <h3>Dynamic Systems &amp; CMS</h3>
+        <p>News portals, dynamic websites, and content systems that are flexible and easy to manage.</p><a class="rd-card-link" href="{{ '/en/services/website-news-dynamic/' | relative_url }}">Learn More →</a>
+      </article>
+
+      <article class="rd-service-card">
+        <span class="rd-service-icon" aria-hidden="true">📊</span>
+        <h3>Digital Ads &amp; Marketing</h3>
+        <p>Increase reach and conversions through Google Ads and Social Media Ads.</p>
+        <a class="rd-card-link" href="{{ '/en/services/google-ads/' | relative_url }}">Learn More →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="rd-datastrip reveal-section" aria-label="Website content summary">
+  <div class="rd-container rd-datastrip-inner">
+    <div class="rd-data"><strong>{{ site.portfolio_en.size }}+</strong><span>Portfolio Projects</span></div>
+    <div class="rd-data"><strong>{{ site.websites.size }}+</strong><span>Website Templates</span></div>
+    <div class="rd-data"><strong>{{ site.products_en.size }}</strong><span>Digital Products</span></div>
+    <div class="rd-data"><strong>7</strong><span>Featured Services</span></div>
+  </div>
+</section>
+
+<section class="rd-section reveal-section" id="portofolio">
+  <div class="rd-container">
+    <div class="rd-heading">
+      <p class="rd-label">PORTFOLIO</p>
+      <h2>Various Projects, <span class="hl">One Goal</span></h2>
+      <p>We have helped various clients build the best digital solutions.</p>
+    </div>
+    <div class="rd-portfolio-head">
+      <div class="rd-filter" aria-hidden="true"><span class="on">All</span><span>Website</span><span>App</span></div>
+      <a class="rd-card-link" href="{{ '/en/portfolio/' | relative_url }}">View All Portfolio →</a>
+    </div>
+    <div class="rd-portfolio-grid">
+      {% assign sorted_portfolio = site.portfolio_en | sort: 'order' %}
+      {% for item in sorted_portfolio limit: 4 %}
+      <article class="rd-pf-card">
+        <a class="rd-pf-thumb" href="{{ item.url | relative_url }}">
+          {% if item.image %}{% assign dpf = site.data.imgdims[item.image] %}
+          <img src="{{ item.image | relative_url }}" alt="Screenshot {{ item.title }}" {% if dpf %}width="{{ dpf.w }}" height="{{ dpf.h }}"{% endif %} loading="lazy" decoding="async">
+          {% else %}
+          <span class="rd-pf-empty">{{ item.title }}</span>
+          {% endif %}
+        </a>
+        <div class="rd-pf-body">
+          <small>{{ item.category }}</small>
+          <h3><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+          <p>{{ item.description | truncate: 90 }}</p>
+        </div>
+      </article>
+      {% endfor %}
+      {% assign featured_products = site.products_en | sort: 'product_order' %}
+      {% for product in featured_products limit: 2 %}
+      <article class="rd-pf-card">
+        <a class="rd-pf-thumb" href="{{ product.url | relative_url }}">
+          {% if product.hero_image %}{% assign dpr = site.data.imgdims[product.hero_image] %}
+          <img src="{{ product.hero_image | relative_url }}" alt="Screenshot {{ product.product_name }}" {% if dpr %}width="{{ dpr.w }}" height="{{ dpr.h }}"{% endif %} loading="lazy" decoding="async">
+          {% else %}
+          <span class="rd-pf-empty">{{ product.product_name }}</span>
+          {% endif %}
+        </a>
+        <div class="rd-pf-body">
+          <small>Product</small>
+          <h3><a href="{{ product.url | relative_url }}">{{ product.product_name }}</a></h3>
+          <p>{{ product.description | truncate: 90 }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="rd-center">
+      <a class="btn btn-outline" href="{{ '/en/portfolio/' | relative_url }}">View All Portfolio →</a>
+    </div>
+  </div>
+</section>
+
+<section class="rd-section reveal-section" id="tentang" style="padding-top:0">
+  <div class="rd-container rd-split">
+    <div class="rd-split-media">
+      <img src="{{ '/assets/img/aksisoft-strategy-window.webp' | relative_url }}" alt="Aksisoft team working atmosphere" width="1200" height="1500" loading="lazy" decoding="async">
+    </div><div>
+      <p class="rd-label" style="justify-content:flex-start">WHY CHOOSE AKSISOFT?</p>
+      <h2 style="margin:14px 0 10px;font-size:clamp(1.65rem,3vw,2.4rem)">More Than Just Building Websites</h2>
+      <p style="margin:0;color:var(--color-text-muted)">We are committed to delivering the best solutions with quality, service, and real results.</p>
+      <div class="rd-why-grid">
+        <div class="rd-why"><i>◆</i><div><b>Experienced & Trusted</b><small>Fast, secure, and SEO-ready websites.</small></div></div>
+        <div class="rd-why"><i>◉</i><div><b>Professional & Responsive Team</b><small>Clear communication from the initial consultation.</small></div></div>
+        <div class="rd-why"><i>◇</i><div><b>Competitive Pricing</b><small>Tailored for SMEs to enterprises.</small></div></div>
+        <div class="rd-why"><i>▅</i><div><b>Long-Term Support</b><small>Ready to help after your website launches.</small></div></div>
+      </div>
+      <p style="margin-top:18px"><a class="rd-card-link" href="{{ '/en/about/' | relative_url }}">Get to Know Aksisoft →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="rd-cta reveal-section">
+  <div class="rd-container rd-cta-inner">
+    <div>
+      <p class="rd-cta-kicker">READY TO START YOUR PROJECT?</p>
+      <h2>Consult Your Idea Now</h2>
+      <p>With Aksisoft, turn your idea into a digital solution with real impact.</p>
+      <div class="rd-cta-actions">
+        <a class="btn btn-white" href="{{ '/en/contact/' | relative_url }}">Contact Us</a>
+        <a class="btn btn-ghostlight" href="{{ '/en/services/' | relative_url }}">View Services</a>
+      </div>
+    </div>
+    <ul class="rd-cta-list">
+      <li><b>✓</b> Free Consultation</li>
+      <li><b>✓</b> Fast Response</li>
+      <li><b>✓</b> Solutions Tailored to Your Needs</li>
+      <li><b>✓</b> Ongoing Support</li>
+    </ul>
+  </div>
+</section>

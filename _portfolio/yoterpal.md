@@ -11,6 +11,8 @@ gallery:
   - /assets/img/portfolio/yoterpal-mobile.webp
 order: 3
 og_image: '/assets/img/og/portfolio-yoterpal.jpg'
+alt_url: "/en/portfolio/yoterpal/"
+
 ---
 
 ## Tentang Proyek

@@ -16,6 +16,8 @@ hero_image: /assets/img/products/aksisoft-erp-dashboard.webp
 hero_alt: Dasbor Aksisoft ERP pada akun demo Depo Bangunan Sentosa
 intro: Aksisoft ERP ditujukan untuk usaha yang sudah punya pelanggan, gudang, dan karyawan, tetapi masih mencatat di beberapa file terpisah. Satu transaksi penjualan langsung memperbarui stok dan jurnal.
 og_image: '/assets/img/og/produk-aksisoft-erp.jpg'
+alt_url: "/en/products/aksisoft-erp/"
+
 ---
 
 <!-- Editorial Burgundy product page: Aksisoft ERP menjual satu alur data yang utuh, dengan bukti tangkapan layar dari akun demo publik. -->

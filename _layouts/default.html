@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.lang | default: 'id-ID' }}">
+<html lang="{% if page.lang == 'en' %}en{% else %}{{ site.lang | default: 'id-ID' }}{% endif %}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -38,7 +38,7 @@
 <body class="{% if page.url == '/' %}is-home{% else %}is-inner{% endif %}">
   {% include header.html %}
   <main class="{% if page.url == '/' %}home-main{% else %}site-main{% endif %}">
-    {% if page.url != '/' and page.hide_breadcrumb != true %}{% include breadcrumb.html %}{% endif %}
+    {% if page.url != '/' and page.url != '/en/' and page.hide_breadcrumb != true %}{% include breadcrumb.html %}{% endif %}
     {{ content }}
   </main>
   {% include footer.html %}

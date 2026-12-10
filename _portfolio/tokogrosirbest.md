@@ -13,6 +13,8 @@ gallery:
   - /assets/img/portfolio/tokogrosirbest-mobile.webp
 order: 0
 og_image: '/assets/img/og/portfolio-tokogrosirbest.jpg'
+alt_url: "/en/portfolio/tokogrosirbest/"
+
 ---
 
 ## Tentang Proyek

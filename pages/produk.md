@@ -4,6 +4,8 @@ title: Produk Aksisoft
 description: Rangkaian produk digital Aksisoft untuk mobilitas, operasi pelanggan, retail, pendidikan, dan pendampingan ibadah harian.
 permalink: /produk/
 og_image: '/assets/img/og/produk-og.jpg'
+alt_url: "/en/products/"
+
 ---
 
 <!-- Editorial Burgundy product index: product-led cards, specific proof, and consultation-first pricing. -->

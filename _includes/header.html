@@ -1,20 +1,38 @@
+{%- assign ui_lang = page.lang | default: 'id' -%}
+{%- if ui_lang == 'en' -%}
+  {%- assign nav_items = site.nav_en -%}
+  {%- assign home_url = '/en/' -%}
+  {%- assign nav_label = 'Main navigation' -%}
+  {%- assign cta_label = 'Contact Us' -%}
+  {%- assign cta_url = '/en/contact/' -%}
+  {%- assign brand_aria = 'Aksisoft Media — Home' -%}
+  {%- assign parent_prefix = 'All ' -%}
+{%- else -%}
+  {%- assign nav_items = site.nav -%}
+  {%- assign home_url = '/' -%}
+  {%- assign nav_label = 'Navigasi utama' -%}
+  {%- assign cta_label = 'Hubungi Kami' -%}
+  {%- assign cta_url = '/kontak/' -%}
+  {%- assign brand_aria = 'Aksisoft Media — Beranda' -%}
+  {%- assign parent_prefix = 'Semua ' -%}
+{%- endif -%}
 <header class="site-header">
   <div class="nav-wrap">
-    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Aksisoft Media — Beranda">
+    <a class="brand" href="{{ home_url | relative_url }}" aria-label="{{ brand_aria }}">
       <img src="{{ '/assets/img/aksisoft-monogram.webp' | relative_url }}" alt="Logo Aksisoft Media" width="40" height="40">
       <span class="brand-name"><strong>AKSISOFT</strong><small>IDEA · BUILD · SOLUTION</small></span>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       Menu<span class="nav-toggle-lines" aria-hidden="true"></span>
     </button>
-    <nav id="site-nav" class="site-nav" aria-label="Navigasi utama">
-      {% for item in site.nav %}
+    <nav id="site-nav" class="site-nav" aria-label="{{ nav_label }}">
+      {% for item in nav_items %}
         {% if item.children %}
           <div class="nav-item dropdown">
             <a href="{{ item.url | relative_url }}"{% if item.url contains 'http' %} target="_blank" rel="noopener noreferrer"{% endif %} class="dropdown-toggle{% if page.url == item.url %} is-active{% endif %}" aria-haspopup="true" aria-expanded="false">{{ item.title }} <span class="dropdown-arrow" aria-hidden="true">▾</span></a>
             <ul class="dropdown-menu">
               {% unless item.hide_parent %}
-              {% if item.parent_label %}{% assign plabel = item.parent_label %}{% else %}{% assign plabel = 'Semua ' | append: item.title %}{% endif %}
+              {% if item.parent_label %}{% assign plabel = item.parent_label %}{% else %}{% assign plabel = parent_prefix | append: item.title %}{% endif %}
               <li class="dropdown-parent-link"><a href="{{ item.url | relative_url }}"{% if item.url contains 'http' %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ plabel }}</a></li>
               {% endunless %}
               {% for child in item.children %}
@@ -27,6 +45,7 @@
         {% endif %}
       {% endfor %}
     </nav>
-    <a class="header-cta" href="{{ '/kontak/' | relative_url }}">Hubungi Kami <span aria-hidden="true">→</span></a>
+    {% include langswitch.html %}
+    <a class="header-cta" href="{{ cta_url | relative_url }}">{{ cta_label }} <span aria-hidden="true">→</span></a>
   </div>
 </header>

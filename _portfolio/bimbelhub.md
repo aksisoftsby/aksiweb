@@ -11,6 +11,8 @@ gallery:
   - /assets/img/portfolio/bimbelhub-jadwal.webp
 order: 12
 og_image: '/assets/img/og/portfolio-bimbelhub.jpg'
+alt_url: "/en/portfolio/bimbelhub/"
+
 ---
 
 ## Tentang Proyek

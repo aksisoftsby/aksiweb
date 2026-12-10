@@ -4,6 +4,8 @@ title: Jasa Pembuatan Website Static
 description: Layanan pembuatan website static profesional dengan performa tinggi, aman, dan SEO friendly. Cocok untuk company profile, landing page, dan portofolio.
 permalink: /layanan/website-static/
 og_image: '/assets/img/og/layanan-website-static.jpg'
+alt_url: "/en/services/website-static/"
+
 ---
 
 <div class="service-detail-page">

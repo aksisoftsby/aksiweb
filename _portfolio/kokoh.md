@@ -11,6 +11,8 @@ gallery:
   - /assets/img/portfolio/kokoh-stok.webp
 order: 13
 og_image: '/assets/img/og/portfolio-kokoh.jpg'
+alt_url: "/en/portfolio/kokoh/"
+
 ---
 
 ## Tentang Proyek

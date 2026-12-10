@@ -4,6 +4,8 @@ title: Jasa Social Media Ads
 description: Layanan manajemen iklan media sosial profesional di Facebook, Instagram, TikTok, dan LinkedIn untuk meningkatkan brand awareness dan konversi.
 permalink: /layanan/social-media-ads/
 og_image: '/assets/img/og/layanan-social-media-ads.jpg'
+alt_url: "/en/services/social-media-ads/"
+
 ---
 
 <div class="service-detail-page">

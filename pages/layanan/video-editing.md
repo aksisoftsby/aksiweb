@@ -4,6 +4,8 @@ title: Content Creator Video
 description: Layanan Content Creator Video untuk konten media sosial, promosi produk, company profile, dan kebutuhan bisnis dengan hasil profesional.
 permalink: /layanan/video-editing/
 og_image: '/assets/img/og/layanan-video-editing.jpg'
+alt_url: "/en/services/video-editing/"
+
 ---
 
 <div class="service-detail-page">

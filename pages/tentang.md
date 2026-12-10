@@ -5,6 +5,8 @@ description: Tim pembuat website yang fokus pada website ringan, modern, dan mud
 eyebrow: Tentang
 permalink: /tentang/
 og_image: '/assets/img/og/tentang-og.jpg'
+alt_url: "/en/about/"
+
 ---
 
 Kami membantu bisnis kecil, UMKM, freelancer, dan brand lokal untuk memiliki website profesional tanpa biaya server mahal.

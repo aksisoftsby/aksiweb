@@ -1,0 +1,10 @@
+{%- comment -%} Pemilih bahasa ID / EN. Pakai page.lang + page.alt_url. {%- endcomment -%}
+<div class="lang-switch" role="group" aria-label="Language / Bahasa">
+  {%- if page.lang == 'en' -%}
+    <a href="{{ page.alt_url | default: '/' | relative_url }}" hreflang="id" lang="id">ID</a>
+    <span class="is-current" aria-current="true">EN</span>
+  {%- else -%}
+    <span class="is-current" aria-current="true">ID</span>
+    <a href="{{ page.alt_url | default: '/en/' | relative_url }}" hreflang="en" lang="en">EN</a>
+  {%- endif -%}
+</div>
