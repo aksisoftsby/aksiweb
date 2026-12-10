@@ -1,16 +1,8 @@
 $ErrorActionPreference = 'Stop'
 
-# Generate the Aksisoft company profile PDF from the HTML source.
-# The script uses Microsoft Edge or Google Chrome already installed on Windows.
+# Generate both Aksisoft company profile PDFs (Indonesian and English) from their HTML sources.
 $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
-$htmlPath = Join-Path $repoRoot 'company-profile.html'
 $pdfDir = Join-Path $repoRoot 'assets\downloads'
-$pdfPath = Join-Path $pdfDir 'compro-aksisoft.pdf'
-$rootPdfPath = Join-Path $repoRoot 'compro-aksisoft.pdf'
-
-if (-not (Test-Path $htmlPath)) {
-    throw "Source HTML not found: $htmlPath"
-}
 New-Item -ItemType Directory -Force -Path $pdfDir | Out-Null
 
 $browserCandidates = @(
@@ -25,34 +17,49 @@ if (-not $browserCandidates) {
     throw 'Microsoft Edge or Google Chrome was not found. Install either browser, then run this script again.'
 }
 $browser = $browserCandidates[0]
-$htmlUri = ([System.Uri]$htmlPath).AbsoluteUri
+Write-Host "Browser : $browser"
 
-# Use the page's own A4 and print CSS. Local assets remain next to the HTML source.
-$chromeArgs = @(
-    '--headless=new',
-    '--disable-gpu',
-    '--no-first-run',
-    '--disable-extensions',
-    '--no-pdf-header-footer',
-    '--run-all-compositor-stages-before-draw',
-    '--virtual-time-budget=5000',
-    "--print-to-pdf=$pdfPath",
-    $htmlUri
+$jobs = @(
+    @{ Html = 'company-profile.html';    Name = 'compro-aksisoft.pdf' },
+    @{ Html = 'company-profile-en.html'; Name = 'compro-aksisoft-en.pdf' }
 )
 
-Write-Host "Browser : $browser"
-Write-Host "Source  : $htmlPath"
-Write-Host "Output  : $pdfPath"
-$process = Start-Process -FilePath $browser -ArgumentList $chromeArgs -Wait -PassThru -WindowStyle Hidden
+foreach ($job in $jobs) {
+    $htmlPath = Join-Path $repoRoot $job.Html
+    $pdfPath = Join-Path $pdfDir $job.Name
+    $rootPdfPath = Join-Path $repoRoot $job.Name
 
-if (-not (Test-Path $pdfPath)) {
-    throw "PDF generation failed (browser exit code: $($process.ExitCode))."
-}
-$pdf = Get-Item $pdfPath
-if ($pdf.Length -lt 100000) {
-    throw "Generated PDF looks incomplete ($($pdf.Length) bytes). Check the browser output."
+    if (-not (Test-Path $htmlPath)) {
+        throw "Source HTML not found: $htmlPath"
+    }
+
+    $htmlUri = ([System.Uri]$htmlPath).AbsoluteUri
+    $chromeArgs = @(
+        '--headless=new',
+        '--disable-gpu',
+        '--no-first-run',
+        '--disable-extensions',
+        '--no-pdf-header-footer',
+        '--run-all-compositor-stages-before-draw',
+        '--virtual-time-budget=8000',
+        "--print-to-pdf=$pdfPath",
+        $htmlUri
+    )
+
+    Write-Host "Source  : $htmlPath"
+    Write-Host "Output  : $pdfPath"
+    $process = Start-Process -FilePath $browser -ArgumentList $chromeArgs -Wait -PassThru -WindowStyle Hidden
+
+    if (-not (Test-Path $pdfPath)) {
+        throw "PDF generation failed for $($job.Html) (browser exit code: $($process.ExitCode))."
+    }
+    $pdf = Get-Item $pdfPath
+    if ($pdf.Length -lt 100000) {
+        throw "Generated PDF looks incomplete ($($pdf.Length) bytes). Check the browser output."
+    }
+
+    Copy-Item -Force $pdfPath $rootPdfPath
+    Write-Host ("PDF generated: {0} ({1:N0} bytes)" -f $job.Name, $pdf.Length)
 }
 
-Copy-Item -Force $pdfPath $rootPdfPath
-Write-Host ("PDF generated: {0:N0} bytes" -f $pdf.Length)
-Write-Host "Updated both assets\downloads\compro-aksisoft.pdf and compro-aksisoft.pdf"
+Write-Host 'Updated assets\downloads\compro-aksisoft.pdf, compro-aksisoft-en.pdf and the root copies.'

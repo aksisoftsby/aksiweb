@@ -7,6 +7,9 @@ category: Aplikasi Android
 image: /assets/img/portfolio/muslimhub-app.webp
 site_url: https://play.google.com/store/apps/details?id=id.muslimhub.app
 site_label: Google Play
+gallery:
+  - /assets/img/portfolio/muslimhub-app-quran.webp
+  - /assets/img/portfolio/muslimhub-app-jadwal.webp
 order: 7
 og_image: '/assets/img/og/portfolio-muslimhub-app.jpg'
 ---

@@ -247,6 +247,14 @@ Bahasa Indonesia natural, tanpa hype. "Anda" untuk pembaca. Istilah teknis boleh
 
 Format entri: `YYYY-MM-DD · commit · ringkasan`. Tambah baris baru di **atas** setiap kali deploy. Riwayat penuh: `git log --date=short --pretty="%ad %h %s" source`.
 
+### 2026-12-10
+
+- **Portofolio aplikasi Android disinkronkan dengan halaman developer Google Play** (8 aplikasi: Kokoh App Bangunan, Bimbel Offline, Aksi File Manager, Aksi Office, DeviceScope, MuslimHub, Dadu Dungeon, Verdant Wing). Tiga entri baru: `_portfolio/bimbelhub.md` (order 12), `kokoh.md` (13), `verdant-wing.md` (14, kategori **Game Android**). Isi diambil dari deskripsi resmi Play; angka unduhan tidak diklaim karena semuanya baru terbit.
+- **24 gambar portofolio** di `assets/img/portfolio/`: 8 cover 1200×843 (ikon + judul + strip 4 tangkapan layar) dan 16 tile galeri 1200×791, dikomposisi ulang dari ikon dan tangkapan layar resmi Play. DeviceScope dan MuslimHub kini punya galeri; lima entri aplikasi lama memakai gambar baru dengan nama file yang sama.
+- **Company profile ID & EN kini 18 halaman**: bagian "Portofolio Aplikasi" menjadi grid 4×2 delapan aplikasi dengan tangkapan layar, ditambah halaman baru "Tangkapan layar aplikasi" berisi 16 tile; halaman Showcase, Kenapa Aksisoft, dan penutup dinomori ulang 15–18. `scripts/build-compro-pdf.ps1` sekarang membangun **dua** PDF sekaligus (ID + EN).
+- **PDF diperbarui**: `compro-aksisoft.pdf` dan `compro-aksisoft-en.pdf` ±3,98 MB masing-masing (hasil cetak Edge 25 MB lalu dikecilkan dengan `scripts/compress-pdf.py`), tersalin ke root dan `assets/downloads/`.
+- Build: 337 halaman, 1.848 `<img>`, audit **BERSIH**.
+
 ### 2026-11-26
 
 - **Halaman kebijakan privasi aplikasi Bimbel Offline** (`pages/privacy-policy-bimbel-offline.md`, `permalink: /privacy-policy-bimbel-offline/`): aplikasi offline-first `id.aksisoft.bimbelhub` tanpa izin INTERNET, tanpa server/akun/login daring, data siswa/guru/jadwal/absensi/keuangan di SQLite lokal `bimbel_offline.sqlite`, PIN 4 digit, backup/restore JSON lokal, tombol WhatsApp via `url_launcher` hanya saat ditekan, tanpa iklan dan analitik. Hak pengguna, retensi/penghapusan data, dan kontak developer disertakan.

@@ -246,6 +246,9 @@ PORTFOLIO = [
     ('dadu-dungeon', 'Dadu Dungeon', 'Game RPG dadu piksel di Google Play', 'assets/img/portfolio/dadu-dungeon.webp'),
     ('aksi-file-manager', 'Aksi File Manager', 'Pengelola berkas Android', 'assets/img/portfolio/aksi-file-manager.webp'),
     ('aksi-office', 'Aksi Office', 'Office offline: Word, Excel, PDF', 'assets/img/portfolio/aksi-office.webp'),
+    ('bimbelhub', 'Bimbel Offline', 'Manajemen bimbel tanpa internet', 'assets/img/portfolio/bimbelhub.webp'),
+    ('kokoh', 'Kokoh App Bangunan', 'Kasir & stok toko material', 'assets/img/portfolio/kokoh.webp'),
+    ('verdant-wing', 'Verdant Wing', 'Game tembak vertikal 10 stage', 'assets/img/portfolio/verdant-wing.webp'),
 ]
 for slug, title, sub, src in PORTFOLIO:
     make_frame(src, f'portfolio-{slug}.jpg', 'Portfolio', title, sub)

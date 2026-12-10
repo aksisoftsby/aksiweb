@@ -6,6 +6,9 @@ category: Aplikasi Android
 image: /assets/img/portfolio/devicescope.webp
 site_url: https://play.google.com/store/apps/details?id=id.aksisoft.devicescope
 site_label: Google Play
+gallery:
+  - /assets/img/portfolio/devicescope-perangkat.webp
+  - /assets/img/portfolio/devicescope-sensor.webp
 order: 6
 og_image: '/assets/img/og/portfolio-devicescope.jpg'
 ---
