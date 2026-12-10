@@ -180,3 +180,18 @@
   .dropdown-arrow{font-size:.6rem}
   .header-cta{padding:.55rem .7rem;font-size:.68rem;flex:0 0 auto}
 }
+
+
+/* Pemilih bahasa ID / EN - header & footer */
+.lang-switch{flex:none;display:inline-flex;align-items:center;gap:2px;border:1px solid #e6d8da;border-radius:999px;padding:2px;line-height:1;font-size:.7rem;font-weight:700;letter-spacing:.04em}
+.lang-switch a,.lang-switch span{padding:4px 7px;border-radius:999px;text-decoration:none;color:#7c666b}
+.lang-switch a:hover{color:var(--color-primary)}
+.lang-switch .is-current{background:var(--color-primary);color:#fff}
+.footer-lang{margin-top:12px;display:flex;align-items:center;gap:8px;font-size:.74rem;color:#7c666b}
+.footer-lang .lang-switch{border-color:#e6d8da}
+@media (max-width:480px){.nav-wrap>.lang-switch{padding:1px}.nav-wrap>.lang-switch a,.nav-wrap>.lang-switch span{padding:3px 6px;font-size:.66rem}}
+
+@media (max-width:720px){
+  .brand-name small{display:none}
+  .brand-name strong{white-space:nowrap}
+}
