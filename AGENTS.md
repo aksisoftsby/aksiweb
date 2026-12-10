@@ -264,6 +264,7 @@ Format entri: `YYYY-MM-DD · commit · ringkasan`. Tambah baris baru di **atas**
 
 ### 2026-12-11
 
+- **Banner hero baru**: ilustrasi AI 1672×941 (Duck.ai / GPT Image 2.5, palet burgundy–krem–emas, komposisi di kiri agar tidak tertutup mockup HP) menggantikan `aksisoft-hero-burgundy.webp` di beranda ID dan EN → `assets/img/aksisoft-hero-banner.webp` (56 KB WebP). Preload LCP di `_layouts/default.html` dipindah ke berkas baru dan kini berlaku juga untuk `/en/`.
 - **Versi bahasa Inggris `/en/` (36 halaman)**: beranda, `/en/services/` + 8 detail layanan, `/en/portfolio/` + 15 detail portofolio, `/en/products/` + 7 detail produk, `/en/about/`, dan `/en/contact/`. Sumber baru: folder `en/`, koleksi `_portfolio_en/` dan `_products_en/`, layout `portfolio-en` + `product-en`, serta `nav_en` dan `service_prices_en` di `_config.yml`.
 - **Pemilih bahasa ID / EN** di header (`.lang-switch`, tetap tampil di mobile) dan footer. Halaman ID yang punya padanan mendapat `alt_url` ke versi EN (36 halaman), `hreflang` en/id/x-default + `og:locale` per halaman; breadcrumb dan CTA mengikuti `page.lang`.
 - **Bug font menu atas diperbaiki**: `.dropdown-toggle{font:inherit}` menimpa aturan `.86rem/600` sehingga item dropdown ("Layanan", "Produk", "Toko Grosir") tampil 16px/400 sementara item lain 13,76px/600. Diganti `font-family:inherit` — kini seluruh item menu seragam 13,76px/600.
