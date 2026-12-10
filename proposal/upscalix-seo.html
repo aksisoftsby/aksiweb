@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposal SEO &amp; Content Strategy — Upscalix | Aksisoft</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Proposal SEO dan content strategy untuk Upscalix oleh Aksisoft: audit 59/100, 12 klaster keyword, content planner 12 konten, dan rate card AUD/IDR.">
+<meta property="og:title" content="Proposal SEO &amp; Content Strategy — Upscalix">
+<meta property="og:description" content="Audit, arsitektur keyword, dan rencana konten 90 hari untuk pasar Australia. Disusun oleh Aksisoft.">
+<meta property="og:image" content="https://aksisoft.web.id/assets/img/og/aksisoft-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.16/index.min.css">
+<style>
+* { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; scroll-behavior: smooth; }
+body { background: #f1f5f9; }
+.proposal-page {
+  min-height: 100vh;
+  background: white;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  margin: 2rem auto;
+  max-width: 1100px;
+  position: relative;
+}
+.cover-gradient {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0ea5e9 100%);
+}
+.section-title { position: relative; padding-bottom: 0.75rem; }
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #0ea5e9, #0f172a);
+  border-radius: 2px;
+}
+.toc-item { transition: all 0.2s; border-left: 3px solid transparent; }
+.toc-item:hover { border-left-color: #0ea5e9; background: #f1f5f9; padding-left: 1rem; }
+.keyword-tag {
+  display: inline-block;
+  padding: 0.3rem 0.65rem;
+  margin: 0.2rem;
+  background: #e0f2fe;
+  color: #0369a1;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  border: 1px solid #bae6fd;
+  transition: all 0.2s;
+}
+.keyword-tag:hover { background: #0ea5e9; color: white; transform: translateY(-2px); }
+.package-card { transition: all 0.3s; border: 2px solid #e2e8f0; }
+.package-card:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+.package-featured {
+  border-color: #0ea5e9;
+  background: linear-gradient(180deg, #f0f9ff 0%, white 100%);
+}
+.timeline-item {
+  position: relative;
+  padding-left: 2rem;
+  padding-bottom: 1.75rem;
+  border-left: 3px solid #0ea5e9;
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -10px;
+  top: 0;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #0ea5e9;
+  border: 3px solid white;
+  box-shadow: 0 0 0 3px #0ea5e9;
+}
+.timeline-item:last-child { border-left-color: transparent; }
+.stat-card {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border-left: 4px solid #0ea5e9;
+}
+.wa-btn {
+  background: #25D366;
+  color: white;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+.wa-btn:hover { background: #1ebe57; transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(37, 211, 102, 0.4); }
+.wa-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100;
+  background: #25D366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+  transition: all 0.3s;
+}
+.wa-float:hover { transform: scale(1.1); }
+.score-ring {
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: conic-gradient(#0ea5e9 0 59%, #e2e8f0 59% 100%);
+  flex-shrink: 0;
+}
+.score-ring > div {
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.mono { font-family: 'Consolas', 'SFMono-Regular', monospace; font-size: 0.72rem; }
+.thin-table th, .thin-table td { padding: 0.45rem 0.6rem; }
+.avoid-break { break-inside: avoid; page-break-inside: avoid; }
+.lead { font-size: 0.95rem; line-height: 1.7; }
+@media print {
+  @page { size: A4; margin: 0; }
+  html, body { background: #fff !important; }
+  .proposal-page {
+    margin: 0 !important;
+    max-width: none !important;
+    width: auto !important;
+    box-shadow: none !important;
+    min-height: 0 !important;
+    break-after: page;
+    page-break-after: always;
+  }
+  .proposal-page:last-of-type { break-after: auto; page-break-after: auto; }
+  .page-pad { padding: 11mm 13mm !important; }
+  #ringkasan.page-pad { padding-top: 9mm !important; }
+  #ringkasan .p-5 { padding: 0.9rem !important; }
+  #ringkasan .lead { font-size: 0.88rem !important; line-height: 1.55 !important; }
+  .cover-page { padding: 0 !important; }
+  .cover-inner { height: 296mm !important; min-height: 296mm !important; padding: 16mm 15mm !important; }
+  .pt-16 { padding-top: 0 !important; }
+  .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+  .md\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+  .md\:col-span-2 { grid-column: span 2 / span 2 !important; }
+  .md\:col-span-3 { grid-column: span 3 / span 3 !important; }
+  .md\:flex-row { flex-direction: row !important; }
+  .md\:items-center { align-items: center !important; }
+  .no-print { display: none !important; }
+  .avoid-break, table, .package-card { break-inside: avoid; page-break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+  .print-tight { margin-top: 0 !important; }
+}
+</style>
+</head>
+<body class="bg-slate-100">
+
+<a href="https://wa.me/6281335206389?text=Halo%20Aksisoft%2C%20saya%20ingin%20menjadwalkan%20scoping%20call%20untuk%20proposal%20SEO%20Upscalix" target="_blank" rel="noopener noreferrer" class="wa-float no-print" title="Chat WhatsApp Aksisoft" aria-label="Chat WhatsApp Aksisoft">
+  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur shadow-sm z-50 no-print">
+  <div class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+    <div class="flex items-center gap-2">
+      <img src="../assets/img/aksisoft-monogram.webp" width="256" height="256" class="h-8 w-8" alt="Logo Aksisoft">
+      <span class="font-bold text-slate-800">Aksisoft <span class="text-slate-400 font-normal">| Proposal</span></span>
+    </div>
+    <div class="hidden md:flex gap-4 text-sm text-slate-600">
+      <a href="#ringkasan" class="hover:text-sky-600">Ringkasan</a>
+      <a href="#kondisi" class="hover:text-sky-600">Kondisi</a>
+      <a href="#strategi" class="hover:text-sky-600">Strategi</a>
+      <a href="#paket" class="hover:text-sky-600">Paket</a>
+      <a href="#timeline" class="hover:text-sky-600">Timeline</a>
+      <a href="#ketentuan" class="hover:text-sky-600">Ketentuan</a>
+    </div>
+    <a href="https://wa.me/6281335206389?text=Halo%20Aksisoft%2C%20saya%20ingin%20menjadwalkan%20scoping%20call%20untuk%20proposal%20SEO%20Upscalix" target="_blank" rel="noopener noreferrer" class="bg-emerald-500 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-emerald-600 transition flex items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448L.057 24z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</nav>
+
+<div class="pt-16">
+
+<!-- 1. COVER -->
+<section id="cover" class="proposal-page cover-page overflow-hidden">
+  <div class="cover-gradient cover-inner min-h-screen flex flex-col justify-between p-12 text-white relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-sky-400/20 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl"></div>
+
+    <div class="relative z-10">
+      <div class="flex items-center gap-3 mb-14">
+        <img src="../assets/img/aksisoft-monogram.webp" width="256" height="256" class="h-14 w-14 bg-white rounded-xl p-1.5" alt="Logo Aksisoft">
+        <div>
+          <div class="text-xs text-sky-200 tracking-widest">SEO &amp; DIGITAL GROWTH</div>
+          <div class="font-bold text-xl">Aksisoft</div>
+        </div>
+      </div>
+
+      <div class="text-xs text-sky-200 tracking-widest mb-4">PROPOSAL PENAWARAN &middot; AKS-SEO-2026-12-001</div>
+      <h1 class="text-5xl md:text-6xl font-black leading-tight mb-6">
+        Proposal SEO &amp;<br>
+        <span class="text-sky-300">Content Strategy</span><br>
+        Upscalix
+      </h1>
+      <p class="text-sky-100 text-lg max-w-2xl leading-relaxed">Audit teknis, arsitektur keyword, dan rencana konten 90 hari untuk pasar Australia.</p>
+      <div class="h-1 w-32 bg-sky-400 my-8"></div>
+      <p class="text-sky-200 text-sm max-w-2xl">Disusun berdasarkan crawl 138 URL, Google Search Console (7 Juni&ndash;6 Desember 2026), Google Ads all-time, PageSpeed Insights, dan rate card per 9 Desember 2026.</p>
+    </div>
+
+    <div class="relative z-10 grid md:grid-cols-2 gap-8">
+      <div>
+        <div class="text-xs text-sky-200 tracking-widest mb-2">DITUJUKAN KEPADA</div>
+        <div class="text-2xl font-bold mb-1">Upscalix</div>
+        <div class="text-sky-100 text-sm">upscalix.com.au<br>Klien jasa software &amp; web development, pasar Australia</div>
+      </div>
+      <div>
+        <div class="text-xs text-sky-200 tracking-widest mb-2">DISUSUN OLEH</div>
+        <div class="text-2xl font-bold mb-1">Aksisoft</div>
+        <div class="text-sky-100 text-sm">aksisoft.web.id</div>
+        <div class="mt-4 text-xs text-sky-200 tracking-widest mb-1">TANGGAL</div>
+        <div class="text-lg font-semibold">9 Desember 2026</div>
+        <div class="mt-2 text-xs text-sky-200">Berlaku hingga 8 Januari 2027 (30 hari)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. RINGKASAN EKSEKUTIF -->
+<section id="ringkasan" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Ringkasan Eksekutif</h2>
+  <p class="text-slate-500 mb-6">Empat temuan utama, tiga peluang, dan hasil yang diusulkan</p>
+
+  <div class="bg-gradient-to-r from-slate-900 to-blue-900 text-white rounded-2xl p-5 mb-4">
+    <p class="text-sky-100 lead">Kecepatan bukan masalah: PSI <strong class="text-white">95 mobile / 98 desktop</strong>. Masalahnya <strong class="text-white">relevansi</strong> &mdash; 342.210 impresi hanya menghasilkan 978 klik (CTR 0,29%) di posisi rata-rata 29, untuk query yang intent-nya tidak cocok dengan halaman yang muncul.</p>
+  </div>
+
+  <div class="text-sm font-bold text-slate-500 tracking-widest mb-3">EMPAT TEMUAN UTAMA</div>
+  <div class="grid md:grid-cols-2 gap-4 mb-4">
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <div class="flex items-start gap-3">
+        <div class="text-2xl font-black text-sky-600">01</div>
+        <div>
+          <h4 class="font-bold text-slate-800 mb-1">Skor audit 59/100</h4>
+          <p class="text-sm text-slate-600">Rentang keyakinan 54&ndash;64, kategori <em>perlu perbaikan</em>. Performance kuat, tetapi content &amp; intent (45) dan authority (45) menahan skor.</p>
+        </div>
+      </div>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <div class="flex items-start gap-3">
+        <div class="text-2xl font-black text-sky-600">02</div>
+        <div>
+          <h4 class="font-bold text-slate-800 mb-1">CTR 0,29% pada posisi 29</h4>
+          <p class="text-sm text-slate-600">978 klik dari 342.210 impresi selama 183 hari. Bukan soal volume, tetapi soal halaman yang muncul tidak menjawab query.</p>
+        </div>
+      </div>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <div class="flex items-start gap-3">
+        <div class="text-2xl font-black text-sky-600">03</div>
+        <div>
+          <h4 class="font-bold text-slate-800 mb-1">2 URL komersial 404</h4>
+          <p class="text-sm text-slate-600"><span class="mono">/it-outsourcing-company</span> dan <span class="mono">/mobile-app-development-sydney</span> ada di sitemap tetapi mati. Ditambah 23 halaman dengan lebih dari satu H1.</p>
+        </div>
+      </div>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <div class="flex items-start gap-3">
+        <div class="text-2xl font-black text-sky-600">04</div>
+        <div>
+          <h4 class="font-bold text-slate-800 mb-1">Ads membuktikan keyword-nya</h4>
+          <p class="text-sm text-slate-600">4 dari 9 konversi datang dari <em>web development company in australia</em> (CPA &plusmn;Rp0,61 jt) &mdash; dan situs belum punya halaman khusus untuk itu.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-sm font-bold text-slate-500 tracking-widest mb-3">TIGA PELUANG</div>
+  <div class="grid md:grid-cols-3 gap-4 mb-4">
+    <div class="stat-card p-5 rounded-xl">
+      <h4 class="font-bold text-slate-800 mb-1 text-sm">Halaman komersial baru</h4>
+      <p class="text-xs text-slate-600">Bangun <span class="mono">/web-development-company-australia</span> untuk keyword dengan 4 konversi Ads, lalu pindahkan landing page iklan ke sana.</p>
+    </div>
+    <div class="stat-card p-5 rounded-xl">
+      <h4 class="font-bold text-slate-800 mb-1 text-sm">Rapikan arsitektur</h4>
+      <p class="text-xs text-slate-600">Pulihkan atau 301 dua URL 404, satukan intent duplikat (3 URL IT outsourcing, 2 URL hire, 2 URL AI), satu H1 per halaman.</p>
+    </div>
+    <div class="stat-card p-5 rounded-xl">
+      <h4 class="font-bold text-slate-800 mb-1 text-sm">Konten terarah</h4>
+      <p class="text-xs text-slate-600">12 konten pertama (4 baru, 4 refresh, 4 pendukung) dengan hub-and-spoke, berhenti menambah artikel generik tanpa jalur ke halaman komersial.</p>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="bg-sky-50 border border-sky-200 rounded-xl p-5">
+      <h4 class="font-bold text-sky-900 mb-2">Hasil yang diusulkan (target, bukan garansi)</h4>
+      <ul class="text-sm text-sky-800 space-y-1">
+        <li>&bull; Posisi rata-rata situs 29 &rarr; <strong>23&ndash;27</strong> dalam 90 hari</li>
+        <li>&bull; CTR situs 0,29% &rarr; <strong>0,45&ndash;0,60%</strong></li>
+        <li>&bull; <strong>12/12</strong> URL planner terindeks</li>
+        <li>&bull; Lead organik terkualifikasi <strong>2&ndash;4/bulan</strong> pada hari ke-90</li>
+      </ul>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <h4 class="font-bold text-slate-800 mb-2">Investasi yang direkomendasikan</h4>
+      <div class="flex items-center justify-between border-b border-slate-100 pb-2 mb-2">
+        <span class="text-sm text-slate-600">Paket one-off Growth (100 jam)</span>
+        <span class="text-right"><span class="font-black text-slate-900">A$3.200</span><br><span class="text-xs text-slate-500">Rp 40.000.000</span></span>
+      </div>
+      <div class="flex items-center justify-between">
+        <span class="text-sm text-slate-600">Retainer Standard (per bulan)</span>
+        <span class="text-right"><span class="font-black text-slate-900">A$750</span><br><span class="text-xs text-slate-500">Rp 9.375.000</span></span>
+      </div>
+      <p class="text-[11px] text-slate-500 mt-2">Kurs Rp12.500/A$1 &middot; harga introductory 90 hari, minimum 3 bulan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. DAFTAR ISI -->
+<section id="daftar-isi" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Daftar Isi</h2>
+  <p class="text-slate-500 mb-8">Dua belas bagian, disusun dari temuan menuju keputusan</p>
+
+  <div class="grid md:grid-cols-3 gap-2">
+    <a href="#ringkasan" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">01</span><span class="font-medium">Ringkasan Eksekutif</span></a>
+    <a href="#kondisi" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">02</span><span class="font-medium">Kondisi Saat Ini</span></a>
+    <a href="#kondisi-bukti" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">03</span><span class="font-medium">Bukti: CTR, 404, dan Ads</span></a>
+    <a href="#strategi" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">04</span><span class="font-medium">Strategi: Tiga Pilar Kerja</span></a>
+    <a href="#keyword" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">05</span><span class="font-medium">12 Klaster Keyword &amp; Gap</span></a>
+    <a href="#planner" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">06</span><span class="font-medium">Content Planner 12 Konten</span></a>
+    <a href="#paket" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">07</span><span class="font-medium">Paket &amp; Rate Card</span></a>
+    <a href="#retainer" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">08</span><span class="font-medium">Retainer &amp; Layanan Tambahan</span></a>
+    <a href="#timeline" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">09</span><span class="font-medium">Timeline 90 Hari</span></a>
+    <a href="#kpi" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">10</span><span class="font-medium">KPI &amp; Pelaporan</span></a>
+    <a href="#ketentuan" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">11</span><span class="font-medium">Syarat &amp; Ketentuan</span></a>
+    <a href="#cta" class="toc-item flex items-center gap-3 p-2.5 rounded-lg"><span class="bg-sky-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm">12</span><span class="font-medium">Langkah Selanjutnya</span></a>
+  </div>
+
+  <div class="mt-5 bg-slate-50 border border-slate-200 rounded-xl p-5 avoid-break">
+    <h4 class="font-bold text-slate-800 mb-3">Sumber data &amp; cara membaca dokumen</h4>
+    <div class="grid md:grid-cols-2 gap-x-6 gap-y-2 text-xs text-slate-600">
+      <div><strong class="text-slate-800">Search Console:</strong> agregat harian 7 Jun&ndash;6 Des 2026 (183 hari) &mdash; bukan query &times; halaman.</div>
+      <div><strong class="text-slate-800">Google Ads:</strong> data all-time 693 keyword, 684 klik, 9 konversi.</div>
+      <div><strong class="text-slate-800">Crawl:</strong> 138 URL (78 halaman + 60 artikel), 9 Des 2026.</div>
+      <div><strong class="text-slate-800">PSI:</strong> diukur langsung, mobile &amp; desktop, 9 Des 2026.</div>
+      <div><strong class="text-slate-800">Skor 59/100:</strong> komposit berbobot, bukan angka resmi Google.</div>
+      <div><strong class="text-slate-800">Kurs:</strong> Rp12.500 per A$1 (snapshot 9 Des 2026).</div>
+    </div>
+    <p class="text-xs text-slate-500 mt-4">Angka target di dokumen ini adalah asumsi perencanaan. Tidak ada jaminan peringkat, trafik, atau jumlah lead.</p>
+  </div>
+  <div class="mt-6 pt-5 border-t border-slate-200 avoid-break">
+    <div class="grid md:grid-cols-2 gap-6 items-start">
+      <div>
+        <div class="text-[10px] tracking-widest text-slate-500 mb-1">TENTANG AKSISOFT</div>
+        <h3 class="text-xl font-bold text-slate-800 mb-2">Peran kami di proyek ini</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Aksisoft (aksisoft.web.id) mengerjakan website, aplikasi Android, dan SEO. Untuk Upscalix, peran kami adalah analisis, arsitektur keyword, dan perencanaan konten berbahasa Inggris untuk pasar Australia. Implementasi teknis tetap dijalankan tim developer klien; kami menyediakan tiket perbaikan, prioritas, dan QA.</p>
+      </div>
+      <div class="grid grid-cols-3 gap-3 text-center">
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+          <div class="text-2xl font-black text-sky-600">100</div>
+          <div class="text-[10px] text-slate-500 mt-1">jam untuk paket Growth</div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+          <div class="text-2xl font-black text-sky-600">12</div>
+          <div class="text-[10px] text-slate-500 mt-1">klaster keyword AU</div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+          <div class="text-2xl font-black text-sky-600">90</div>
+          <div class="text-[10px] text-slate-500 mt-1">hari, 3 fase kerja</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- 4. KONDISI SAAT INI -->
+<section id="kondisi" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Kondisi Saat Ini</h2>
+  <p class="text-slate-500 mb-6">Skor komposit 59/100 dan performa laboratorium</p>
+
+  <div class="flex items-center gap-6 mb-6">
+    <div class="score-ring">
+      <div>
+        <div class="text-4xl font-black text-slate-800">59</div>
+        <div class="text-[10px] text-slate-500 tracking-widest">DARI 100</div>
+      </div>
+    </div>
+    <div>
+      <div class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full mb-2">PERLU PERBAIKAN &middot; RENTANG 54&ndash;64</div>
+      <p class="text-sm text-slate-600 leading-relaxed">Performance lab sangat baik, tetapi bobot terbesar ada di content &amp; intent (30%) yang hanya bernilai 45. Skor ini mengukur kesiapan situs menghasilkan trafik komersial, bukan kecepatan satu URL.</p>
+    </div>
+  </div>
+
+  <div class="bg-white border border-slate-200 rounded-xl overflow-hidden mb-6 avoid-break">
+    <table class="w-full text-xs thin-table">
+      <thead class="bg-slate-900 text-white">
+        <tr>
+          <th class="text-left">Pilar</th>
+          <th class="text-center">Bobot</th>
+          <th class="text-center">Sub-skor</th>
+          <th class="text-left">Dasar bukti</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100">
+        <tr><td class="font-medium">Technical &amp; indexability</td><td class="text-center">20%</td><td class="text-center font-bold text-amber-600">74</td><td>135/138 status 200; 2 URL 404 di sitemap; 23 halaman multi-H1; 8 halaman &gt;500 KB</td></tr>
+        <tr><td class="font-medium">Performance / CWV</td><td class="text-center">10%</td><td class="text-center font-bold text-emerald-600">85</td><td>PSI 95/98; LCP mobile 2,9 s; TBT 10 ms; CrUX kosong</td></tr>
+        <tr><td class="font-medium">On-page &amp; arsitektur</td><td class="text-center">20%</td><td class="text-center font-bold text-amber-600">66</td><td>H1 ganda 17% halaman; URL campur; 3 URL IT outsourcing, 2 hire, 2 AI</td></tr>
+        <tr><td class="font-medium">Content &amp; intent</td><td class="text-center">30%</td><td class="text-center font-bold text-red-600">45</td><td>342.210 impresi &rarr; 978 klik (CTR 0,29%), posisi 29; &plusmn;230 artikel generik</td></tr>
+        <tr><td class="font-medium">Authority &amp; off-page</td><td class="text-center">20%</td><td class="text-center font-bold text-red-600">45</td><td>Proxy: brand demand rendah; belum ada bukti liputan media AU; backlink belum diaudit</td></tr>
+        <tr class="bg-slate-50"><td class="font-bold">Total</td><td class="text-center font-bold">100%</td><td class="text-center font-black">59</td><td class="font-medium">14,8 + 8,5 + 13,2 + 13,5 + 9,0</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-5 items-start">
+    <div class="bg-white border border-slate-200 rounded-xl p-4 avoid-break">
+      <h4 class="font-bold text-slate-800 mb-3 text-sm">PageSpeed Insights &mdash; 9 Des 2026</h4>
+      <table class="w-full text-xs thin-table">
+        <thead><tr class="border-b border-slate-200 text-slate-500"><th class="text-left">Metrik</th><th class="text-right">Mobile</th><th class="text-right">Desktop</th></tr></thead>
+        <tbody>
+          <tr class="border-b border-slate-100"><td>Performance</td><td class="text-right font-bold">95</td><td class="text-right font-bold">98</td></tr>
+          <tr class="border-b border-slate-100"><td>Accessibility</td><td class="text-right">95</td><td class="text-right">95</td></tr>
+          <tr class="border-b border-slate-100"><td>Best Practices</td><td class="text-right">100</td><td class="text-right">100</td></tr>
+          <tr class="border-b border-slate-100"><td>SEO (Lighthouse)</td><td class="text-right">92</td><td class="text-right">92</td></tr>
+          <tr class="border-b border-slate-100"><td>LCP</td><td class="text-right">2,9 s</td><td class="text-right">0,8 s</td></tr>
+          <tr class="border-b border-slate-100"><td>TBT / CLS</td><td class="text-right">10 ms / 0,004</td><td class="text-right">0 ms / 0,001</td></tr>
+          <tr><td>CrUX (lapangan)</td><td class="text-right text-slate-500" colspan="2">No Data &mdash; belum ada sampel</td></tr>
+        </tbody>
+      </table>
+      <p class="text-[11px] text-slate-500 mt-3">Skor lab tidak boleh dikutip sebagai &ldquo;cepat untuk pengguna nyata&rdquo; selama CrUX belum tersedia.</p>
+    </div>
+    <figure class="avoid-break">
+      <img src="assets/upscalix-psi-desktop.png" width="970" height="415" alt="Tangkapan layar PageSpeed Insights desktop untuk upscalix.com.au" class="w-full border border-slate-200 rounded-xl">
+      <figcaption class="text-[11px] text-slate-500 mt-2">Bukti #1 &mdash; PSI Desktop: skor 98/95/100/92 dan status data lapangan &ldquo;No Data&rdquo;.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 5. BUKTI -->
+<section id="kondisi-bukti" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Bukti: CTR, 404, dan Ads</h2>
+  <p class="text-slate-500 mb-6">Apa yang bisa dan tidak bisa disimpulkan dari data klien</p>
+
+  <div class="grid md:grid-cols-4 gap-3 mb-6">
+    <div class="bg-slate-900 text-white p-4 rounded-xl"><div class="text-2xl font-black">342.210</div><div class="text-[11px] text-slate-300 mt-1">Impresi / 183 hari</div></div>
+    <div class="bg-slate-900 text-white p-4 rounded-xl"><div class="text-2xl font-black">978</div><div class="text-[11px] text-slate-300 mt-1">Klik / 183 hari</div></div>
+    <div class="bg-sky-600 text-white p-4 rounded-xl"><div class="text-2xl font-black">0,29%</div><div class="text-[11px] text-sky-100 mt-1">CTR situs</div></div>
+    <div class="bg-sky-600 text-white p-4 rounded-xl"><div class="text-2xl font-black">29,0</div><div class="text-[11px] text-sky-100 mt-1">Posisi rata-rata</div></div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-5 mb-6">
+    <div>
+      <h4 class="font-bold text-slate-800 mb-2 text-sm">Temuan teknis yang mendesak</h4>
+      <ul class="text-sm text-slate-600 space-y-2">
+        <li class="flex gap-2"><span class="text-red-500 font-bold">!</span><div><strong>2 URL 404 di sitemap:</strong> <span class="mono">/it-outsourcing-company</span> dan <span class="mono">/mobile-app-development-sydney</span>. Keduanya halaman komersial.</div></li>
+        <li class="flex gap-2"><span class="text-red-500 font-bold">!</span><div><strong>23 halaman multi-H1:</strong> 21 halaman punya 2 H1, 1 halaman 3 H1, 1 halaman 6 H1.</div></li>
+        <li class="flex gap-2"><span class="text-amber-500 font-bold">!</span><div><strong>8 halaman &gt;500 KB</strong>, homepage 620 KB; 13 dari 111 gambar tanpa alt.</div></li>
+        <li class="flex gap-2"><span class="text-slate-400 font-bold">i</span><div><strong>Bukan thin content:</strong> median 1.580 kata, 0 meta description kosong, canonical konsisten.</div></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold text-slate-800 mb-2 text-sm">Yang membuktikan permintaan: Google Ads</h4>
+      <ul class="text-sm text-slate-600 space-y-2">
+        <li>&bull; <strong>693 keyword</strong>, 684 klik, <strong>Rp 43.845.708</strong> belanja, <strong>9 konversi</strong> all-time.</li>
+        <li>&bull; <strong>web development company in australia</strong>: 4 dari 9 konversi (44%) dengan 5,6% belanja; CPA &plusmn;Rp0,61 jt.</li>
+        <li>&bull; <strong>Rp 8,29 jt (18,9% belanja)</strong> habis di 2 keyword dengan 0 konversi.</li>
+        <li>&bull; 603 keyword tidak pernah klik; 464 tidak pernah tampil &mdash; masalah bid, match type, dan landing page.</li>
+      </ul>
+      <p class="text-[11px] text-slate-500 mt-2">CPA historis &plusmn;Rp4,87 jt &asymp; A$389 per konversi.</p>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-5 gap-5 items-start">
+    <figure class="md:col-span-3 avoid-break">
+      <img src="assets/upscalix-ads-keywords.png" width="880" height="420" alt="Tangkapan layar laporan Google Ads Upscalix: 693 keyword, belanja Rp43,8 juta, 9 konversi" class="w-full border border-slate-200 rounded-xl">
+      <figcaption class="text-[11px] text-slate-500 mt-2">Bukti #2 &mdash; Google Ads all-time: top 25 keyword berdasarkan biaya, 9 konversi.</figcaption>
+    </figure>
+    <div class="md:col-span-2 bg-amber-50 border-l-4 border-amber-400 p-5 rounded-r-xl avoid-break">
+      <h4 class="font-bold text-amber-900 mb-2 text-sm">Kesimpulan yang jujur</h4>
+      <p class="text-xs text-amber-800 leading-relaxed mb-2">Impresi besar dengan CTR sangat kecil berarti halaman muncul untuk query yang salah. Menambah artikel generik akan memperbesar masalah yang sama.</p>
+      <p class="text-xs text-amber-800 leading-relaxed">Karena posisi organik masih 29, SEO dan Ads pada keyword yang sama belum berpotensi kanibalisasi. Ads tetap jalan; SEO membangun aset jangka panjang.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. STRATEGI -->
+<section id="strategi" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Strategi: Tiga Pilar Kerja</h2>
+  <p class="text-slate-500 mb-6">Total 100 jam: 68 jam riset &amp; analisis, 32 jam produksi &amp; dokumentasi</p>
+
+  <div class="grid md:grid-cols-3 gap-4 mb-4">
+    <div class="bg-gradient-to-br from-slate-900 to-blue-900 text-white rounded-xl p-5">
+      <div class="text-xs text-sky-300 tracking-widest mb-1">PILAR A &middot; 26 JAM</div>
+      <h4 class="font-bold text-lg mb-2">Teknis &amp; arsitektur</h4>
+      <p class="text-xs text-sky-100 leading-relaxed">Pulihkan URL mati, satu H1 per halaman, kurangi bobot halaman, dan satukan intent duplikat agar crawl budget bekerja untuk halaman komersial.</p>
+    </div>
+    <div class="bg-gradient-to-br from-blue-900 to-sky-600 text-white rounded-xl p-5">
+      <div class="text-xs text-sky-200 tracking-widest mb-1">PILAR B &middot; 30 JAM</div>
+      <h4 class="font-bold text-lg mb-2">Keyword &amp; intent</h4>
+      <p class="text-xs text-sky-100 leading-relaxed">12 klaster pasar Australia, pemetaan satu keyword &rarr; satu URL &rarr; satu intent, analisis gap termasuk keyword Ads berkonversi yang belum punya halaman.</p>
+    </div>
+    <div class="bg-gradient-to-br from-sky-600 to-sky-500 text-white rounded-xl p-5">
+      <div class="text-xs text-sky-100 tracking-widest mb-1">PILAR C &middot; 28 JAM</div>
+      <h4 class="font-bold text-lg mb-2">Konten &amp; planner</h4>
+      <p class="text-xs text-sky-100 leading-relaxed">12 konten pertama (8 URL baru, 4 refresh), 4 brief prioritas, aturan hub-and-spoke, dan KPI 30/60/90 yang bisa dievaluasi.</p>
+    </div>
+  </div>
+
+  <h4 class="font-bold text-slate-800 mb-2 text-sm">Perbaikan teknis berprioritas</h4>
+  <div class="bg-white border border-slate-200 rounded-xl overflow-hidden mb-5 avoid-break">
+    <table class="w-full text-[11px] thin-table">
+      <thead class="bg-slate-100 text-slate-600">
+        <tr><th class="text-left w-6">#</th><th class="text-left">Masalah (bukti)</th><th class="text-left">Aksi konkret</th><th class="text-center w-12">Effort</th></tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100">
+        <tr><td class="font-bold">1</td><td>2 URL komersial 404 di sitemap</td><td>Pulihkan, atau 301 ke <span class="mono">/it-outsourcing</span> dan <span class="mono">/app-developers-melbourne</span> sampai halaman Sydney dibuat</td><td class="text-center">S</td></tr>
+        <tr><td class="font-bold">2</td><td>Keyword 4 konversi tanpa landing page</td><td>Buat <span class="mono">/web-development-company-australia</span>; pindahkan LP Ads ke sana</td><td class="text-center">M</td></tr>
+        <tr><td class="font-bold">3</td><td>23 halaman dengan lebih dari satu H1</td><td>Satu H1 per halaman; sub-bagian memakai H2</td><td class="text-center">S</td></tr>
+        <tr><td class="font-bold">4</td><td>Homepage 620 KB, 8 halaman &gt;500 KB, 13 gambar tanpa alt</td><td>Lazy-load, WebP, kurangi slider/JS pihak ketiga, lengkapi alt</td><td class="text-center">M</td></tr>
+        <tr><td class="font-bold">5</td><td>3 URL IT outsourcing, 2 hire, 2 AI</td><td>Satu intent = satu URL; sisanya 301 atau diferensiasi tegas</td><td class="text-center">M</td></tr>
+        <tr><td class="font-bold">6</td><td>&plusmn;230 artikel tidak menautkan halaman komersial</td><td>Hub-and-spoke: minimal 2 link ke satu halaman komersial target per artikel</td><td class="text-center">M</td></tr>
+        <tr><td class="font-bold">7</td><td>CrUX kosong, klaim CWV tak terverifikasi</td><td>Ukur median lab per template (home, solutions, industri, kota, blog) mobile + desktop</td><td class="text-center">S</td></tr>
+        <tr><td class="font-bold">8</td><td>230 artikel generik, intent mismatch</td><td>Pilih 20 artikel berimpresi tertinggi untuk refresh; sisanya merge/noindex setelah audit</td><td class="text-center">L</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="bg-sky-50 border border-sky-200 rounded-xl p-4 text-xs text-sky-800 avoid-break">
+    <strong>Prinsip:</strong> pekerjaan diukur dari input yang disepakati (jam, deliverable, SLA) dan leading indicator (indexing, impresi, CTR halaman target) &mdash; bukan dari janji posisi.
+  </div>
+</section>
+
+<!-- 7. KEYWORD -->
+<section id="keyword" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">12 Klaster Keyword &amp; Gap</h2>
+  <p class="text-slate-500 mb-4">Pasar Australia &mdash; satu keyword utama, satu URL, satu intent</p>
+
+  <div class="bg-white border border-slate-200 rounded-xl overflow-hidden mb-5 avoid-break">
+    <table class="w-full text-[10px] thin-table">
+      <thead class="bg-slate-900 text-white">
+        <tr><th class="text-left w-5">#</th><th class="text-left">Klaster</th><th class="text-left">Contoh keyword</th><th class="text-left">Intent</th><th class="text-left">URL target</th><th class="text-center w-8">Prio</th><th class="text-left w-16">Bukti</th></tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100">
+        <tr><td class="font-bold">1</td><td>Web development company AU</td><td>web development company in australia</td><td>Commercial</td><td class="mono">/web-development-company-australia (baru)</td><td class="text-center">1</td><td>4 konv Ads</td></tr>
+        <tr><td class="font-bold">2</td><td>Offshore software development</td><td>offshore software development company</td><td>Commercial</td><td class="mono">/offshore-software-development-company</td><td class="text-center">1</td><td>1 konv Ads</td></tr>
+        <tr><td class="font-bold">3</td><td>Offshore / dedicated team</td><td>dedicated development team australia</td><td>Commercial</td><td class="mono">/solutions/offshore-software-developer</td><td class="text-center">2</td><td>Hipotesis</td></tr>
+        <tr><td class="font-bold">4</td><td>IT outsourcing services</td><td>it outsourcing services australia</td><td>Commercial</td><td class="mono">/outsource-it-services</td><td class="text-center">2</td><td>2 konv Ads</td></tr>
+        <tr><td class="font-bold">5</td><td>IT outsourcing company</td><td>it outsourcing company australia</td><td>Commercial</td><td class="mono">/it-outsourcing-company (404)</td><td class="text-center">3</td><td>Hipotesis</td></tr>
+        <tr><td class="font-bold">6</td><td>IT outsourcing hub</td><td>it outsourcing cost; benefits</td><td>Info &rarr; commercial</td><td class="mono">/it-outsourcing</td><td class="text-center">3</td><td>GSC</td></tr>
+        <tr><td class="font-bold">7</td><td>Custom / bespoke software</td><td>custom software development australia</td><td>Commercial</td><td class="mono">/solutions/custom-software-development</td><td class="text-center">3</td><td>0 konv Ads</td></tr>
+        <tr><td class="font-bold">8</td><td>Offshore mobile app</td><td>offshore mobile app developer</td><td>Commercial</td><td class="mono">/solutions/offshore-mobile-app-developer</td><td class="text-center">3</td><td>0 konv Ads</td></tr>
+        <tr><td class="font-bold">9</td><td>Mobile app per kota</td><td>mobile app development sydney</td><td>Commercial lokal</td><td class="mono">/mobile-app-development-sydney (404)</td><td class="text-center">4</td><td>Hipotesis</td></tr>
+        <tr><td class="font-bold">10</td><td>AI developer</td><td>hire ai developer australia</td><td>Commercial</td><td class="mono">/ai-developer-for-hire</td><td class="text-center">2</td><td>Hipotesis</td></tr>
+        <tr><td class="font-bold">11</td><td>Hire developer</td><td>hire software developer australia</td><td>Commercial</td><td class="mono">/hire-software-developer (konsolidasi)</td><td class="text-center">2</td><td>2 URL mirip</td></tr>
+        <tr><td class="font-bold">12</td><td>Peran spesialis</td><td>python developer australia</td><td>Commercial</td><td class="mono">/python-developer-australia</td><td class="text-center">3</td><td>Long-tail</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="bg-white border border-slate-200 rounded-xl p-4 avoid-break">
+      <h4 class="font-bold text-slate-800 mb-2 text-sm">Gap yang paling mendesak</h4>
+      <ul class="text-xs text-slate-600 space-y-2">
+        <li><strong>G1 &mdash; Web development company AU.</strong> 4 dari 9 konversi, 5,6% belanja, tetapi halaman nasional belum ada; yang ada hanya <span class="mono">/website-design-kota</span> (&ldquo;design&rdquo; &ne; &ldquo;development&rdquo;). <strong>BUAT.</strong></li>
+        <li><strong>G2 &mdash; Mobile app development services.</strong> Rp5,77 jt (13,2% belanja), 0 konversi; halaman bicara &ldquo;hire offshore developer&rdquo;, bukan jasa. <strong>REFRESH.</strong></li>
+        <li><strong>G4 &mdash; Software development company.</strong> Rp2,70 jt, 1 konversi; LP belum jelas. <strong>REFRESH + geo-lock AU.</strong></li>
+        <li><strong>G5 &mdash; IT outsourcing services.</strong> Rp3,28 jt, 2 konversi; 3 URL bersaing (satu 404). <strong>SATUKAN intent.</strong></li>
+      </ul>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-xl p-4 avoid-break">
+      <h4 class="font-bold text-slate-800 mb-2 text-sm">Gap lain di backlog (7 total)</h4>
+      <div class="mb-2">
+        <span class="keyword-tag">offshore development cost australia</span><span class="keyword-tag">Indonesia vs India vs Philippines</span><span class="keyword-tag">web development cost australia</span><span class="keyword-tag">outsourcing indonesia</span>
+      </div>
+      <p class="text-xs text-slate-600">G6 dan G7 dibuat hanya setelah divalidasi Keyword Planner. G3 (refresh custom software) masuk backlog setelah 4 prioritas di kiri selesai. Tidak ada halaman baru untuk keyword mahal 0 konversi tanpa perbaikan landing page lebih dulu.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PLANNER -->
+<section id="planner" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Content Planner 12 Konten</h2>
+  <p class="text-slate-500 mb-3">14 Desember 2026 &ndash; 10 Januari 2027 &middot; 8 URL baru, 4 refresh</p>
+
+  <div class="bg-white border border-slate-200 rounded-xl overflow-hidden avoid-break">
+    <table class="w-full text-[10px] thin-table">
+      <thead class="bg-slate-900 text-white">
+        <tr><th class="text-left w-6">Mg</th><th class="text-left w-20">Tanggal</th><th class="text-left w-12">Tipe</th><th class="text-left">Judul kerja</th><th class="text-left">URL</th><th class="text-left w-16">Funnel</th></tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100">
+        <tr><td>W1</td><td>Sel 15 Des</td><td class="text-sky-700 font-bold">NEW</td><td>#1 Web Development Company in Australia: Local Management, Offshore Team</td><td class="mono">/web-development-company-australia</td><td>BOFU</td></tr>
+        <tr><td>W1</td><td>Rab 16 Des</td><td class="text-amber-700 font-bold">REFRESH</td><td>#2 Offshore software development: blok harga, onshore vs offshore, 2 case study, FAQ</td><td class="mono">/offshore-software-development-company</td><td>MOFU&ndash;BOFU</td></tr>
+        <tr><td>W1</td><td>Kam 17 Des</td><td class="text-sky-700 font-bold">NEW</td><td>#3 How Much Does Web Development Cost in Australia? (2027 AUD Guide)</td><td class="mono">/blog/web-development-cost-australia</td><td>MOFU&ndash;BOFU</td></tr>
+        <tr><td>W2</td><td>Sen 21 Des</td><td class="text-sky-700 font-bold">NEW</td><td>#4 Dedicated Development Team for Australian Businesses</td><td class="mono">/dedicated-development-team-australia</td><td>BOFU</td></tr>
+        <tr><td>W2</td><td>Sel 22 Des</td><td class="text-sky-700 font-bold">NEW</td><td>#5 Offshore vs Onshore: Cost, Risk, When Each Wins</td><td class="mono">/blog/offshore-vs-onshore-software-development-australia</td><td>MOFU&ndash;BOFU</td></tr>
+        <tr><td>W2</td><td>Rab 23 Des</td><td class="text-amber-700 font-bold">REFRESH</td><td>#6 How to Build an App in Australia: Process, Cost, Who to Hire</td><td class="mono">Artikel existing (slug via GSC)</td><td>TOFU</td></tr>
+        <tr><td>W3</td><td>Sel 29 Des</td><td class="text-amber-700 font-bold">REFRESH</td><td>#7 AI for Australian Businesses: Use Cases &amp; When to Hire</td><td class="mono">Artikel existing (slug via GSC)</td><td>TOFU</td></tr>
+        <tr><td>W3</td><td>Rab 30 Des</td><td class="text-amber-700 font-bold">REFRESH</td><td>#8 Refresh artikel generik ke-3 + CTA + link ke satu halaman komersial</td><td class="mono">Artikel existing (slug via GSC)</td><td>TOFU</td></tr>
+        <tr><td>W3</td><td>Kam 31 Des</td><td class="text-sky-700 font-bold">NEW</td><td>#9 Working With an Indonesian Dev Team From Australia</td><td class="mono">/blog/working-with-indonesian-developers-from-australia</td><td>TOFU&ndash;MOFU</td></tr>
+        <tr><td>W4</td><td>Sel 5 Jan</td><td class="text-sky-700 font-bold">NEW</td><td>#10 Offshore Software Development in Indonesia for Australian Companies</td><td class="mono">/offshore-software-development-indonesia</td><td>BOFU</td></tr>
+        <tr><td>W4</td><td>Rab 6 Jan</td><td class="text-sky-700 font-bold">NEW</td><td>#11 Outsourcing to Indonesia vs India vs Philippines vs Vietnam</td><td class="mono">/blog/outsourcing-indonesia-vs-india-philippines-vietnam</td><td>MOFU&ndash;BOFU</td></tr>
+        <tr><td>W4</td><td>Kam 7 Jan</td><td class="text-sky-700 font-bold">NEW</td><td>#12 Web Development Company in Melbourne: Local Team, Offshore Delivery</td><td class="mono">/web-development-melbourne</td><td>BOFU</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 mt-5">
+    <div class="bg-sky-50 border border-sky-200 rounded-xl p-4">
+      <h4 class="font-bold text-sky-900 mb-1 text-sm">Aturan produksi</h4>
+      <p class="text-xs text-sky-800 leading-relaxed">&plusmn;74 jam produksi + 12 jam overhead (QA, schema, link masuk, laporan) = &plusmn;86 jam/bulan. 25 Des dan 1 Jan sengaja kosong. Setiap publish wajib minimal 2 link masuk dari halaman komersial yang sudah ada pada hari yang sama. Jika kapasitas kurang, pangkas berurutan: #9 &rarr; #8 &rarr; #12.</p>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-xl p-4">
+      <h4 class="font-bold text-slate-800 mb-1 text-sm">Gate validasi sebelum produksi</h4>
+      <p class="text-xs text-slate-600 leading-relaxed">10&ndash;13 Des (&plusmn;4 jam), wajib selesai sebelum menulis: cek <span class="mono">site:upscalix.com.au</span> + crawl 78 halaman untuk memastikan tidak ada URL yang sudah menargetkan keyword sama; cek impresi 90 hari di GSC; minta rate card AUD dan 2&ndash;3 case study klien AU; pastikan event konversi GA4 aktif.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. PAKET -->
+<section id="paket" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Paket &amp; Rate Card</h2>
+  <p class="text-slate-500 mb-3">Rate <strong class="text-slate-700">introductory A$32/jam</strong> (&asymp;Rp400.000/jam) &middot; kurs Rp12.500/A$1</p>
+
+  <div class="bg-sky-50 border border-sky-200 rounded-xl p-3 mb-4 flex items-center gap-3">
+    <span class="text-xl">&#9432;</span>
+    <div class="text-xs text-sky-800"><strong>A la carte setara A$3.680.</strong> Paket Growth (A$3.200) 13% lebih murah; diskon hanya berlaku untuk scope awal. Harga belum termasuk pajak yang berlaku.</div>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="package-card bg-white rounded-2xl p-4 flex flex-col">
+      <div class="text-xs text-slate-500 tracking-widest mb-1">PAKET ONE-OFF</div>
+      <h3 class="text-2xl font-black text-slate-800">Essential</h3>
+      <div class="mt-2 mb-1"><span class="text-3xl font-black text-slate-900">A$1.900</span></div>
+      <div class="text-xs text-slate-500 mb-3">Rp 23.750.000 &middot; &plusmn;60 jam</div>
+      <ul class="space-y-1.5 text-xs text-slate-600 flex-1">
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Technical audit penuh (crawl, sitemap, schema, canonical)</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> PSI/CWV per template</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Riset 12 klaster + mapping keyword &rarr; URL</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Daftar fix berprioritas</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Laporan ringkas</li>
+      </ul>
+      <div class="border-t border-slate-200 mt-3 pt-2 text-[10px] text-slate-500">Tidak termasuk: gap Ads, analisis kompetitor, planner, presentasi.</div>
+    </div>
+
+    <div class="package-card package-featured rounded-2xl p-4 relative flex flex-col">
+      <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-sky-500 to-blue-600 text-white px-4 py-1 rounded-full text-[10px] font-bold whitespace-nowrap">&#9733; DIREKOMENDASIKAN</div>
+      <div class="text-xs text-sky-600 tracking-widest mb-1">PAKET ONE-OFF</div>
+      <h3 class="text-2xl font-black text-slate-800">Growth</h3>
+      <div class="mt-2 mb-1"><span class="text-3xl font-black text-slate-900">A$3.200</span></div>
+      <div class="text-xs text-slate-500 mb-3">Rp 40.000.000 &middot; 100 jam</div>
+      <ul class="space-y-1.5 text-xs text-slate-600 flex-1">
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Seluruh scope: audit + SEO health score 59/100</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Keyword gap + analisis kompetitor</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Memo SEO/SEM (kanibalisasi &amp; prioritas budget)</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Planner 12 konten + 3 refresh + 4 brief</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> KPI 30/60/90 + laporan + presentasi + 1 revisi</li>
+      </ul>
+      <div class="border-t border-sky-200 mt-3 pt-2 text-[10px] text-slate-500">Tidak termasuk: implementasi, penulisan artikel, link building, GA4/Ads/dashboard.</div>
+    </div>
+
+    <div class="package-card bg-white rounded-2xl p-4 flex flex-col">
+      <div class="text-xs text-slate-500 tracking-widest mb-1">PAKET ONE-OFF</div>
+      <h3 class="text-2xl font-black text-slate-800">Partner</h3>
+      <div class="mt-2 mb-1"><span class="text-3xl font-black text-slate-900">A$4.600</span></div>
+      <div class="text-xs text-slate-500 mb-3">Rp 57.500.000 &middot; &plusmn;144 jam</div>
+      <ul class="space-y-1.5 text-xs text-slate-600 flex-1">
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Semua isi Growth</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Hour bank 30 jam (90 hari)</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> QA implementasi developer</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> 3 review bulanan</li>
+        <li class="flex gap-2"><span class="text-emerald-500">&#10003;</span> Mini re-audit hari ke-90</li>
+      </ul>
+      <div class="border-t border-slate-200 mt-3 pt-2 text-[10px] text-slate-500">Tidak termasuk: implementasi langsung, produksi artikel, link building.</div>
+    </div>
+  </div>
+
+  <div class="mt-4 bg-amber-50 border-l-4 border-amber-400 p-3 rounded-r-xl avoid-break">
+    <h4 class="font-bold text-amber-900 mb-1 text-sm">Harga introductory: apa artinya dan apa risikonya</h4>
+    <p class="text-[11px] text-amber-800 leading-relaxed">A$32/jam adalah <strong>harga engagement pertama</strong>, bukan harga normal &mdash; sekitar 51% di bawah rate blended sebelumnya dan di bawah rate agensi Indonesia (A$36/jam). Berlaku 90 hari (9 Des 2026&ndash;9 Mar 2027). Setelah itu rate normal <strong>A$55/jam</strong>. Klien yang lanjut ke retainer mendapat <em>grandfathered price</em> A$32/jam selama 12 bulan. Risiko harga bawah: margin tipis, sehingga scope harus dikunci ketat, revisi dibatasi 1 putaran, dan tambahan di atas 2 jam memerlukan change request tertulis.</p>
+  </div>
+
+  <div class="bg-white border border-slate-200 rounded-xl overflow-hidden mt-4 avoid-break">
+    <table class="w-full text-[10px] thin-table">
+      <thead class="bg-slate-100 text-slate-600"><tr><th class="text-left">Deliverable a la carte (referensi)</th><th class="text-right">AUD</th><th class="text-right">IDR</th></tr></thead>
+      <tbody class="divide-y divide-slate-100">
+        <tr><td>Technical audit</td><td class="text-right">A$960</td><td class="text-right">Rp 12.000.000</td></tr>
+        <tr><td>Keyword research + mapping + gap</td><td class="text-right">A$1.100</td><td class="text-right">Rp 13.750.000</td></tr>
+        <tr><td>Content planning 1 bulan</td><td class="text-right">A$1.030</td><td class="text-right">Rp 12.875.000</td></tr>
+        <tr><td>Laporan &amp; presentasi (hanya dijual bersama)</td><td class="text-right">A$590</td><td class="text-right">Rp 7.375.000</td></tr>
+        <tr class="bg-slate-50 font-bold"><td>Total a la carte</td><td class="text-right">A$3.680</td><td class="text-right">Rp 46.000.000</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="text-[10px] text-slate-500 mt-2">Termin: 50% di muka + 50% saat presentasi final (net 7 hari). Partner: 40% / 30% / 30%. Harga introductory berlaku 90 hari sejak 9 Desember 2026.</p>
+</section>
+
+<!-- 10. RETAINER -->
+<section id="retainer" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Retainer &amp; Layanan Tambahan</h2>
+  <p class="text-slate-500 mb-4">Pendampingan bulanan setelah fondasi selesai &middot; minimum 3 bulan (Plus 6 bulan) &middot; harga introductory 12 bulan</p>
+
+  <div class="grid md:grid-cols-3 gap-4 mb-5">
+    <div class="package-card bg-white rounded-xl p-4">
+      <h4 class="font-bold text-slate-800">Lite</h4>
+      <div class="mt-2"><span class="text-2xl font-black text-slate-900">A$450</span><span class="text-xs text-slate-500">/bln</span></div>
+      <div class="text-[11px] text-slate-500 mb-3">Rp 5.625.000 &middot; &plusmn;14 jam</div>
+      <ul class="text-[11px] text-slate-600 space-y-1">
+        <li>&bull; Monitoring GSC bulanan</li>
+        <li>&bull; 1 optimasi / bulan</li>
+        <li>&bull; Laporan ringkas</li>
+        <li>&bull; Konsultasi 2 jam</li>
+      </ul>
+    </div>
+    <div class="package-card package-featured rounded-xl p-4">
+      <h4 class="font-bold text-slate-800">Standard</h4>
+      <div class="mt-2"><span class="text-2xl font-black text-slate-900">A$750</span><span class="text-xs text-slate-500">/bln</span></div>
+      <div class="text-[11px] text-slate-500 mb-3">Rp 9.375.000 &middot; &plusmn;23 jam</div>
+      <ul class="text-[11px] text-slate-600 space-y-1">
+        <li>&bull; GSC mingguan + search terms Ads</li>
+        <li>&bull; 2 optimasi / bulan</li>
+        <li>&bull; 1 laporan + call 45 menit</li>
+        <li>&bull; 1 brief + update kalender</li>
+        <li>&bull; Konsultasi 4 jam</li>
+      </ul>
+    </div>
+    <div class="package-card bg-white rounded-xl p-4">
+      <h4 class="font-bold text-slate-800">Plus</h4>
+      <div class="mt-2"><span class="text-2xl font-black text-slate-900">A$1.200</span><span class="text-xs text-slate-500">/bln</span></div>
+      <div class="text-[11px] text-slate-500 mb-3">Rp 15.000.000 &middot; &plusmn;37 jam</div>
+      <ul class="text-[11px] text-slate-600 space-y-1">
+        <li>&bull; GSC + Ads + cek incrementality</li>
+        <li>&bull; 4 optimasi + 1 refresh / bulan</li>
+        <li>&bull; Laporan + call + re-score kuartalan</li>
+        <li>&bull; 2 brief + update kalender</li>
+        <li>&bull; Konsultasi 8 jam</li>
+      </ul>
+    </div>
+  </div>
+
+  <h4 class="font-bold text-slate-800 mb-2 text-sm">Ditagih terpisah (menu upsell)</h4>
+  <div class="bg-white border border-slate-200 rounded-xl overflow-hidden avoid-break">
+    <table class="w-full text-[11px] thin-table">
+      <thead class="bg-slate-900 text-white">
+        <tr><th class="text-left">Item</th><th class="text-right">AUD</th><th class="text-right">IDR</th></tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100">
+        <tr><td>Artikel blog 1.200&ndash;1.500 kata</td><td class="text-right">A$90</td><td class="text-right">Rp 1.125.000</td></tr>
+        <tr><td>Comparison / cost guide 2.000 kata</td><td class="text-right">A$190</td><td class="text-right">Rp 2.375.000</td></tr>
+        <tr><td>Halaman komersial 1.500&ndash;2.000 kata</td><td class="text-right">A$160</td><td class="text-right">Rp 2.000.000</td></tr>
+        <tr><td>Implementasi fix teknis</td><td class="text-right">A$30/jam (min 4 jam)</td><td class="text-right">Rp 375.000/jam</td></tr>
+        <tr><td>Quick-win Pack (alt text, canonical/schema, &plusmn;20 meta)</td><td class="text-right">A$400</td><td class="text-right">Rp 5.000.000</td></tr>
+        <tr><td>Setup GA4 + conversion tracking</td><td class="text-right">A$300</td><td class="text-right">Rp 3.750.000</td></tr>
+        <tr><td>Setup Google Ads (sekali)</td><td class="text-right">A$500</td><td class="text-right">Rp 6.250.000</td></tr>
+        <tr><td>Pengelolaan Ads (fee tetap / bulan)</td><td class="text-right">A$350</td><td class="text-right">Rp 4.375.000</td></tr>
+        <tr><td>Dashboard Looker Studio (GSC + GA4 + Ads)</td><td class="text-right">A$375</td><td class="text-right">Rp 4.687.500</td></tr>
+        <tr><td>Link building / digital PR</td><td class="text-right">A$750/bln (min 3 bln)</td><td class="text-right">Rp 9.375.000/bln</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 mt-4">
+    <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-600 avoid-break">
+      <strong class="text-slate-800">Tidak termasuk retainer:</strong> produksi artikel, implementasi developer, link building, dan pengelolaan Ads. Pengelolaan Ads ditagih terpisah agar tidak menyamarkan biaya media.
+    </div>
+    <div class="bg-amber-50 border-l-4 border-amber-400 p-4 rounded-r-xl text-xs text-amber-800 avoid-break">
+      <strong class="text-amber-900">Tambahan di luar scope:</strong> tarif normal (lihat halaman Paket &amp; Rate Card), rush +25%. Pekerjaan tambahan di atas 2 jam memerlukan change request tertulis. Retainer ditagih di awal bulan, notice 30 hari.
+    </div>
+  </div>
+</section>
+
+<!-- 11. TIMELINE + KPI -->
+<section id="timeline" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Timeline 90 Hari</h2>
+  <p class="text-slate-500 mb-4">9 Desember 2026 &ndash; 9 Maret 2027 &middot; tiga fase dengan deliverable yang bisa diperiksa</p>
+
+  <div class="bg-white border border-slate-200 rounded-xl p-5 mb-5">
+    <div class="timeline-item">
+      <div class="flex justify-between items-baseline"><h4 class="font-bold text-slate-800 text-sm">Fase 1 &middot; Hari 0&ndash;30</h4><span class="text-[10px] text-sky-600 font-bold">9 DES &ndash; 7 JAN</span></div>
+      <p class="text-xs text-slate-600 mt-1">Audit teknis penuh + skor 59/100, 12 klaster keyword + mapping, gap &amp; memo SEO/SEM, 4 brief prioritas, pemulihan/301 2 URL 404, satu H1 per halaman. Kickoff dan akses GSC/GA4/Ads diverifikasi.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="flex justify-between items-baseline"><h4 class="font-bold text-slate-800 text-sm">Fase 2 &middot; Hari 31&ndash;60</h4><span class="text-[10px] text-sky-600 font-bold">8 JAN &ndash; 6 FEB</span></div>
+      <p class="text-xs text-slate-600 mt-1">Halaman <span class="mono">/web-development-company-australia</span> live + LP Ads dipindahkan, 4 konten pertama terbit dan terindeks, refresh halaman komersial, konsolidasi URL duplikat, perbaikan bobot homepage &amp; alt text.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="flex justify-between items-baseline"><h4 class="font-bold text-slate-800 text-sm">Fase 3 &middot; Hari 61&ndash;90</h4><span class="text-[10px] text-sky-600 font-bold">7 FEB &ndash; 9 MAR</span></div>
+      <p class="text-xs text-slate-600 mt-1">Sisa planner 8 konten selesai, evaluasi KPI kohort 12 URL, re-audit mini, laporan akhir + presentasi. Rekomendasi retainer dan backlog kuartal berikutnya.</p>
+    </div>
+  </div>
+
+  <h3 id="kpi" class="text-xl font-bold text-slate-800 mb-1">KPI &amp; Pelaporan</h3>
+  <p class="text-[11px] text-slate-500 mb-3">Baseline GSC 183 hari: 978 klik &asymp; 38 klik/minggu (rentang 29&ndash;55), CTR 0,29%, posisi 29,0. <strong class="text-slate-700">Semua angka adalah target perencanaan, bukan garansi.</strong></p>
+
+  <div class="bg-white border border-slate-200 rounded-xl overflow-hidden avoid-break">
+    <table class="w-full text-[10px] thin-table">
+      <thead class="bg-slate-900 text-white">
+        <tr><th class="text-left">Metrik</th><th class="text-center">Baseline</th><th class="text-center">30 hari</th><th class="text-center">60 hari</th><th class="text-center">90 hari</th></tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100">
+        <tr><td>URL planner terindeks (dari 12)</td><td class="text-center">0 dari 8 URL baru</td><td class="text-center">min 10</td><td class="text-center">12</td><td class="text-center">12</td></tr>
+        <tr><td>Posisi 10 keyword inti (google.com.au)</td><td class="text-center">diukur 14 Des</td><td class="text-center">&ge;6 top 50</td><td class="text-center">&ge;4 top 30</td><td class="text-center">&ge;3 top 20</td></tr>
+        <tr><td>Impresi kohort 12 URL / minggu</td><td class="text-center">diukur 14 Des</td><td class="text-center">200&ndash;600</td><td class="text-center">800&ndash;2.000</td><td class="text-center">2.000&ndash;4.000</td></tr>
+        <tr><td>Klik kohort / minggu</td><td class="text-center">diukur 14 Des</td><td class="text-center">2&ndash;8</td><td class="text-center">10&ndash;25</td><td class="text-center">25&ndash;50</td></tr>
+        <tr><td>Klik total situs / minggu</td><td class="text-center">38</td><td class="text-center">35&ndash;55</td><td class="text-center">50&ndash;70</td><td class="text-center">65&ndash;90</td></tr>
+        <tr><td>CTR situs</td><td class="text-center">0,29%</td><td class="text-center">0,29&ndash;0,35%</td><td class="text-center">0,35&ndash;0,45%</td><td class="text-center">0,45&ndash;0,60%</td></tr>
+        <tr><td>Posisi rata-rata situs</td><td class="text-center">29,0</td><td class="text-center">28&ndash;31</td><td class="text-center">26&ndash;29</td><td class="text-center">23&ndash;27</td></tr>
+        <tr><td>Lead organik terkualifikasi / bulan</td><td class="text-center">diukur 14 Des</td><td class="text-center">tracking 100%; 0&ndash;1</td><td class="text-center">1&ndash;2</td><td class="text-center">2&ndash;4</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 mt-4">
+    <div class="bg-amber-50 border-l-4 border-amber-400 p-4 rounded-r-xl text-xs text-amber-800 avoid-break">
+      <strong class="text-amber-900">Catatan jujur:</strong> URL baru biasanya masuk di posisi 40&ndash;80, sehingga posisi rata-rata situs bisa memburuk dulu. Metrik utama adalah kohort 12 URL, bukan rata-rata situs.
+    </div>
+    <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl text-xs text-slate-600 avoid-break">
+      <strong class="text-slate-800">Rutinitas Senin (&plusmn;45 menit):</strong> ekspor GSC kohort 7 hari, cek rank tracker 10 keyword, status indexing, lead GA4/CRM, dan search terms Ads untuk kandidat konten berikutnya.
+    </div>
+  </div>
+</section>
+
+<!-- 12. SYARAT + CTA -->
+<section id="ketentuan" class="proposal-page page-pad p-12">
+  <h2 class="text-3xl font-bold text-slate-800 mb-2 section-title">Syarat &amp; Ketentuan</h2>
+  <p class="text-slate-500 mb-5">Dasar kerja sama, batas scope, dan hal yang tidak dijanjikan</p>
+
+  <div class="grid md:grid-cols-2 gap-x-6 gap-y-4 mb-5">
+    <div>
+      <h4 class="font-bold text-slate-800 text-sm mb-1">1. Termin pembayaran</h4>
+      <p class="text-xs text-slate-600">Essential/Growth: 50% di muka, 50% saat presentasi final (net 7 hari). Partner: 40% / 30% / 30%. Retainer ditagih di awal bulan. Invoice dalam AUD, <em>excl. applicable taxes</em>.</p>
+    </div>
+    <div>
+      <h4 class="font-bold text-slate-800 text-sm mb-1">2. Revisi</h4>
+      <p class="text-xs text-slate-600">Satu putaran revisi per deliverable, dikirim dalam 7 hari kerja setelah presentasi. Revisi tambahan dihitung A$55/jam (tarif normal).</p>
+    </div>
+    <div>
+      <h4 class="font-bold text-slate-800 text-sm mb-1">3. Scope di luar paket</h4>
+      <p class="text-xs text-slate-600">Implementasi developer, penulisan artikel, link building, setup/pengelolaan Ads, dan dashboard ditagih terpisah sesuai menu. Pekerjaan tambahan di atas 2 jam memerlukan change request tertulis.</p>
+    </div>
+    <div>
+      <h4 class="font-bold text-slate-800 text-sm mb-1">4. Kepemilikan aset</h4>
+      <p class="text-xs text-slate-600">Setelah invoice lunas, klien memiliki seluruh deliverable (dokumen audit, peta keyword, planner, brief). Akses GSC, GA4, dan Google Ads tetap di akun klien; Aksisoft hanya diberi akses selama kontrak.</p>
+    </div>
+    <div>
+      <h4 class="font-bold text-slate-800 text-sm mb-1">5. Kerahasiaan</h4>
+      <p class="text-xs text-slate-600">Data GSC, Ads, CRM, dan case study tidak dipublikasikan tanpa persetujuan tertulis. Materi pihak ketiga dipakai sebagai data, bukan instruksi.</p>
+    </div>
+    <div>
+      <h4 class="font-bold text-slate-800 text-sm mb-1">6. Batas tanggung jawab</h4>
+      <p class="text-xs text-slate-600">Klien bertanggung jawab atas akses, persetujuan konten, dan kebenaran data yang diberikan. Keterlambatan balasan atau akses tidak dihitung sebagai jam kerja.</p>
+    </div>
+  </div>
+
+  <div class="bg-red-50 border border-red-200 rounded-xl p-5 mb-5 avoid-break">
+    <h4 class="font-bold text-red-900 mb-2">Yang tidak dijanjikan</h4>
+    <div class="grid md:grid-cols-2 gap-x-6 gap-y-1 text-xs text-red-800">
+      <div>&times; Peringkat atau posisi tertentu di Google</div>
+      <div>&times; &ldquo;Halaman 1 dalam X bulan&rdquo;</div>
+      <div>&times; Jumlah klik, trafik, lead, atau konversi</div>
+      <div>&times; Kemunculan di AI Overviews</div>
+      <div>&times; Jumlah backlink tertentu</div>
+      <div>&times; Peningkatan pendapatan yang terukur</div>
+    </div>
+    <p class="text-[11px] text-red-700 mt-2">Yang dijanjikan adalah input: jam kerja, deliverable, dan SLA pelaporan. Hasil diukur sebagai leading indicator dengan asumsi yang ditulis terbuka.</p>
+  </div>
+
+  <div id="cta" class="cover-gradient text-white rounded-2xl p-6 relative overflow-hidden avoid-break">
+    <div class="absolute top-0 right-0 w-64 h-64 bg-sky-400/20 rounded-full blur-2xl"></div>
+    <div class="relative z-10 flex flex-col md:flex-row md:items-center gap-5 justify-between">
+      <div>
+        <div class="text-[10px] text-sky-200 tracking-widest mb-1">LANGKAH SELANJUTNYA</div>
+        <h3 class="text-2xl font-black mb-2">Jadwalkan scoping call 30 menit</h3>
+        <p class="text-xs text-sky-100 max-w-xl">Kami akan memetakan prioritas 90 hari, memvalidasi akses data, dan memilih paket yang paling masuk akal untuk Upscalix &mdash; tanpa kewajiban kontrak pada tahap ini.</p>
+      </div>
+      <div class="flex flex-col gap-2 min-w-[252px]">
+        <a href="https://wa.me/6281335206389?text=Halo%20Aksisoft%2C%20saya%20ingin%20menjadwalkan%20scoping%20call%2030%20menit%20untuk%20proposal%20SEO%20Upscalix" target="_blank" rel="noopener noreferrer" class="wa-btn px-4 py-2.5 rounded-lg text-[12px] whitespace-nowrap">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448L.057 24z"/></svg>
+          WhatsApp +62 813-3520-6389
+        </a>
+        <a href="mailto:aksisoftsby@gmail.com?subject=Scoping%20call%20SEO%20Upscalix%20(AKS-SEO-2026-12-001)" class="bg-white/10 border border-white/30 hover:bg-white/20 transition text-center px-5 py-2.5 rounded-lg text-sm font-medium">aksisoftsby@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="flex items-center justify-between mt-6 pt-4 border-t border-slate-200 text-[11px] text-slate-500">
+    <div>Aksisoft &middot; aksisoft.web.id &middot; Surabaya, Indonesia</div>
+    <div>AKS-SEO-2026-12-001 &middot; berlaku hingga 8 Januari 2027</div>
+  </div>
+</section>
+
+</div>
+
+<footer class="bg-slate-900 text-white py-6 no-print">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <div class="flex items-center justify-center gap-3 mb-3">
+      <img src="../assets/img/aksisoft-monogram.webp" width="256" height="256" class="h-9 w-9 bg-white rounded-lg p-1" alt="Logo Aksisoft">
+      <span class="font-bold text-lg">Aksisoft</span>
+    </div>
+    <p class="text-slate-400 text-sm">&copy; 2026 Aksisoft. Proposal SEO &amp; Content Strategy untuk Upscalix.</p>
+    <p class="text-slate-500 text-xs mt-1">aksisoft.web.id &middot; Dokumen ini tidak menjamin peringkat, trafik, atau jumlah lead.</p>
+  </div>
+</footer>
+
+</body>
+</html>
