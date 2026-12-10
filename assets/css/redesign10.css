@@ -195,3 +195,9 @@
   .brand-name small{display:none}
   .brand-name strong{white-space:nowrap}
 }
+
+/* Submenu: ukuran & bobot huruf sama dengan item menu utama */
+.site-nav .dropdown-menu a{font-size:.86rem;font-weight:600}
+@media (min-width:841px) and (max-width:1200px){.site-nav .dropdown-menu a{font-size:.8rem}}
+@media (min-width:841px) and (max-width:980px){.site-nav .dropdown-menu a{font-size:.76rem}}
+@media (min-width:841px) and (max-width:920px){.site-nav .dropdown-menu a{font-size:.7rem}}
