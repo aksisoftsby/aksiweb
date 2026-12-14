@@ -224,6 +224,7 @@ service_prices_en:
 exclude:
   - README.md
   - AGENTS.md
+  - INTERNATIONAL-TODO.md
   - DEPLOY-PAGES.md
   - GENERATOR-README.md
   - website-redesign.md
