@@ -37,6 +37,9 @@ case-kokoh:
 case-muslimhub-app:
   id: "/portfolio/muslimhub-app/"
   en: "/en/portfolio/muslimhub-app/"
+case-casto-calypso:
+  id: "/portfolio/casto-calypso/"
+  en: "/en/portfolio/casto-calypso/"
 case-surendo:
   id: "/portfolio/surendo/"
   en: "/en/portfolio/surendo/"
