@@ -33,7 +33,7 @@ There is no contact form on this page. A form with six fields tends to produce s
         <tr><th scope="col">Line</th><th scope="col">What it decides</th></tr>
       </thead>
       <tbody>
-        <tr><th scope="row">Country / time zone</th><td>The shared hours for calls and reviews. See <a href="{{ '/en/australia/' | relative_url }}">Australia</a> or <a href="{{ '/en/singapore/' | relative_url }}">Singapore</a>.</td></tr>
+        <tr><th scope="row">Country / time zone</th><td>The shared hours for calls and reviews. See <a href="{{ '/en/australia/' | relative_url }}">Australia</a>, <a href="{{ '/en/singapore/' | relative_url }}">Singapore</a>, the <a href="{{ '/en/united-kingdom/' | relative_url }}">UK</a>, the <a href="{{ '/en/united-states/' | relative_url }}">US</a> or <a href="{{ '/en/europe/' | relative_url }}">Europe</a>.</td></tr>
         <tr><th scope="row">Service needed</th><td>A website, a custom system and an Android app are different tracks with different starting prices.</td></tr>
         <tr><th scope="row">Budget range</th><td>Whether to propose a landing page, a full build or a phased first release.</td></tr>
         <tr><th scope="row">Timeline</th><td>A hard date changes scope; "as soon as possible" does not.</td></tr>
@@ -48,6 +48,7 @@ There is no contact form on this page. A form with six fields tends to produce s
 1. You get a reply with the questions that actually change the estimate.
 2. We return a written scope: inclusions, exclusions, price and delivery window.
 3. Work starts only after you approve it. The initial consultation and the estimate are free.
+4. Invoices are issued and paid via PayPal; the amount and the currency are stated on the invoice.
 
 Published starting prices are on the [pricing page]({{ '/en/pricing/' | relative_url }}) — you can sanity-check the range before sending anything.
 

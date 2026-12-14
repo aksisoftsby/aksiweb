@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{% if page.lang == 'en' %}en{% else %}{{ site.lang | default: 'id-ID' }}{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description | default: 'This page has moved to a new address.' }}">
+  <meta property="og:image" content="{{ page.og_image | default: '/assets/img/og/aksisoft-og.jpg' | absolute_url }}">
+  <meta property="og:title" content="{{ page.title }}">
+  <link rel="canonical" href="{{ page.redirect_to | absolute_url }}">
+  <meta name="robots" content="noindex,follow">
+  <meta http-equiv="refresh" content="0; url={{ page.redirect_to | relative_url }}">
+  <script>location.replace("{{ page.redirect_to | relative_url }}");</script>
+</head>
+<body>
+  <p>This page has moved to <a href="{{ page.redirect_to | relative_url }}">{{ page.redirect_to }}</a>.</p>
+</body>
+</html>

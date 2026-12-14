@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Website and software development cost"
-description: "Published starting prices for website development, custom software and Android apps built in Indonesia, plus what moves a quote up or down."
+title: "Custom website and app development cost"
+description: "Custom website development cost and custom app development cost, published in IDR: what each scope includes, what moves a quote, and how PayPal invoicing works."
 permalink: /en/pricing/
 og_image: '/assets/img/og/aksisoft-og.jpg'
 lang: en
@@ -16,17 +16,19 @@ faq:
     a: "Domains, hosting, cloud servers, Google Play developer accounts, advertising budget, paid APIs, third-party licences and stock photography. All of these are paid directly by you to the provider."
   - q: "Do you charge for the first consultation?"
     a: "No. The initial consultation and the written estimate are free. Work only starts after you approve the scope and price."
+  - q: "How do I pay?"
+    a: "By PayPal. Each invoice states the amount and the currency, and payment terms are written into the scope document before work starts."
 ---
 
 <div class="service-detail-page">
   <div class="container">
     <div class="service-hero">
-      <h1>Website and software development cost</h1>
-      <p class="lead">Published starting prices, in the currency the team works in. Nothing here is a "contact us for pricing" placeholder — but nothing here is a final number either, because a 5-page site and a 15-page site are not the same job.</p>
+      <h1>Custom website and app development cost</h1>
+      <p class="lead">Published starting prices for custom website development and custom application development, in the currency the team works in. Nothing here is a "contact us for pricing" placeholder — and nothing here is final either, because a 5-page site and a 15-page site are not the same job. Payments via PayPal; prices are published in IDR.</p>
     </div>
 
     <div class="pricing-section">
-      <h2>Websites</h2>
+      <h2>Custom website development cost</h2>
       <p class="section-note">Static builds. Price moves with page count, number of languages and how much of the content you supply ready to publish.</p>
       <div class="pricing-grid">
         <div class="pricing-card">
@@ -81,7 +83,7 @@ faq:
     </div>
 
     <div class="pricing-section">
-      <h2>Custom software and Android</h2>
+      <h2>Custom application development cost</h2>
       <p class="section-note">Priced per module list, not per hour. Estimates below are starting points for the scope described in each card.</p>
       <div class="pricing-grid">
         <div class="pricing-card">
@@ -157,6 +159,12 @@ faq:
       </div>
     </div>
 
+    <div class="service-overview">
+      <h2>How payment works</h2>
+      <p>Invoices are issued and paid via PayPal, and each one names the scope it covers: a package, a module, or a phase of a build. The invoice states the amount and the currency, because the price list is published in Indonesian rupiah while the payment itself is settled through PayPal.</p>
+      <p>Payment terms — the deposit and the milestones — are written into the scope document and agreed before work starts. Nothing here is charged on a card stored by us: PayPal handles the payment, and we never see or store card details.</p>
+    </div>
+
     <div class="service-features">
       <h2>What moves a quote</h2>
       <div class="features-list">
@@ -173,7 +181,7 @@ faq:
     <div class="service-overview">
       <h2>How the quote is built</h2>
       <p>You send a brief — a page list, a design file, or three paragraphs about the workflow. We return a scope document listing what is included, what is not, the price and the delivery window. Nothing is billed before you approve it.</p>
-      <p>The same figures are used on the service pages for <a href="{{ '/en/services/website-static/' | relative_url }}">website development</a> and <a href="{{ '/en/services/custom-app-android/' | relative_url }}">custom software</a>. Time-zone overlap with your team is set out for <a href="{{ '/en/australia/' | relative_url }}">Australia</a> and <a href="{{ '/en/singapore/' | relative_url }}">Singapore</a>.</p>
+      <p>The same figures are used on the service pages for <a href="{{ '/en/services/custom-website-development/' | relative_url }}">custom website development</a> and <a href="{{ '/en/services/custom-application-development/' | relative_url }}">custom application development</a>. Working-hours overlap is calculated per market: <a href="{{ '/en/australia/' | relative_url }}">Australia</a>, <a href="{{ '/en/singapore/' | relative_url }}">Singapore</a>, the <a href="{{ '/en/united-kingdom/' | relative_url }}">United Kingdom</a>, the <a href="{{ '/en/united-states/' | relative_url }}">United States</a> and <a href="{{ '/en/europe/' | relative_url }}">Europe</a>.</p>
     </div>
 
     <div class="faq-section">
@@ -197,6 +205,10 @@ faq:
       <div class="faq-item">
         <h4>Do you charge for the first consultation?</h4>
         <p>No. The initial consultation and written estimate are free. Work starts only after you approve the scope and price.</p>
+      </div>
+      <div class="faq-item">
+        <h4>How do I pay?</h4>
+        <p>By PayPal. Each invoice states the amount and the currency, and payment terms are written into the scope document before work starts.</p>
       </div>
     </div>
 

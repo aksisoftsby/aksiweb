@@ -136,28 +136,26 @@ nav:
     url: /kontak/
 
 nav_en:
-  - title: Home
-    url: /en/
   - title: Services
     url: /en/services/
     parent_label: All services
     children:
-      - title: Static Website
-        url: /en/services/website-static/
+      - title: Custom Website Development
+        url: /en/services/custom-website-development/
+      - title: Custom Application Development
+        url: /en/services/custom-application-development/
       - title: News & Dynamic Website
         url: /en/services/website-news-dynamic/
       - title: Website SEO
         url: /en/services/seo-website/
-      - title: Video Content Creator
-        url: /en/services/video-editing/
-      - title: Custom & Android Apps
-        url: /en/services/custom-app-android/
       - title: Email Marketing
         url: /en/services/email-marketing/
       - title: Google Ads
         url: /en/services/google-ads/
       - title: Social Media Ads
         url: /en/services/social-media-ads/
+      - title: Video Content Creator
+        url: /en/services/video-editing/
   - title: Products
     url: /en/products/
     parent_label: All products
@@ -176,14 +174,12 @@ nav_en:
         url: /en/products/ai-chat/
       - title: Aksisoft ERP
         url: /en/products/aksisoft-erp/
-  - title: Pricing
-    url: /en/pricing/
   - title: Portfolio
     url: /en/portfolio/
+  - title: Pricing
+    url: /en/pricing/
   - title: Blog
     url: /en/blog/
-  - title: Store
-    url: https://tokogrosirbest.aksisoft.web.id/
   - title: About
     url: /en/about/
   - title: Contact

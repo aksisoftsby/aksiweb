@@ -1,7 +1,8 @@
 ---
 layout: default
-title: "Web development outsourcing for Australia"
-description: "Aksisoft builds websites, custom systems and Android apps for Australian businesses from Surabaya. Shared working hours by city, including daylight saving."
+title: "Web development outsourcing for Australian businesses"
+seo_title: "Web development outsourcing, Australia"
+description: "Web development outsourcing for Australian businesses: shared working hours by city in winter and summer, Privacy Act basics, and work you can open and check."
 permalink: /en/australia/
 og_image: '/assets/img/og/aksisoft-og.jpg'
 lang: en
@@ -20,6 +21,10 @@ faq:
     a: "You do. Repositories are transferred at handover, and domains, hosting and Google Play accounts stay registered to you from the start."
   - q: "How do we start a first project?"
     a: "Send a page list, a design file or a description of the workflow. You get a written scope with inclusions, exclusions and a price before any work begins."
+  - q: "How do we pay?"
+    a: "By PayPal. The invoice states the amount and the currency, and payment terms are written into the scope document before work starts."
+  - q: "Where does our data live?"
+    a: "In accounts registered to you: your hosting, your database, your repository. We work inside those accounts and hand over access at the end."
 ---
 
 <div class="service-detail-page">
@@ -36,7 +41,7 @@ faq:
       <div class="tz-block">
         <div class="tz-table-wrap">
           <table class="tz-table">
-            <caption>Shared hours with a 09:00–17:00 day in Surabaya (WIB, UTC+7)</caption>
+            <caption>Shared hours with a 09:00–17:00 day in Surabaya (WIB, UTC+7) — winter (standard time) and summer (daylight saving)</caption>
             <thead>
               <tr><th scope="col">Your city</th><th scope="col">Standard time</th><th scope="col">Difference to WIB</th><th scope="col">Shared hours</th></tr>
             </thead>
@@ -49,7 +54,7 @@ faq:
             </tbody>
           </table>
         </div>
-        <p class="tz-note">Daylight saving runs from the first Sunday in October to the first Sunday in April in NSW, Victoria, the ACT, Tasmania and South Australia. Queensland, Western Australia and the Northern Territory do not observe it.</p>
+        <p class="tz-note">Winter is standard time. Summer daylight saving runs from the first Sunday in October to the first Sunday in April in NSW, Victoria, the ACT, Tasmania and South Australia, and takes one shared hour with it. Queensland, Western Australia and the Northern Territory keep the same hours all year.</p>
       </div>
     </div>
 
@@ -92,7 +97,7 @@ faq:
         <div class="feature-item">✓ Rebuilds of existing sites that have become slow or fragile</div>
         <div class="feature-item">✓ Ongoing maintenance for sites built by another agency</div>
       </div>
-      <p class="tz-note">Scope, price and exclusions are agreed in writing before development starts. Starting prices are published on the <a href="{{ '/en/pricing/' | relative_url }}">pricing page</a>.</p>
+      <p class="tz-note">Scope, price and exclusions are agreed in writing before development starts. Starting prices are published on the <a href="{{ '/en/pricing/' | relative_url }}">pricing page</a>. Payments via PayPal; each invoice states the amount and the currency.</p>
     </div>
 
     <div class="process-section">
@@ -122,6 +127,22 @@ faq:
     </div>
 
     <div class="service-overview">
+      <h2>Australian privacy law, in plain terms</h2>
+      <p>A site that collects names, emails or phone numbers from Australian users sits under the Privacy Act 1988 and the Australian Privacy Principles. The obligations are on the operator, not on the builder: say what you collect and why, keep it only as long as it is needed, and give people a way to ask what you hold. Nothing on this page is legal advice, and we do not claim certification under any framework.</p>
+      <p>What the build can do is remove the avoidable problems. Ask for the fields the form actually uses. Put a plain-language privacy page beside every form. Leave the database in your own hosting account rather than ours, so your business is the party holding the data. Write down where backups go, because "nobody is sure" is the answer that turns a small incident into a large one. If a formal data processing agreement is part of your procurement, raise it in the brief — it belongs in the scope document.</p>
+    </div>
+
+    <div class="service-overview">
+      <h2>Projects you can open in a browser</h2>
+      <p>Neither of the two below is an Australian client — we do not publish client claims we cannot back. What transfers is the shape of the work: a catalogue that stays readable on a phone, and an enquiry path that reaches the sales desk.</p>
+      <ul>
+        <li><a href="{{ '/en/portfolio/surendo/' | relative_url }}">Surendo</a> — a solar lighting pole manufacturer running a product catalogue with technical specifications, built so a sales engineer can add a new product without a developer.</li>
+        <li><a href="{{ '/en/portfolio/yoterpal/' | relative_url }}">YO Tarpaulin</a> — a PVC and PE tarpaulin supplier where the site has to carry product sizes, material grades and a fast quote request, because buyers compare on specifications before they call.</li>
+      </ul>
+      <p>Android work for field staff is covered by <a href="{{ '/en/portfolio/kasirstok/' | relative_url }}">Kasir Stok</a> and <a href="{{ '/en/portfolio/kokoh/' | relative_url }}">Kokoh</a>, both published on Google Play and usable offline.</p>
+    </div>
+
+    <div class="service-overview">
       <h2>Evidence before promises</h2>
       <p>There are no client logos on this page, because a logo wall proves nothing about how a project ran. What is verifiable: the <a href="{{ '/en/portfolio/' | relative_url }}">portfolio</a> entries link to live sites and Google Play listings, and the <a href="{{ '/en/products/' | relative_url }}">products</a> are systems we run ourselves — <a href="{{ '/en/products/aksisoft-erp/' | relative_url }}">Aksisoft ERP</a>, <a href="{{ '/en/products/aksisoft-pos/' | relative_url }}">AksiSoft POS</a> and <a href="{{ '/en/products/aksi-crm/' | relative_url }}">Aksi CRM</a>.</p>
       <p>If your project needs Australian contract paperwork, a local entity or on-site presence, we are not the right fit and will say so at the brief stage.</p>
@@ -148,6 +169,14 @@ faq:
       <div class="faq-item">
         <h4>How do we start a first project?</h4>
         <p>Send a page list, a design file or a workflow description. You get a written scope with inclusions, exclusions and price before work begins.</p>
+      </div>
+      <div class="faq-item">
+        <h4>How do we pay?</h4>
+        <p>By PayPal. The invoice states the amount and the currency, and payment terms are written into the scope document before work starts.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Where does our data live?</h4>
+        <p>In accounts registered to you: your hosting, your database, your repository. We work inside those accounts and hand over access at the end.</p>
       </div>
     </div>
 

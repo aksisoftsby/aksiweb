@@ -88,6 +88,6 @@ Test it the way you would test a disaster: ask someone on your side to deploy a 
 
 ## Working with us
 
-We run projects on this rhythm: written scope, staging reviews, decisions in the shared window, handover with documentation. The overlap tables are on the [Australia]({{ '/en/australia/' | relative_url }}) and [Singapore]({{ '/en/singapore/' | relative_url }}) pages, the scope items are on [website development]({{ '/en/services/website-static/' | relative_url }}) and [custom software]({{ '/en/services/custom-app-android/' | relative_url }}), and published prices are on the [pricing page]({{ '/en/pricing/' | relative_url }}).
+We run projects on this rhythm: written scope, staging reviews, decisions in the shared window, handover with documentation. The overlap tables are on the [Australia]({{ '/en/australia/' | relative_url }}) and [Singapore]({{ '/en/singapore/' | relative_url }}) pages, the scope items are on [custom website development]({{ '/en/services/custom-website-development/' | relative_url }}) and [custom application development]({{ '/en/services/custom-application-development/' | relative_url }}), and published prices are on the [pricing page]({{ '/en/pricing/' | relative_url }}).
 
 If you are still writing the brief, start with [how to brief an offshore development team]({{ '/en/blog/how-to-brief-an-offshore-development-team/' | relative_url }}).

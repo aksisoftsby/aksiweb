@@ -28,11 +28,27 @@
         <a href="{{ item.url | relative_url }}"{% if item.url contains 'http' %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.title }}</a>
       {% endfor %}
     </nav>
+    {%- if ui_lang == 'en' %}
+    <nav class="footer-nav footer-markets" aria-label="Markets">
+      <a href="{{ '/en/australia/' | relative_url }}">Australia</a>
+      <a href="{{ '/en/singapore/' | relative_url }}">Singapore</a>
+      <a href="{{ '/en/united-kingdom/' | relative_url }}">United Kingdom</a>
+      <a href="{{ '/en/united-states/' | relative_url }}">United States</a>
+      <a href="{{ '/en/europe/' | relative_url }}">Europe</a>
+    </nav>
+    {%- endif %}
     <div class="footer-meta">
       <a href="https://wa.me/6281335206389" target="_blank" rel="noopener noreferrer">WhatsApp →</a>
-      {%- unless ui_lang == 'en' %}
+      {%- if ui_lang == 'en' %}
+        {%- assign en_pay_page = site.pages | where: 'url', '/en/payment/' | first -%}
+        {%- if en_pay_page %}
+      <a href="{{ '/en/payment/' | relative_url }}">Payments via PayPal</a>
+        {%- else %}
+      <span>Payments via PayPal</span>
+        {%- endif %}
+      {%- else %}
       <a href="{{ '/payment/' | relative_url }}">{{ foot_pay }}</a>
-      {%- endunless %}
+      {%- endif %}
       {%- assign foot_host = site.url | remove_first: 'https://' | remove_first: 'http://' -%}
       <a href="{{ site.url }}/" target="_blank" rel="noopener noreferrer">{{ foot_host }}</a>
       <span>© {{ site.time | date: '%Y' }} {{ foot_rights }}</span>

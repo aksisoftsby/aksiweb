@@ -220,3 +220,21 @@
 .post-content thead th{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-muted);font-weight:700;background:rgba(0,0,0,.02)}
 .post-content tbody tr:last-child th,.post-content tbody tr:last-child td{border-bottom:none}
 @media (max-width:640px){.post-content table{display:block;overflow-x:auto}}
+
+/* Dua layanan utama EN: kisi 2 & 3 kolom + daftar poin */
+.rd-service-grid--two{grid-template-columns:repeat(2,1fr)}
+.rd-service-grid--three{grid-template-columns:repeat(3,1fr)}
+.rd-service-points{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.rd-service-points li{position:relative;padding-left:1.15rem;font-size:.85rem;color:var(--color-text-muted)}
+.rd-service-points li::before{content:"✓";position:absolute;left:0;color:var(--color-primary);font-weight:700}
+.rd-service-more{margin:26px 0 0;text-align:center;font-size:.95rem;color:var(--color-text-muted)}
+@media (min-width:641px) and (max-width:1000px){.rd-service-grid--three{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.rd-service-grid--two,.rd-service-grid--three{grid-template-columns:1fr}}
+
+/* Baris pasar di footer EN */
+.footer-markets{margin-top:10px;font-size:.78rem;font-weight:500;opacity:.85}
+.footer-markets a{margin-right:2px}
+
+/* CTA di dalam .content-wrap (halaman biasa seperti /en/services/) butuh padding */
+.content-wrap .cta-section{padding:clamp(26px,3.4vw,42px);text-align:left}
+.content-wrap .cta-section h2{margin-top:0}

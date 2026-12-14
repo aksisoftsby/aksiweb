@@ -27,16 +27,16 @@ These are working notes, not thought leadership. Each one covers a step that dec
   {% endfor %}
 </div>
 {% else %}
-<p>New notes are added to this page as they are published. Two are currently in editing: how to write a brief an offshore team can quote from, and how the working day overlaps with teams in Australia and Singapore.</p>
+<p>New notes are added to this page as they are published. Four are currently in editing: how to write a brief an offshore team can quote from, how the working day overlaps with teams in Australia and Singapore, custom website versus template, and custom application versus off-the-shelf software.</p>
 {% endif %}
 
 ## Before the notes are published
 
 The same material is already on the service pages, in the form you need it when briefing a build:
 
-- [Website development outsourcing]({{ '/en/services/website-static/' | relative_url }}) — scope items, published prices, revision rounds
-- [Custom software and Android]({{ '/en/services/custom-app-android/' | relative_url }}) — modules, delivery rhythm, handover
+- [Custom website development]({{ '/en/services/custom-website-development/' | relative_url }}) — scope items, published prices, revision rounds
+- [Custom application development]({{ '/en/services/custom-application-development/' | relative_url }}) — modules, delivery rhythm, handover
 - [Pricing]({{ '/en/pricing/' | relative_url }}) — every published starting point in one table
-- [Australia]({{ '/en/australia/' | relative_url }}) and [Singapore]({{ '/en/singapore/' | relative_url }}) — shared working hours by city
+- [Australia]({{ '/en/australia/' | relative_url }}), [Singapore]({{ '/en/singapore/' | relative_url }}), the [UK]({{ '/en/united-kingdom/' | relative_url }}), the [US]({{ '/en/united-states/' | relative_url }}) and [Europe]({{ '/en/europe/' | relative_url }}) — shared working hours, winter and summer
 
 If you would rather ask a question than read: [send a brief]({{ '/en/contact/' | relative_url }}).

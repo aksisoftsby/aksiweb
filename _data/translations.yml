@@ -84,7 +84,7 @@ products-index:
   en: "/en/products/"
 service-custom-app-android:
   id: "/layanan/aplikasi-custom-android/"
-  en: "/en/services/custom-app-android/"
+  en: "/en/services/custom-application-development/"
 service-email-marketing:
   id: "/layanan/email-marketing/"
   en: "/en/services/email-marketing/"
@@ -105,7 +105,7 @@ service-website-news-dynamic:
   en: "/en/services/website-news-dynamic/"
 service-website-static:
   id: "/layanan/website-static/"
-  en: "/en/services/website-static/"
+  en: "/en/services/custom-website-development/"
 services-index:
   id: "/layanan/"
   en: "/en/services/"

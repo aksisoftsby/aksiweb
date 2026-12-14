@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Software development partner for Singapore SMEs"
-description: "A Surabaya-based development team working as the software partner for Singapore SMEs: websites, internal systems and Android apps, one hour behind you."
+description: "A software development partner for Singapore SMEs: shared hours in winter and summer, PDPA basics, and live projects you can open and check."
 permalink: /en/singapore/
 og_image: '/assets/img/og/aksisoft-og.jpg'
 lang: en
@@ -20,6 +20,10 @@ faq:
     a: "Defects introduced by our build are fixed free for 30 days after launch. Ongoing maintenance is a separate agreement, priced per month against an agreed scope."
   - q: "Can our team review work without a meeting?"
     a: "Every module is deployed to a staging URL that stays open for review. Comments are collected in writing and answered in the next build."
+  - q: "How do we pay?"
+    a: "By PayPal. The invoice states the amount and the currency, and payment terms are written into the scope document before work starts."
+  - q: "Does the PDPA change how the system is built?"
+    a: "It changes the details: minimum data collection, a stated purpose per field, access logs on customer records, and the database kept in your own account. We are not a certification body and do not claim PDPA certification."
 ---
 
 <div class="service-detail-page">
@@ -55,7 +59,7 @@ faq:
             </tbody>
           </table>
         </div>
-        <p class="tz-note">Seven shared hours: 09:00–16:00 in Surabaya, 10:00–17:00 in Singapore. A Singapore morning meeting is a Surabaya morning meeting.</p>
+        <p class="tz-note">Seven shared hours in winter and seven in summer, because neither Singapore nor Indonesia moves its clocks: 09:00–16:00 in Surabaya is 10:00–17:00 in Singapore all year. A Singapore morning meeting is a Surabaya morning meeting.</p>
       </div>
     </div>
 
@@ -71,7 +75,7 @@ faq:
         <div class="feature-item">✓ Multilingual sites, English and a second language</div>
         <div class="feature-item">✓ Maintenance and fixes for a site built by someone who has moved on</div>
       </div>
-      <p class="tz-note">If the need is a marketing site rather than a system, start with <a href="{{ '/en/services/website-static/' | relative_url }}">website development</a>. For internal systems and Android, see <a href="{{ '/en/services/custom-app-android/' | relative_url }}">custom software</a>. Both list published starting prices on the <a href="{{ '/en/pricing/' | relative_url }}">pricing page</a>.</p>
+      <p class="tz-note">If the need is a marketing site rather than a system, start with <a href="{{ '/en/services/custom-website-development/' | relative_url }}">custom website development</a>. For internal systems and Android, see <a href="{{ '/en/services/custom-application-development/' | relative_url }}">custom application development</a>. Both list published starting prices on the <a href="{{ '/en/pricing/' | relative_url }}">pricing page</a>. Payments via PayPal.</p>
     </div>
 
     <div class="process-section">
@@ -101,6 +105,12 @@ faq:
     </div>
 
     <div class="service-overview">
+      <h2>PDPA, and what it means for a build</h2>
+      <p>Singapore's Personal Data Protection Act applies to companies collecting and using personal data in Singapore. In broad terms it asks for consent that a reasonable person would understand, a stated purpose for the data, care in how it is stored and shared, and a way for people to ask what is held about them. The Data Protection Officer and the notification obligations belong to your company, and we do not describe ourselves as PDPA-certified.</p>
+      <p>Where a build can help: collect the minimum, say why each field exists, keep the database in your own account, and log who on your team viewed or exported customer records. Those are ordinary application features, not a compliance programme. If your procurement needs a data processing agreement, put it in the brief so it is written into the scope rather than added after the price.</p>
+    </div>
+
+    <div class="service-overview">
       <h2>Work you can inspect before talking to us</h2>
       <p>The <a href="{{ '/en/portfolio/' | relative_url }}">portfolio</a> links to live sites and Google Play listings. Two useful starting points for a Singapore SME: <a href="{{ '/en/portfolio/tokogrosirbest/' | relative_url }}">Toko Grosir Best</a>, a wholesale store with 48 products and a working checkout, and <a href="{{ '/en/portfolio/eventmedia/' | relative_url }}">EventMedia.id</a>, a catalogue and vendor directory with an admin flow and a public API.</p>
       <p>Our own systems are also public: <a href="{{ '/en/products/aksisoft-erp/' | relative_url }}">Aksisoft ERP</a> for sales, purchasing and multi-warehouse stock, <a href="{{ '/en/products/aksisoft-pos/' | relative_url }}">AksiSoft POS</a> for retail counters, and <a href="{{ '/en/products/aksi-crm/' | relative_url }}">Aksi CRM</a> for pipeline and support.</p>
@@ -127,6 +137,14 @@ faq:
       <div class="faq-item">
         <h4>Can our team review without a meeting?</h4>
         <p>Every module sits on a staging URL. Comments are collected in writing and answered in the next build.</p>
+      </div>
+      <div class="faq-item">
+        <h4>How do we pay?</h4>
+        <p>By PayPal. The invoice states the amount and the currency, and payment terms are written into the scope document before work starts.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Does the PDPA change how the system is built?</h4>
+        <p>It changes the details: minimum data collection, a stated purpose per field, access logs on customer records, and the database kept in your own account. We do not claim PDPA certification.</p>
       </div>
     </div>
 
