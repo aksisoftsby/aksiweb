@@ -18,6 +18,7 @@ intro: "Aksisoft AI Chat is a smart conversation assistant designed to be ready 
 og_image: '/assets/img/og/produk-ai-chat.jpg'
 lang: en
 alt_url: "/produk/ai-chat/"
+translation_key: product-ai-chat
 ---
 
 <section class="product-section reveal-section">

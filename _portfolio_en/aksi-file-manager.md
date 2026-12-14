@@ -13,16 +13,15 @@ order: 10
 og_image: '/assets/img/og/portfolio-aksi-file-manager.jpg'
 lang: en
 alt_url: "/portfolio/aksi-file-manager/"
+translation_key: case-aksi-file-manager
 ---
 
-## About the Project
-
+## The problem
 Aksi File Manager is an Android file manager that combines tasks usually spread across multiple apps: browsing folders, opening archives, editing images, reading PDFs, editing documents, and uploading files to FTP/SFTP servers. All processing runs **locally on the device** — user files are never uploaded to our servers.
 
 The app is built for fast daily use: open a folder, find a file, copy or move it, then handle its contents right there without switching apps.
 
-## Features That Work
-
+## The solution
 - **File browser** with Grid, List, and System file views for both internal storage and SD cards
 - **Complete file operations**: copy, move, rename, delete, create new folders, and create text, Markdown, or HTML files
 - **Fast search** across all accessible directories, including hidden files
@@ -38,8 +37,7 @@ The app is built for fast daily use: open a folder, find a file, copy or move it
 - **QR/barcode scanner** via camera or from existing images
 - **App lock with PIN** (locally encrypted hash), Indonesian & English languages, dark/light/system themes
 
-## Results & Numbers
-
+## Result
 <div class="metrics-grid">
   <div class="metric-item">
     <strong>6 archive formats</strong>
@@ -69,8 +67,7 @@ The app is built for fast daily use: open a folder, find a file, copy or move it
 
 The app just launched, so Play Store download numbers are still small and we don't cite them. What you can verify is the substance: the number of supported formats, network protocols, and the Data Safety statement that file processing does not involve our servers.
 
-## Technical Notes
-
+## How it is built
 - Public release via Google Play with package `id.aksisoft.aksifile`, Tools category, age rating 3+
 - Storage permission is used to read and write user-selected files; no uploads to our own servers
 - FTP/SFTP credentials stored encrypted in Android Keystore, not in plain text

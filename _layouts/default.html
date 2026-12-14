@@ -27,13 +27,17 @@
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 
   {%- comment -%} Preload gambar LCP hanya di halaman yang memakainya di atas lipatan. {%- endcomment -%}
-  {%- if page.url == '/' or page.url == '/en/' -%}
+  {%- if page.url == '/' -%}
   <link rel="preload" as="image" href="{{ '/assets/img/erp-hero-desktop.webp' | relative_url }}" fetchpriority="high">
+  {%- elsif page.url == '/en/' -%}
+  <link rel="preload" as="image" href="{{ '/assets/img/aksisoft-hero-banner.webp' | relative_url }}" fetchpriority="high">
   {%- elsif page.hero_image -%}
   <link rel="preload" as="image" href="{{ page.hero_image | relative_url }}" fetchpriority="high">
   {%- endif -%}
 
+  {%- unless page.lang == 'en' %}
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+  {%- endunless %}
 </head>
 <body class="{% if page.url == '/' %}is-home{% else %}is-inner{% endif %}">
   {% include header.html %}

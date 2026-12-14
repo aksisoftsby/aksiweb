@@ -14,14 +14,13 @@ order: 7
 og_image: '/assets/img/og/portfolio-muslimhub-app.jpg'
 lang: en
 alt_url: "/portfolio/muslimhub-app/"
+translation_key: case-muslimhub-app
 ---
 
-## About the Project
-
+## The problem
 MuslimHub is now available as an official Android app on Google Play. The app brings the full MuslimHub worship portal experience to mobile: reading the Qur'an, following prayer schedules, learning worship procedures, performing dhikr, and asking questions via an AI assistant — with a calm green theme suitable for daily use without an account.
 
-## Work Performed
-
+## The solution
 - Daily worship homepage: prayer schedule per user's city with countdown to the next prayer time
 - Qur'an 114 surahs with Uthmani script, Kemendikbud translation, tafsir, and murottal audio from 7 qari
 - Digital mushaf 604 pages in Madinah print style with concise page and juz navigation
@@ -31,8 +30,10 @@ MuslimHub is now available as an official Android app on Google Play. The app br
 - MuslimHub AI for asking about verses, hadith, worship rulings, and supplications — answers can be saved
 - Digital tasbih with vibration, Hijri calendar, Ramadhan Hub, Qurban Companion, and Iqro learning across 6 volumes with audio
 
-## Technical Notes
+## Result
+MuslimHub is live on Google Play as id.muslimhub.app: 114 surahs, a 604-page mushaf, recitation from 7 qari, and the six-volume Iqro module, with no account required. Install figures are not published here.
 
+## How it is built
 - Official release via Google Play with package id.muslimhub.app
 - All core features free with no account required, consistent with the MuslimHub web portal
 - Android version adds native notifications and pages that adhere more closely to the device compared to the web version

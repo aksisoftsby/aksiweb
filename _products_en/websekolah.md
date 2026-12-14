@@ -18,6 +18,7 @@ intro: "WebSekolah serves as a digital information hub for schools and the first
 og_image: '/assets/img/og/produk-websekolah.jpg'
 lang: en
 alt_url: "/produk/websekolah/"
+translation_key: product-websekolah
 ---
 
 <!-- Editorial Burgundy product page: WebSekolah presents a trustworthy public information hub and PPDB journey. -->

@@ -1,7 +1,7 @@
 ---
 layout: product-en
 title: "Sales, inventory, and bookkeeping in one workflow."
-seo_title: "Aksisoft ERP — Cloud ERP for SMEs"
+seo_title: "Aksisoft ERP — Cloud ERP for growing businesses"
 description: "Aksisoft ERP organizes sales, purchasing, per-warehouse inventory, automated accounting, CRM, HR, and team chat in one web app. Start free."
 permalink: /en/products/aksisoft-erp/
 product_key: erp
@@ -18,6 +18,7 @@ intro: "Aksisoft ERP is built for businesses that already have customers, wareho
 og_image: '/assets/img/og/produk-aksisoft-erp.jpg'
 lang: en
 alt_url: "/produk/aksisoft-erp/"
+translation_key: product-aksisoft-erp
 ---
 
 <section class="product-section reveal-section">
@@ -98,19 +99,19 @@ alt_url: "/produk/aksisoft-erp/"
   <p class="product-summary">All modules are open from the first package; only the number of members, warehouses, employees, documents per month, and companies are limited. The Start package is free forever for 2 members, 1 warehouse, 5 employees, 200 documents per month, and 1 company.</p>
   <div class="product-package-grid">
     <article>
-      <p>01 / Grow</p><h3>For small teams</h3><span>Rp 149.000 / month</span>
+      <p>01 / Grow</p><h3>For small teams</h3><span>IDR 149,000 / month</span>
       <ul><li>5 members, 3 viewers</li><li>3 warehouses, 15 employees</li><li>1.000 documents per month</li><li>2 companies, 180-day chat retention</li></ul>
     </article>
     <article>
-      <p>02 / Advance · most popular</p><h3>For multi-warehouse operations</h3><span>Rp 349.000 / month</span>
+      <p>02 / Advance</p><h3>For multi-warehouse operations</h3><span>IDR 349,000 / month</span>
       <ul><li>20 members, 10 viewers</li><li>8 warehouses, 50 employees</li><li>5.000 documents per month</li><li>5 companies, 365-day chat retention</li></ul>
     </article>
     <article>
-      <p>03 / Tycoon</p><h3>For business groups</h3><span>Rp 749.000 / month</span>
+      <p>03 / Tycoon</p><h3>For business groups</h3><span>IDR 749,000 / month</span>
       <ul><li>100 members, 50 viewers</li><li>25 warehouses, 200 employees</li><li>50.000 documents per month</li><li>15 companies, 730-day chat retention</li></ul>
     </article>
   </div>
-  <p class="product-summary">Annual billing gives two months free: Grow Rp 1.490.000, Advance Rp 3.490.000, and Tycoon Rp 7.490.000. Prices exclude VAT. Attendance, leave, cash advances, and payroll are open in all packages.</p>
+  <p class="product-summary">Annual billing gives two months free: Grow IDR 1,490,000, Advance IDR 3,490,000, and Tycoon IDR 7,490,000. Prices exclude VAT. Attendance, leave, cash advances, and payroll are open in all packages.</p>
 </section><section class="product-section reveal-section">
   <div class="product-section-heading"><p class="eyebrow">Before you start</p><h2>Four things you need to know.</h2></div>
   <div class="product-feature-grid">

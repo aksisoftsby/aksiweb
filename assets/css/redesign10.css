@@ -201,3 +201,22 @@
 @media (min-width:841px) and (max-width:1200px){.site-nav .dropdown-menu a{font-size:.8rem}}
 @media (min-width:841px) and (max-width:980px){.site-nav .dropdown-menu a{font-size:.76rem}}
 @media (min-width:841px) and (max-width:920px){.site-nav .dropdown-menu a{font-size:.7rem}}
+
+/* Tabel zona waktu — halaman negara EN (/en/australia/, /en/singapore/) */
+.tz-block{margin:26px 0 6px}
+.tz-table-wrap{overflow-x:auto;border:1px solid var(--color-border);border-radius:var(--radius-md);background:var(--color-surface)}
+.tz-table{width:100%;border-collapse:collapse;font-size:.94rem;min-width:520px}
+.tz-table caption{caption-side:top;text-align:left;padding:14px 16px 0;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:var(--color-text-muted);font-weight:700}
+.tz-table th,.tz-table td{text-align:left;padding:11px 16px;border-bottom:1px solid var(--color-border);vertical-align:top}
+.tz-table thead th{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-muted);font-weight:700;background:rgba(0,0,0,.02)}
+.tz-table tbody tr:last-child th,.tz-table tbody tr:last-child td{border-bottom:none}
+.tz-table tbody th{font-weight:600;white-space:nowrap}
+.tz-table td strong{font-variant-numeric:tabular-nums}
+.tz-note{font-size:.86rem;color:var(--color-text-muted);margin:10px 0 0}
+
+/* Tabel Markdown di dalam artikel (post-content) */
+.post-content table{width:100%;border-collapse:collapse;font-size:.94rem;margin:20px 0;border:1px solid var(--color-border);border-radius:var(--radius-md);overflow:hidden}
+.post-content th,.post-content td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--color-border);vertical-align:top}
+.post-content thead th{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-muted);font-weight:700;background:rgba(0,0,0,.02)}
+.post-content tbody tr:last-child th,.post-content tbody tr:last-child td{border-bottom:none}
+@media (max-width:640px){.post-content table{display:block;overflow-x:auto}}

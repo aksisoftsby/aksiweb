@@ -1,11 +1,26 @@
 ---
 layout: default
 title: "Website SEO Services"
-description: "Website SEO services: technical audit, on-page optimization, content, and local SEO for SMEs. Transparent reporting, no ranking guarantees."
+description: "Website SEO services: technical audit, on-page optimization, content, and local SEO. Transparent reporting, no ranking guarantees."
 permalink: /en/services/seo-website/
 og_image: '/assets/img/og/layanan-seo-website.jpg'
 lang: en
 alt_url: "/layanan/seo-website/"
+translation_key: service-seo-website
+faq:
+  - q: "How long until results are visible?"
+    a: "Typically 3–6 months for meaningful movement, and longer for highly competitive keywords. Technical fixes sometimes impact faster, but Google needs time to re-evaluate your website."
+  - q: "Is page 1 Google ranking guaranteed?"
+    a: "No. No one can guarantee rankings. What we can control is technical quality, content relevance, local profile completeness, and consistent execution."
+  - q: "What's the difference between SEO and Google Ads?"
+    a: "Ads deliver fast results while the budget lasts. SEO takes longer, but the results tend to last and the cost per visit can be lower over the long term. Both can be used together."
+  - q: "Does my website need to be rebuilt?"
+    a: "Not always. We audit first. If the issues are fundamental — for example, the site is very slow or pages can't be read by Google — we'll tell you openly along with the fix options."
+  - q: "Does the price include backlinks?"
+    a: "No. We don't sell bulk backlinks because they risk penalties. If relevant, we help with a strategy to build online reputation naturally, and the cost is discussed separately."
+  - q: "What do I receive each month?"
+    a: "A report covering completed work, traffic and keyword position changes, issues found, and next month's plan. You can also request the raw data at any time."
+
 ---
 
 <div class="service-detail-page">

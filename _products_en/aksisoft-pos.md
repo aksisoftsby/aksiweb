@@ -18,6 +18,7 @@ intro: "AksiSoft POS is designed for retail operations that require transaction 
 og_image: '/assets/img/og/produk-aksisoft-pos.jpg'
 lang: en
 alt_url: "/produk/aksisoft-pos/"
+translation_key: product-aksisoft-pos
 ---
 
 <!-- Editorial Burgundy product page: AksiSoft POS presents retail control through a concise, auditable workspace. -->

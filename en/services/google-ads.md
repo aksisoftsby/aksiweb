@@ -6,6 +6,19 @@ permalink: /en/services/google-ads/
 og_image: '/assets/img/og/layanan-google-ads.jpg'
 lang: en
 alt_url: "/layanan/google-ads/"
+translation_key: service-google-ads
+faq:
+  - q: "What is the minimum ad budget?"
+    a: "We don't set a minimum, but we recommend at least IDR 3,000,000 - 5,000,000/month for optimal results. Ad spend is paid directly to Google."
+  - q: "When will I start seeing results?"
+    a: "Ads can start running within 24-48 hours after approval. Significant results typically appear within 2-4 weeks after the optimization period."
+  - q: "How does billing work?"
+    a: "Management fees are paid to us at the start of each month. Ad budget can be paid directly to Google or through us with 0% markup."
+  - q: "Is there a long-term contract?"
+    a: "No binding contracts. We work based on performance and your satisfaction. However, we recommend a minimum of 3 months for optimal results."
+  - q: "What is needed to get started?"
+    a: "A Google Ads account (we can help create one), website/landing page access, clear business goals, and a prepared budget."
+
 ---
 
 <div class="service-detail-page">
@@ -120,11 +133,11 @@ alt_url: "/layanan/google-ads/"
         <div class="pricing-card">
           <div class="pricing-header">
             <h3>Starter Package</h3>
-            <div class="price">Rp 2.500.000<span>/month</span></div>
-            <p class="price-desc">For SMEs & Small Businesses</p>
+            <div class="price">IDR 2,500,000<span>/month</span></div>
+            <p class="price-desc">For small and mid-sized businesses</p>
           </div>
           <ul class="pricing-features">
-            <li>✓ Ad Budget up to Rp 10 Million</li>
+            <li>✓ Ad Budget up to IDR 10,000,000</li>
             <li>✓ 1 Campaign Type</li>
             <li>✓ Max 5 Ad Groups</li>
             <li>✓ Keyword Research Basic</li>
@@ -140,14 +153,13 @@ alt_url: "/layanan/google-ads/"
 
         <!-- Business package -->
         <div class="pricing-card featured">
-          <div class="badge">Most Popular</div>
           <div class="pricing-header">
             <h3>Business Package</h3>
-            <div class="price">Rp 5.000.000<span>/month</span></div>
+            <div class="price">IDR 5,000,000<span>/month</span></div>
             <p class="price-desc">For Medium Businesses</p>
           </div>
           <ul class="pricing-features">
-            <li>✓ Ad Budget up to Rp 50 Million</li>
+            <li>✓ Ad Budget up to IDR 50,000,000</li>
             <li>✓ 2 Campaign Types</li>
             <li>✓ Max 15 Ad Groups</li>
             <li>✓ Advanced Keyword Research</li>
@@ -165,7 +177,7 @@ alt_url: "/layanan/google-ads/"
         <div class="pricing-card">
           <div class="pricing-header">
             <h3>Enterprise Package</h3>
-            <div class="price">Rp 10.000.000<span>/month</span></div>
+            <div class="price">IDR 10,000,000<span>/month</span></div>
             <p class="price-desc">For Large Enterprises</p>
           </div>
           <ul class="pricing-features">
@@ -246,7 +258,7 @@ alt_url: "/layanan/google-ads/"
       <h2>Frequently Asked Questions</h2>
       <div class="faq-item">
         <h4>What is the minimum ad budget?</h4>
-        <p>We don't set a minimum, but we recommend at least Rp 3-5 million/month for optimal results. Ad spend is paid directly to Google.</p>
+        <p>We don't set a minimum, but we recommend at least IDR 3,000,000 - 5,000,000/month for optimal results. Ad spend is paid directly to Google.</p>
       </div>
       <div class="faq-item">
         <h4>When will I start seeing results?</h4>

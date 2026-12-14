@@ -6,6 +6,7 @@ permalink: /en/products/
 og_image: '/assets/img/og/produk-og.jpg'
 lang: en
 alt_url: "/produk/"
+translation_key: products-index
 ---
 
 <!-- Editorial Burgundy product index: product-led cards, specific proof, and consultation-first pricing. -->
@@ -62,7 +63,7 @@ alt_url: "/produk/"
     <span class="product-card-no">07</span>
     <span class="product-card-initial">E</span>
     <h2>Aksisoft ERP</h2>
-    <p>Cloud ERP for MSMEs: sales, purchasing, multi-warehouse stock, automated accounting, CRM, HR, and team chat in one web app.</p>
+    <p>Cloud ERP for growing businesses: sales, purchasing, multi-warehouse stock, automated accounting, CRM, HR, and team chat in one web app.</p>
     <a href="{{ '/en/products/aksisoft-erp/' | relative_url }}">Learn about Aksisoft ERP <span aria-hidden="true">↗</span></a>
   </article></section>
 

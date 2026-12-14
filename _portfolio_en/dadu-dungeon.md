@@ -13,16 +13,15 @@ order: 9
 og_image: '/assets/img/og/portfolio-dadu-dungeon.jpg'
 lang: en
 alt_url: "/portfolio/dadu-dungeon/"
+translation_key: case-dadu-dungeon
 ---
 
-## About the Project
-
+## The problem
 Dadu Dungeon is a turn-based RPG that makes dice the core mechanic. Players don't just press an attack button: each turn starts by rolling dice, and the roll determines which attack combinations are available. Dice showing matching numbers form a **Pair**, three of a kind form a **Triple**, and each roll can carry a different element — Fire, Water, Ice, Wind, Earth, Lightning, Nature, up to Steam.
 
 All wrapped in retro pixel art and playable without internet. Progress saves automatically, so the game can be continued anytime without an account.
 
-## Features That Work
-
+## The solution
 - **Three heroes with distinct playstyles**: Knight (balanced, auto melee attacks), Mage (ranged elemental projectiles with high multipliers), and Thief (fast with critical strikes)
 - **Dice combo system**: Pairs, Triples, and other combos that stack into multiplied damage
 - **Eight elements** that apply different effects on each roll
@@ -32,8 +31,7 @@ All wrapped in retro pixel art and playable without internet. Progress saves aut
 - **Treasure chests, equipment shop, and hero level-ups** as progression layers outside combat
 - **Fully offline play** — no connection needed for battles or saving progress
 
-## Results & Numbers
-
+## Result
 <div class="metrics-grid">
   <div class="metric-item">
     <strong>9 stages + endless mode</strong>
@@ -63,8 +61,7 @@ All wrapped in retro pixel art and playable without internet. Progress saves aut
 
 The game just launched on Google Play on October 26, 2026, so download numbers are still small and this page makes no player-count claims. What's complete is the game itself: campaign, endless mode, shop, and progress saving all run on-device with no server.
 
-## Technical Notes
-
+## How it is built
 - Public release via Google Play with package `id.aksisoft.dadudungeon`, RPG category, age rating 3+
 - All battles run locally on device; no accounts, no game servers
 - Pixel assets kept lightweight to stay smooth on low-end phones

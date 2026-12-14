@@ -13,16 +13,15 @@ order: 14
 og_image: '/assets/img/og/portfolio-verdant-wing.jpg'
 lang: en
 alt_url: "/portfolio/verdant-wing/"
+translation_key: case-verdant-wing
 ---
 
-## About the Project
-
+## The problem
 Verdant Wing is an arcade-style vertical shoot-'em-up (shmup) playable entirely offline. Pilot the Seedwing, a leaf-winged fighter, across ten stages filled with mechanical plant enemies and massive bosses.
 
 Each stage features enemy waves, a mid-boss, and a final boss with unique attack patterns. A stage takes two to three minutes — ideal for quick sessions, yet challenging to clear all.
 
-## Features
-
+## The solution
 - **10 stages, 10 unique bosses** — each with phases, weak points, and an overdrive mode
 - **40 enemy types** with distinct behaviors
 - **Three CORE weapons** — SPREAD, LASER, and SEEKER (chain lightning between enemies)
@@ -33,8 +32,7 @@ Each stage features enemy waves, a mid-boss, and a final boss with unique attack
 - **Original graphics, music, and sound effects**
 - **Lightweight and battery-friendly**, no in-app purchases
 
-## Results & Numbers
-
+## Result
 <div class="metrics-grid">
   <div class="metric-item">
     <strong>10 stages</strong>
@@ -62,8 +60,7 @@ Each stage features enemy waves, a mid-boss, and a final boss with unique attack
   </div>
 </div>
 
-## Technical Notes
-
+## How it is built
 Built for Android with local progress storage, no accounts, no servers. No in-app purchases; ad-supported, and ads load only when the device has a connection — the game remains fully playable offline. On offline devices, all gameplay mechanics function normally.
 
 Recently released on Google Play; download figures are not claimed on this page.

@@ -1,11 +1,24 @@
 ---
 layout: default
 title: "Dynamic News Website Development Service"
-description: "Dynamic news website development service with complete CMS, real-time content updates, and professional article management features."
+description: "Dynamic news website development service with complete CMS, real-time content updates, and article management without code."
 permalink: /en/services/website-news-dynamic/
 og_image: '/assets/img/og/layanan-website-news-dynamic.jpg'
 lang: en
 alt_url: "/layanan/website-news-dynamic/"
+translation_key: service-website-news-dynamic
+faq:
+  - q: "How long does the process take?"
+    a: "Basic: 7-10 business days, Standard: 14-21 business days, Premium: 30-45 business days depending on complexity."
+  - q: "Can I update news myself?"
+    a: "Yes, all packages include a user-friendly CMS. We also provide usage training."
+  - q: "Can I monetize with ads?"
+    a: "Standard and Premium packages support this. We support Google AdSense, Ad Manager, and direct ads."
+  - q: "What about data security?"
+    a: "We implement security best practices: SSL, firewall, regular updates, and automatic backups."
+  - q: "Is there maintenance after launch?"
+    a: "We offer optional monthly/annual maintenance packages for updates, backups, and security monitoring."
+
 ---
 
 <div class="service-detail-page">
@@ -19,7 +32,7 @@ alt_url: "/layanan/website-news-dynamic/"
     <!-- Overview -->
     <div class="service-overview">
       <h2>What is a Dynamic News Website?</h2>
-      <p>A dynamic news website is an online news portal equipped with a Content Management System (CMS) that allows you to manage articles, categories, tags, and multimedia easily without coding. Suitable for online media, news portals, digital magazines, and professional blogs.</p>
+      <p>A dynamic news website is an online news portal equipped with a Content Management System (CMS) that allows you to manage articles, categories, tags, and multimedia easily without coding. Suitable for online media, news portals, digital magazines, and blogs.</p>
       
       <div class="benefits-grid">
         <div class="benefit-card">
@@ -104,7 +117,7 @@ alt_url: "/layanan/website-news-dynamic/"
         <div class="pricing-card">
           <div class="pricing-header">
             <h3>Basic Package</h3>
-            <div class="price">Rp 5.500.000</div>
+            <div class="price">IDR 5,500,000</div>
             <p class="price-desc">For Small Blogs/Portals</p></div>
           <ul class="pricing-features">
             <li>✓ WordPress CMS</li>
@@ -123,10 +136,9 @@ alt_url: "/layanan/website-news-dynamic/"
 
         <!-- Standard package -->
         <div class="pricing-card featured">
-          <div class="badge">Most Popular</div>
           <div class="pricing-header">
             <h3>Standard Package</h3>
-            <div class="price">Rp 8.500.000</div>
+            <div class="price">IDR 8,500,000</div>
             <p class="price-desc">For Professional Online Media</p>
           </div>
           <ul class="pricing-features">
@@ -149,7 +161,7 @@ alt_url: "/layanan/website-news-dynamic/"
         <div class="pricing-card">
           <div class="pricing-header">
             <h3>Premium Package</h3>
-            <div class="price">Rp 15.000.000</div>
+            <div class="price">IDR 15,000,000</div>
             <p class="price-desc">Large-Scale News Portal</p>
           </div>
           <ul class="pricing-features">
@@ -177,7 +189,7 @@ alt_url: "/layanan/website-news-dynamic/"
         <div class="tech-item">
           <div class="tech-icon">🌐</div>
           <h4>WordPress</h4>
-          <p>World's most popular CMS</p>
+          <p>Open-source CMS</p>
         </div>
         <div class="tech-item">
           <div class="tech-icon">⚡</div>

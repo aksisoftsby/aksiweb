@@ -18,6 +18,7 @@ intro: "Aksi CRM gives organizations a single workspace to move opportunities, s
 og_image: '/assets/img/og/produk-aksi-crm.jpg'
 lang: en
 alt_url: "/produk/aksi-crm/"
+translation_key: product-aksi-crm
 ---
 
 <!-- Editorial Burgundy product page: Aksi CRM turns fragmented customer operations into a clear workspace. -->

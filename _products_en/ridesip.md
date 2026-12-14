@@ -20,6 +20,7 @@ intro: "RideSip helps build the meeting point between users, merchants, promotio
 og_image: '/assets/img/og/produk-ridesip.jpg'
 lang: en
 alt_url: "/produk/ridesip/"
+translation_key: product-ridesip
 ---
 
 <!-- Editorial Burgundy product page: RideSip is shown as a connected local-services operating system. -->

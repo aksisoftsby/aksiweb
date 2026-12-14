@@ -13,16 +13,15 @@ order: 13
 og_image: '/assets/img/og/portfolio-kokoh.jpg'
 lang: en
 alt_url: "/portfolio/kokoh/"
+translation_key: case-kokoh
 ---
 
-## About the Project
-
+## The problem
 Kokoh Building App is a POS system built specifically for building supply and material stores — not a generic cash register used as-is. The core problem is simple: cement is sold by the bag but stocked by the kilogram, ceramic tiles are sold by the box but measured in square meters, bricks are sold per piece but purchased per pack. Standard POS forces store owners to calculate conversions manually — and that's where stock discrepancies begin.
 
 Kokoh understands multi-level units from the ground up. Prices, stock, and receipts follow the units your customers use, while inventory stays recorded in base units. All data lives on the device: no internet, no server, no subscription.
 
-## Features That Work
-
+## The solution
 - **Fast checkout** — product catalog, search by name/SKU/barcode, grid or list view, and favorite products
 - **Multi-unit & auto conversion** — bag/kg, box/m², roll/meter, bar/pcs
 - **Three price tiers** in one product: retail, wholesale, and contractor
@@ -38,8 +37,7 @@ Kokoh understands multi-level units from the ground up. Prices, stock, and recei
 - **Backup & restore** — save or share database file, manage multiple databases
 - **Two languages** — English and Bahasa Indonesia
 
-## Results & Numbers
-
+## Result
 <div class="metrics-grid">
   <div class="metric-item">
     <strong>100% offline</strong>
@@ -67,8 +65,7 @@ Kokoh understands multi-level units from the ground up. Prices, stock, and recei
   </div>
 </div>
 
-## Technical Notes
-
+## How it is built
 The app runs standalone on Android with no online account, no analytics, and no ads. Receipts and reports are generated as PDFs on the device and shared via other apps — including WhatsApp. Backups are database files that can be saved to device storage or shared, so data stays portable without a server. Privacy policy: [aksisoft.web.id/privacy-policy/](https://aksisoft.web.id/privacy-policy/).
 
 The app was recently published on Google Play; download numbers are not claimed on this page.

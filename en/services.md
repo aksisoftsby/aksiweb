@@ -1,12 +1,13 @@
 ---
 layout: page
 title: "Our Services"
-description: "Digital marketing solutions and professional website development for your business"
+description: "Eight services from one team: websites, custom software, Android apps, SEO, email marketing, ads and video editing."
 eyebrow: "Services"
 permalink: /en/services/
 og_image: '/assets/img/og/layanan-og.jpg'
 lang: en
 alt_url: "/layanan/"
+translation_key: services-index
 ---
 
 <style>
@@ -49,7 +50,7 @@ alt_url: "/layanan/"
   <div class="price-table-row row-3">
   <div class="package-card">
     <h4>Basic Package</h4>
-    <div class="price">Rp 1.500.000</div>
+    <div class="price">IDR 1,500,000</div>
     <ul>
       <li>1 Landing Page</li>
       <li>Responsive Design (Mobile-Friendly)</li>
@@ -63,7 +64,7 @@ alt_url: "/layanan/"
   
   <div class="package-card">
     <h4>Standard Package</h4>
-    <div class="price">Rp 3.000.000</div>
+    <div class="price">IDR 3,000,000</div>
     <ul>
       <li>3-5 Pages (Home, About, Services, Contact)</li>
       <li>Custom Premium Design</li>
@@ -78,7 +79,7 @@ alt_url: "/layanan/"
   
   <div class="package-card">
     <h4>Premium Package</h4>
-    <div class="price">Rp 5.000.000</div><ul>
+    <div class="price">IDR 5,000,000</div><ul>
  <li>Unlimited Pages</li>
       <li>Exclusive Custom Design</li>
       <li>Multi-language Support</li>
@@ -102,7 +103,7 @@ alt_url: "/layanan/"
   <div class="price-table-row row-3">
   <div class="package-card">
     <h4>News Basic Package</h4>
-    <div class="price">Rp 4.500.000</div>
+    <div class="price">IDR 4,500,000</div>
     <ul>
       <li>CMS Admin Panel (Login Dashboard)</li>
       <li>Article Categories & Tags</li>
@@ -118,7 +119,7 @@ alt_url: "/layanan/"
   
   <div class="package-card">
     <h4>News Pro Package</h4>
-    <div class="price">Rp 7.500.000</div>
+    <div class="price">IDR 7,500,000</div>
     <ul>
       <li>CMS Multi-user (Editor, Author, Admin)</li>
       <li>Unlimited Categories & Tag System</li>
@@ -136,7 +137,7 @@ alt_url: "/layanan/"
   
   <div class="package-card">
     <h4>News Enterprise Package</h4>
-    <div class="price">Rp 12.000.000</div>
+    <div class="price">IDR 12,000,000</div>
     <ul>
       <li>Custom CMS with Full Features</li>
       <li>Multi-author with Role Management</li>
@@ -436,7 +437,7 @@ alt_url: "/layanan/"
   <div class="price-table-row row-3">
   <div class="package-card">
     <h4>Starter Package</h4>
-    <div class="price">Rp 2.000.000 / month</div>
+    <div class="price">IDR 2,000,000 / month</div>
     <ul>
       <li>Setup 1 Search Ads Campaign</li>
       <li>Max 10 Keywords</li>
@@ -451,7 +452,7 @@ alt_url: "/layanan/"
   
   <div class="package-card">
     <h4>Business Package</h4>
-    <div class="price">Rp 4.000.000 / month</div>
+    <div class="price">IDR 4,000,000 / month</div>
     <ul>
       <li>Setup 3 Campaigns (Search + Display)</li>
       <li>Max 50 Keywords</li>
@@ -467,7 +468,7 @@ alt_url: "/layanan/"
   
   <div class="package-card">
     <h4>Enterprise Package</h4>
-    <div class="price">Rp 8.000.000 / month</div>
+    <div class="price">IDR 8,000,000 / month</div>
     <ul>
       <li>Unlimited Campaigns (Search, Display, Shopping, Video)</li>
       <li>Unlimited Keywords</li>
@@ -512,7 +513,7 @@ alt_url: "/layanan/"
   <div class="price-table-row row-3">
   <div class="package-card">
     <h4>Facebook &amp; Instagram Package</h4>
-    <div class="price">Rp 2.500.000 / month</div>
+    <div class="price">IDR 2,500,000 / month</div>
     <ul>
       <li>Facebook &amp; Instagram Ads Setup</li>
       <li>3 Creative Variations (Image/Video)</li>
@@ -528,7 +529,7 @@ alt_url: "/layanan/"
   
   <div class="package-card">
     <h4>Multi-Platform Package</h4>
-    <div class="price">Rp 5.000.000 / month</div>
+    <div class="price">IDR 5,000,000 / month</div>
     <ul>
       <li>Facebook, Instagram &amp; TikTok Ads</li>
       <li>5 Creative Variations per Platform</li>
@@ -545,7 +546,7 @@ alt_url: "/layanan/"
   
   <div class="package-card">
     <h4>Premium Social Package</h4>
-    <div class="price">Rp 10.000.000 / month</div>
+    <div class="price">IDR 10,000,000 / month</div>
     <ul>
       <li>All Platforms (FB, IG, TikTok, LinkedIn, Twitter)</li>
       <li>Unlimited Creative Variations</li>

@@ -19,6 +19,7 @@ intro: "MuslimHub is an Islamic portal you can use without an account and at no 
 og_image: '/assets/img/og/produk-muslimhub.jpg'
 lang: en
 alt_url: "/produk/muslimhub/"
+translation_key: product-muslimhub
 ---
 
 <section class="product-section reveal-section">

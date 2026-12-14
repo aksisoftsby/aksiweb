@@ -7,6 +7,7 @@ permalink: /en/portfolio/
 og_image: '/assets/img/og/portfolio-og.jpg'
 lang: en
 alt_url: "/portfolio/"
+translation_key: portfolio-index
 ---
 
 {% assign sorted_portfolio = site.portfolio_en | sort: 'order' %}

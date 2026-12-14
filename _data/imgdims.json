@@ -1,4 +1,8 @@
 {
+"/assets/img/aksisoft-hero-banner.webp": {
+"h": 941,
+"w": 1672
+},
 "/assets/img/aksisoft-hero-burgundy.webp": {
 "h": 698,
 "w": 1240
@@ -423,6 +427,14 @@
 "h": 560,
 "w": 1400
 },
+"/assets/img/erp-hero-desktop.webp": {
+"h": 900,
+"w": 1440
+},
+"/assets/img/erp-hero-mobile.webp": {
+"h": 1378,
+"w": 800
+},
 "/assets/img/favicon-16.png": {
 "h": 16,
 "w": 16
@@ -619,6 +631,10 @@
 "h": 630,
 "w": 1200
 },
+"/assets/img/og/portfolio-bimbelhub.jpg": {
+"h": 630,
+"w": 1200
+},
 "/assets/img/og/portfolio-dadu-dungeon.jpg": {
 "h": 630,
 "w": 1200
@@ -643,6 +659,10 @@
 "h": 630,
 "w": 1200
 },
+"/assets/img/og/portfolio-kokoh.jpg": {
+"h": 630,
+"w": 1200
+},
 "/assets/img/og/portfolio-muslimhub-app.jpg": {
 "h": 630,
 "w": 1200
@@ -656,6 +676,10 @@
 "w": 1200
 },
 "/assets/img/og/portfolio-tokogrosirbest.jpg": {
+"h": 630,
+"w": 1200
+},
+"/assets/img/og/portfolio-verdant-wing.jpg": {
 "h": 630,
 "w": 1200
 },
@@ -921,14 +945,6 @@
 },
 "/assets/img/og/website-weddingvellune.jpg": {
 "h": 630,
-"w": 1200
-},
-"/assets/img/portfolio/TEST-aksi-file-manager-berkas.webp": {
-"h": 791,
-"w": 1200
-},
-"/assets/img/portfolio/TEST-aksi-file-manager.webp": {
-"h": 843,
 "w": 1200
 },
 "/assets/img/portfolio/aksi-file-manager-arsip.webp": {

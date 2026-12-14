@@ -6,6 +6,21 @@ permalink: /en/services/social-media-ads/
 og_image: '/assets/img/og/layanan-social-media-ads.jpg'
 lang: en
 alt_url: "/layanan/social-media-ads/"
+translation_key: service-social-media-ads
+faq:
+  - q: "What is the minimum ad budget?"
+    a: "Minimum recommendation of IDR 3,000,000 - 5,000,000/month per platform for optimal results. Ad budget is paid directly to the platform (Meta, TikTok, LinkedIn)."
+  - q: "Which platform is best for my business?"
+    a: "Depends on target audience and goals. B2C: FB/IG/TikTok. B2B: LinkedIn. E-commerce: FB/IG/TikTok with Shopping ads. We'll advise after audit."
+  - q: "Do you create ad content?"
+    a: "We provide creative direction, consultation, and copywriting. For production (photo/video), add-on service available or you can provide your own."
+  - q: "How long until we see results?"
+    a: "For traffic/awareness: immediate. For conversions/sales: 2-4 weeks for testing and optimization phase."
+  - q: "How is reporting done?"
+    a: "Weekly/bi-weekly report depending on package, plus access to real-time dashboard. Monthly strategy review meeting also included."
+  - q: "Can we switch platforms?"
+    a: "Yes! In Business and Enterprise packages, you can allocate budget flexibly across platforms based on performance."
+
 ---
 
 <div class="service-detail-page">
@@ -88,7 +103,7 @@ alt_url: "/layanan/social-media-ads/"
         <div class="platform-card linkedin">
           <div class="platform-icon">💼</div>
           <h3>LinkedIn Ads</h3>
-          <p>The best platform for B2B marketing. Target professionals by industry, job title, and company.</p>
+          <p>Used for B2B targeting by industry, job title and company size.</p>
           <ul>
             <li>✓ Sponsored Content</li>
             <li>✓ Message Ads</li>
@@ -145,11 +160,11 @@ alt_url: "/layanan/social-media-ads/"
         <div class="pricing-card">
           <div class="pricing-header">
             <h3>Starter Package</h3>
-            <div class="price">Rp 3.000.000<span>/month</span></div>
-            <p class="price-desc">For SMEs & Startups</p>
+            <div class="price">IDR 3,000,000<span>/month</span></div>
+            <p class="price-desc">For small teams and startups</p>
           </div>
           <ul class="pricing-features">
-            <li>✓ Ad Budget up to Rp 10 Million</li>
+            <li>✓ Ad Budget up to IDR 10,000,000</li>
             <li>✓ 1 Platform (FB/IG/TikTok)</li>
             <li>✓ 2 Ad Campaigns</li>
             <li>✓ Audience Research Basic</li>
@@ -165,14 +180,13 @@ alt_url: "/layanan/social-media-ads/"
 
         <!-- Business package -->
         <div class="pricing-card featured">
-          <div class="badge">Most Popular</div>
           <div class="pricing-header">
             <h3>Business Package</h3>
-            <div class="price">Rp 6.000.000<span>/month</span></div>
+            <div class="price">IDR 6,000,000<span>/month</span></div>
             <p class="price-desc">For Growing Businesses</p>
           </div>
           <ul class="pricing-features">
-            <li>✓ Ad Budget up to Rp 50 Million</li>
+            <li>✓ Ad Budget up to IDR 50,000,000</li>
             <li>✓ 2 Platforms</li>
             <li>✓ 5 Ad Campaigns</li>
             <li>✓ Advanced Audience Research</li>
@@ -190,7 +204,7 @@ alt_url: "/layanan/social-media-ads/"
         <div class="pricing-card">
           <div class="pricing-header">
             <h3>Enterprise Package</h3>
-            <div class="price">Rp 12.000.000<span>/month</span></div><p class="price-desc">For Brands & Corporations</p>
+            <div class="price">IDR 12,000,000<span>/month</span></div><p class="price-desc">For Brands & Corporations</p>
           </div>
           <ul class="pricing-features">
             <li>✓ Unlimited Ad Budget</li>
@@ -274,7 +288,7 @@ alt_url: "/layanan/social-media-ads/"
       <h2>Frequently Asked Questions</h2>
       <div class="faq-item">
         <h4>What is the minimum ad budget?</h4>
-        <p>Minimum recommendation of Rp 3-5 million/month per platform for optimal results. Ad budget is paid directly to the platform (Meta, TikTok, LinkedIn).</p>
+        <p>Minimum recommendation of IDR 3,000,000 - 5,000,000/month per platform for optimal results. Ad budget is paid directly to the platform (Meta, TikTok, LinkedIn).</p>
       </div>
       <div class="faq-item">
         <h4>Which platform is best for my business?</h4><p>Depends on target audience and goals. B2C: FB/IG/TikTok. B2B: LinkedIn. E-commerce: FB/IG/TikTok with Shopping ads. We'll advise after audit.</p>

@@ -1,11 +1,12 @@
 ---
 layout: default
 title: "Video Content Creation Services"
-description: "Video content creation services for social media content, product promotions, company profiles, and business needs with professional results."
+description: "Video content creation services for social media content, product promotions, company profiles, and business needs, delivered as finished files ready to upload."
 permalink: /en/services/video-editing/
 og_image: '/assets/img/og/layanan-video-editing.jpg'
 lang: en
 alt_url: "/layanan/video-editing/"
+translation_key: service-video-editing
 ---
 
 <div class="service-detail-page">
@@ -29,7 +30,7 @@ alt_url: "/layanan/video-editing/"
       <div class="pricing-card"><div class="pricing-header"><h3>Reels / Shorts Package</h3><div class="price">{{ site.service_prices_en.video_short }}</div><p class="price-desc">Short vertical content for social media</p></div><ul class="pricing-features"><li>✓ 1 video up to 60 seconds</li><li>✓ 9:16 format</li><li>✓ Editing of up to 5 minutes of footage</li><li>✓ Subtitles and simple text</li><li>✓ Background music from client assets/licensed library</li><li>✓ 1 minor revision</li><li>✓ Estimated 3 business days</li></ul><a href="/en/contact/?subject=Reels%20Video%20Package" class="btn btn-primary">Order Package</a></div>
       <div class="pricing-card featured"><div class="badge">Popular Choice</div><div class="pricing-header"><h3>Promo Package</h3><div class="price">{{ site.service_prices_en.video_promo }}</div><p class="price-desc">For product and business promotion</p></div><ul class="pricing-features"><li>✓ 1 promo video up to 3 minutes</li><li>✓ Landscape or portrait format</li><li>✓ Editing of up to 20 minutes of footage</li><li>✓ Color correction, subtitles, and simple graphics</li><li>✓ Intro/outro with logo</li><li>✓ 2x minor revisions</li><li>✓ Estimated 5–7 business days</li></ul><a href="/en/contact/?subject=Promo%20Video%20Package" class="btn btn-primary">Order Package</a></div>
       <div class="pricing-card"><div class="pricing-header"><h3>Company Profile Package</h3><div class="price">{{ site.service_prices_en.video_company }}</div><p class="price-desc">Brand story for company profile</p></div><ul class="pricing-features"><li>✓ 1 video up to 5 minutes</li><li>✓ Flow planning from client brief and footage</li><li>✓ Editing up to 45 minutes of footage</li><li>✓ Color grading, subtitles, and brand graphics</li><li>✓ 2 aspect ratios (16:9 and 9:16)</li><li>✓ 3x minor revisions</li><li>✓ Estimated 7–10 business days</li></ul><a href="/en/contact/?subject=Company%20Profile%20Video%20Package" class="btn btn-primary">Consultation</a></div>
-    </div><p class="section-note">Footage, final script, logo, and brand guidelines provided by client. Filming, professional voice-over, complex animation, and concept-change revisions billed separately upon approval.</p></div>
+    </div><p class="section-note">Footage, final script, logo, and brand guidelines provided by client. Filming, voice-over, complex animation, and concept-change revisions billed separately upon approval.</p></div>
     <div class="process-section"><h2>Workflow</h2><div class="timeline"><div class="timeline-item"><div class="timeline-number">1</div><h4>Brief</h4><p>Define goals, audience, platform, duration, and references.</p></div><div class="timeline-item"><div class="timeline-number">2</div><h4>Materials</h4><p>Send footage, logo, script, and supporting assets.</p></div><div class="timeline-item"><div class="timeline-number">3</div><h4>Editing</h4><p>We assemble the video and send a preview for review.</p></div><div class="timeline-item"><div class="timeline-number">4</div><h4>Finalization</h4><p>Revisions per package, then deliver final files.</p></div></div></div>
     <div class="video-gallery-section">
       <h2>Video Content Creator Gallery</h2>

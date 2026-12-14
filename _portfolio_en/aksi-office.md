@@ -1,6 +1,6 @@
 ---
 layout: portfolio-en
-title: "Aksi Office — Word, Excel & PDF Offline"
+title: "Aksi Office — offline Office file editor"
 description: "Offline office app: create and edit Word, Excel, PowerPoint, plus PDF tools and OCR scan. No subscription, no internet required."
 category: "Android App"
 image: /assets/img/portfolio/aksi-office.webp
@@ -13,16 +13,15 @@ order: 11
 og_image: '/assets/img/og/portfolio-aksi-office.jpg'
 lang: en
 alt_url: "/portfolio/aksi-office/"
+translation_key: case-aksi-office
 ---
 
-## About the Project
-
+## The problem
 Aksi Office is an Android office suite that works **offline and without a subscription**. It covers the four everyday essentials: Word documents, Excel spreadsheets, PowerPoint presentations, and PDF tools. Files you create stay on your device and can be shared immediately.
 
-The app is built for users who don’t want to rely on paid cloud services: students, teachers, SME owners, and office workers who need to open or edit documents when there’s no connection.
+The app is built for users who don’t want to rely on paid cloud services: students, teachers, shop owners and office staff who need to open or edit documents when there’s no connection.
 
-## Features That Work
-
+## The solution
 - **Document (Word)** — create and edit `.docx` with text formatting, font choices, images, and tables
 - **Spreadsheet (Excel)** — full grid with SUM and AVERAGE formulas, Home/Insert/Formula/Data ribbons, plus filter and sort
 - **Presentation (PowerPoint)** — create slides, edit text, and change colors
@@ -32,8 +31,7 @@ The app is built for users who don’t want to rely on paid cloud services: stud
 - **Indonesian interface**, lightweight launch, and battery-friendly
 - **100% offline** — no process waits for a connection
 
-## Results & Numbers
-
+## Result
 <div class="metrics-grid">
   <div class="metric-item">
     <strong>4 core formats</strong>
@@ -63,8 +61,7 @@ The app is built for users who don’t want to rely on paid cloud services: stud
 
 The app launched on October 30, 2026, so Play Store download numbers are still small; this page does not claim a user count. What can be verified is the feature coverage and the Data Safety declaration that the app collects no data.
 
-## Technical Notes
-
+## How it is built
 - Public release via Google Play with package `id.aksisoft.office`, category Productivity, age rating 3+
 - Files stored on device storage; no accounts, no cloud sync
 - Per Play’s Data Safety, the app does not collect or share user data
