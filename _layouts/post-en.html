@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <p class="eyebrow">Notes</p>
+    <h1>{{ page.title }}</h1>
+    <p class="post-meta">{{ page.date | date: "%-d %B %Y" }}{% if page.reading_time %} · {{ page.reading_time }}{% endif %}</p>
+  </header>
+  <div class="post-content">
+    {{ content }}
+  </div>
+  <div class="article-cta">
+    <p><strong>Need this built rather than explained?</strong> Send a page list or a workflow description and you get a written scope with inclusions, exclusions and a price.</p>
+    <div class="hero-actions">
+      <a href="{{ '/en/contact/' | relative_url }}" class="btn btn-primary">Send a brief</a>
+      <a href="{{ '/en/pricing/' | relative_url }}" class="btn btn-outline">See pricing</a>
+    </div>
+  </div>
+</article>
