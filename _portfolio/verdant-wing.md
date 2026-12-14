@@ -12,6 +12,7 @@ gallery:
 order: 14
 og_image: '/assets/img/og/portfolio-verdant-wing.jpg'
 alt_url: "/en/portfolio/verdant-wing/"
+translation_key: case-verdant-wing
 
 ---
 

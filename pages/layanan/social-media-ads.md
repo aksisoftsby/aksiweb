@@ -5,6 +5,7 @@ description: Layanan manajemen iklan media sosial profesional di Facebook, Insta
 permalink: /layanan/social-media-ads/
 og_image: '/assets/img/og/layanan-social-media-ads.jpg'
 alt_url: "/en/services/social-media-ads/"
+translation_key: service-social-media-ads
 
 ---
 

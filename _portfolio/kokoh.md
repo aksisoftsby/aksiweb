@@ -12,6 +12,7 @@ gallery:
 order: 13
 og_image: '/assets/img/og/portfolio-kokoh.jpg'
 alt_url: "/en/portfolio/kokoh/"
+translation_key: case-kokoh
 
 ---
 

@@ -9,6 +9,7 @@ site_label: Google Play
 order: 5
 og_image: '/assets/img/og/portfolio-kasirstok.jpg'
 alt_url: "/en/portfolio/kasirstok/"
+translation_key: case-kasirstok
 
 ---
 

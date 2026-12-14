@@ -17,6 +17,7 @@ hero_alt: Contoh beranda website sekolah dengan informasi PPDB online
 intro: WebSekolah menjadi rumah informasi digital bagi sekolah sekaligus jalur awal bagi calon peserta didik. Profil, program, berita, galeri, kontak, formulir PPDB, dan cek status disusun untuk membantu orang tua mendapatkan konteks tanpa harus berpindah-pindah kanal.
 og_image: '/assets/img/og/produk-websekolah.jpg'
 alt_url: "/en/products/websekolah/"
+translation_key: product-websekolah
 
 ---
 

@@ -14,6 +14,7 @@ gallery:
 order: 8
 og_image: '/assets/img/og/portfolio-eventmedia.jpg'
 alt_url: "/en/portfolio/eventmedia/"
+translation_key: case-eventmedia
 
 ---
 

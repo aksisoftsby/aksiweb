@@ -30,10 +30,16 @@
     </nav>
     <div class="footer-meta">
       <a href="https://wa.me/6281335206389" target="_blank" rel="noopener noreferrer">WhatsApp →</a>
+      {%- unless ui_lang == 'en' %}
       <a href="{{ '/payment/' | relative_url }}">{{ foot_pay }}</a>
-      <a href="https://aksisoft.web.id" target="_blank" rel="noopener noreferrer">aksisoft.web.id</a>
+      {%- endunless %}
+      {%- assign foot_host = site.url | remove_first: 'https://' | remove_first: 'http://' -%}
+      <a href="{{ site.url }}/" target="_blank" rel="noopener noreferrer">{{ foot_host }}</a>
       <span>© {{ site.time | date: '%Y' }} {{ foot_rights }}</span>
+      {%- assign foot_pair = site.data.translations[page.translation_key] -%}
+      {%- if foot_pair %}
       <div class="footer-lang"><span>Language:</span>{% include langswitch.html %}</div>
+      {%- endif %}
     </div>
   </div>
   <div class="footer-bottom">

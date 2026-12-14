@@ -17,6 +17,7 @@ hero_alt: Layar masuk AksiSoft POS Platform
 intro: AksiSoft POS ditujukan untuk operasi retail yang membutuhkan kejelasan transaksi dan akuntabilitas pergerakan stok. Pengguna masuk ke workspace sesuai peran agar proses kasir, inventori, pembelian, dan pelaporan dapat berjalan lebih terarah.
 og_image: '/assets/img/og/produk-aksisoft-pos.jpg'
 alt_url: "/en/products/aksisoft-pos/"
+translation_key: product-aksisoft-pos
 
 ---
 

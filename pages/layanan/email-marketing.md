@@ -5,6 +5,7 @@ description: Layanan email marketing terpadu untuk membangun hubungan pelanggan,
 permalink: /layanan/email-marketing/
 og_image: '/assets/img/og/layanan-email-marketing.jpg'
 alt_url: "/en/services/email-marketing/"
+translation_key: service-email-marketing
 
 ---
 

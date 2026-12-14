@@ -6,6 +6,7 @@ eyebrow: Layanan
 permalink: /layanan/
 og_image: '/assets/img/og/layanan-og.jpg'
 alt_url: "/en/services/"
+translation_key: services-index
 
 ---
 

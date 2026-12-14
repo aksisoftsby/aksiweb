@@ -5,6 +5,7 @@ description: Rangkaian produk digital Aksisoft untuk mobilitas, operasi pelangga
 permalink: /produk/
 og_image: '/assets/img/og/produk-og.jpg'
 alt_url: "/en/products/"
+translation_key: products-index
 
 ---
 

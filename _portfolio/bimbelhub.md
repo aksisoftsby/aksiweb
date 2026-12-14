@@ -12,6 +12,7 @@ gallery:
 order: 12
 og_image: '/assets/img/og/portfolio-bimbelhub.jpg'
 alt_url: "/en/portfolio/bimbelhub/"
+translation_key: case-bimbelhub
 
 ---
 

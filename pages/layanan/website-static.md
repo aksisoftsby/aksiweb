@@ -5,6 +5,7 @@ description: Layanan pembuatan website static profesional dengan performa tinggi
 permalink: /layanan/website-static/
 og_image: '/assets/img/og/layanan-website-static.jpg'
 alt_url: "/en/services/website-static/"
+translation_key: service-website-static
 
 ---
 

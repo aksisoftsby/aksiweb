@@ -6,6 +6,7 @@ eyebrow: Tentang
 permalink: /tentang/
 og_image: '/assets/img/og/tentang-og.jpg'
 alt_url: "/en/about/"
+translation_key: about
 
 ---
 

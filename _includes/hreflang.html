@@ -1,0 +1,18 @@
+{%- comment -%}
+  _includes/hreflang.html — hreflang resiprokal dari _data/translations.yml.
+
+  Dipakai hanya kalau halaman punya front matter translation_key dan key itu
+  ada di data. Halaman tanpa padanan tidak memancarkan hreflang sama sekali
+  (bukan menunjuk ke beranda). x-default selalu versi Inggris.
+{%- endcomment -%}
+{%- assign hreflang_key = page.translation_key -%}
+{%- if hreflang_key -%}
+  {%- assign hreflang_pair = site.data.translations[hreflang_key] -%}
+{%- endif -%}
+{%- if hreflang_pair -%}
+{%- assign hreflang_id = hreflang_pair.id | append: '' -%}
+{%- assign hreflang_en = hreflang_pair.en | append: '' -%}
+<link rel="alternate" hreflang="id" href="{{ hreflang_id | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ hreflang_en | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ hreflang_en | absolute_url }}">
+{%- endif -%}

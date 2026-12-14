@@ -5,6 +5,7 @@ description: Pengembangan aplikasi custom dan Android untuk mendigitalisasi pros
 permalink: /layanan/aplikasi-custom-android/
 og_image: '/assets/img/og/layanan-aplikasi-custom-android.jpg'
 alt_url: "/en/services/custom-app-android/"
+translation_key: service-custom-app-android
 
 ---
 

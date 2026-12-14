@@ -5,6 +5,7 @@ description: Layanan pembuatan website berita dinamis dengan CMS lengkap, update
 permalink: /layanan/website-news-dynamic/
 og_image: '/assets/img/og/layanan-website-news-dynamic.jpg'
 alt_url: "/en/services/website-news-dynamic/"
+translation_key: service-website-news-dynamic
 
 ---
 

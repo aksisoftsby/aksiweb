@@ -19,6 +19,7 @@ hero_alt: Tampilan beranda RideSip Superapp
 intro: RideSip membantu membangun titik temu antara pengguna, merchant, promosi, dan layanan pengantaran. Antarmuka publiknya memperlihatkan pencarian layanan, katalog partner, voucher, dan jalur akses admin dalam satu ekosistem.
 og_image: '/assets/img/og/produk-ridesip.jpg'
 alt_url: "/en/products/ridesip/"
+translation_key: product-ridesip
 
 ---
 

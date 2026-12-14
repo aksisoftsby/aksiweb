@@ -12,6 +12,7 @@ gallery:
 order: 3
 og_image: '/assets/img/og/portfolio-yoterpal.jpg'
 alt_url: "/en/portfolio/yoterpal/"
+translation_key: case-yoterpal
 
 ---
 

@@ -12,6 +12,7 @@ gallery:
 order: 9
 og_image: '/assets/img/og/portfolio-dadu-dungeon.jpg'
 alt_url: "/en/portfolio/dadu-dungeon/"
+translation_key: case-dadu-dungeon
 
 ---
 

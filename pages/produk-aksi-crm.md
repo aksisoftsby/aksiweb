@@ -17,6 +17,7 @@ hero_alt: Layar akses Aksi CRM
 intro: Aksi CRM memberi organisasi satu ruang kerja untuk menggerakkan peluang, dokumen penjualan, pekerjaan delivery, dan dukungan pelanggan. Semua modul ditempatkan pada alur yang sama agar perpindahan antar-tim tidak menghilangkan konteks.
 og_image: '/assets/img/og/produk-aksi-crm.jpg'
 alt_url: "/en/products/aksi-crm/"
+translation_key: product-aksi-crm
 
 ---
 

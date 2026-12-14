@@ -1,10 +1,22 @@
-{%- comment -%} Pemilih bahasa ID / EN. Pakai page.lang + page.alt_url. {%- endcomment -%}
+{%- comment -%}
+  _includes/langswitch.html — pemilih bahasa ID / EN.
+
+  Tujuan tautan selalu padanan halaman sebenarnya (dari _data/translations.yml
+  lewat translation_key), bukan beranda. Halaman yang tidak punya padanan
+  bahasa lain tidak menampilkan pemilih sama sekali.
+{%- endcomment -%}
+{%- assign switch_key = page.translation_key -%}
+{%- if switch_key -%}
+  {%- assign switch_pair = site.data.translations[switch_key] -%}
+{%- endif -%}
+{%- if switch_pair -%}
 <div class="lang-switch" role="group" aria-label="Language / Bahasa">
   {%- if page.lang == 'en' -%}
-    <a href="{{ page.alt_url | default: '/' | relative_url }}" hreflang="id" lang="id">ID</a>
+    <a href="{{ switch_pair.id | relative_url }}" hreflang="id" lang="id">ID</a>
     <span class="is-current" aria-current="true">EN</span>
   {%- else -%}
     <span class="is-current" aria-current="true">ID</span>
-    <a href="{{ page.alt_url | default: '/en/' | relative_url }}" hreflang="en" lang="en">EN</a>
+    <a href="{{ switch_pair.en | relative_url }}" hreflang="en" lang="en">EN</a>
   {%- endif -%}
 </div>
+{%- endif -%}

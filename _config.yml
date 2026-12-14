@@ -5,6 +5,7 @@ url: "https://aksisoft.web.id"
 baseurl: "/"
 lang: id-ID
 locale: id_ID
+locale_en: en_AU
 timezone: Asia/Jakarta
 logo: /assets/img/og/aksisoft-og.jpg
 og_image: /assets/img/og/aksisoft-og.jpg
@@ -54,6 +55,9 @@ collections:
   products_en:
     output: true
     permalink: /en/products/:name/
+  posts_en:
+    output: true
+    permalink: /en/blog/:title/
   websites:
     output: true
     permalink: /website/:name/
@@ -172,8 +176,12 @@ nav_en:
         url: /en/products/ai-chat/
       - title: Aksisoft ERP
         url: /en/products/aksisoft-erp/
+  - title: Pricing
+    url: /en/pricing/
   - title: Portfolio
     url: /en/portfolio/
+  - title: Blog
+    url: /en/blog/
   - title: Store
     url: https://tokogrosirbest.aksisoft.web.id/
   - title: About

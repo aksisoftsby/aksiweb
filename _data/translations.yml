@@ -1,0 +1,111 @@
+# Pasangan halaman ID <-> EN. Dipakai _includes/hreflang.html dan
+# _includes/langswitch.html. Key = page.translation_key.
+# Halaman tanpa translation_key tidak memancarkan hreflang.
+about:
+  id: "/tentang/"
+  en: "/en/about/"
+case-aksi-file-manager:
+  id: "/portfolio/aksi-file-manager/"
+  en: "/en/portfolio/aksi-file-manager/"
+case-aksi-office:
+  id: "/portfolio/aksi-office/"
+  en: "/en/portfolio/aksi-office/"
+case-bimbelhub:
+  id: "/portfolio/bimbelhub/"
+  en: "/en/portfolio/bimbelhub/"
+case-dadu-dungeon:
+  id: "/portfolio/dadu-dungeon/"
+  en: "/en/portfolio/dadu-dungeon/"
+case-devicescope:
+  id: "/portfolio/devicescope/"
+  en: "/en/portfolio/devicescope/"
+case-editor-id:
+  id: "/portfolio/editor-id/"
+  en: "/en/portfolio/editor-id/"
+case-editor-id-app:
+  id: "/portfolio/editor-id-app/"
+  en: "/en/portfolio/editor-id-app/"
+case-eventmedia:
+  id: "/portfolio/eventmedia/"
+  en: "/en/portfolio/eventmedia/"
+case-kasirstok:
+  id: "/portfolio/kasirstok/"
+  en: "/en/portfolio/kasirstok/"
+case-kokoh:
+  id: "/portfolio/kokoh/"
+  en: "/en/portfolio/kokoh/"
+case-muslimhub-app:
+  id: "/portfolio/muslimhub-app/"
+  en: "/en/portfolio/muslimhub-app/"
+case-surendo:
+  id: "/portfolio/surendo/"
+  en: "/en/portfolio/surendo/"
+case-tokogrosirbest:
+  id: "/portfolio/tokogrosirbest/"
+  en: "/en/portfolio/tokogrosirbest/"
+case-verdant-wing:
+  id: "/portfolio/verdant-wing/"
+  en: "/en/portfolio/verdant-wing/"
+case-yoterpal:
+  id: "/portfolio/yoterpal/"
+  en: "/en/portfolio/yoterpal/"
+contact:
+  id: "/kontak/"
+  en: "/en/contact/"
+home:
+  id: "/"
+  en: "/en/"
+portfolio-index:
+  id: "/portfolio/"
+  en: "/en/portfolio/"
+product-ai-chat:
+  id: "/produk/ai-chat/"
+  en: "/en/products/ai-chat/"
+product-aksi-crm:
+  id: "/produk/aksi-crm/"
+  en: "/en/products/aksi-crm/"
+product-aksisoft-erp:
+  id: "/produk/aksisoft-erp/"
+  en: "/en/products/aksisoft-erp/"
+product-aksisoft-pos:
+  id: "/produk/aksisoft-pos/"
+  en: "/en/products/aksisoft-pos/"
+product-muslimhub:
+  id: "/produk/muslimhub/"
+  en: "/en/products/muslimhub/"
+product-ridesip:
+  id: "/produk/ridesip/"
+  en: "/en/products/ridesip/"
+product-websekolah:
+  id: "/produk/websekolah/"
+  en: "/en/products/websekolah/"
+products-index:
+  id: "/produk/"
+  en: "/en/products/"
+service-custom-app-android:
+  id: "/layanan/aplikasi-custom-android/"
+  en: "/en/services/custom-app-android/"
+service-email-marketing:
+  id: "/layanan/email-marketing/"
+  en: "/en/services/email-marketing/"
+service-google-ads:
+  id: "/layanan/google-ads/"
+  en: "/en/services/google-ads/"
+service-seo-website:
+  id: "/layanan/seo-website/"
+  en: "/en/services/seo-website/"
+service-social-media-ads:
+  id: "/layanan/social-media-ads/"
+  en: "/en/services/social-media-ads/"
+service-video-editing:
+  id: "/layanan/video-editing/"
+  en: "/en/services/video-editing/"
+service-website-news-dynamic:
+  id: "/layanan/website-news-dynamic/"
+  en: "/en/services/website-news-dynamic/"
+service-website-static:
+  id: "/layanan/website-static/"
+  en: "/en/services/website-static/"
+services-index:
+  id: "/layanan/"
+  en: "/en/services/"

@@ -14,6 +14,7 @@ gallery:
 order: 0
 og_image: '/assets/img/og/portfolio-tokogrosirbest.jpg'
 alt_url: "/en/portfolio/tokogrosirbest/"
+translation_key: case-tokogrosirbest
 
 ---
 

@@ -12,6 +12,7 @@ gallery:
 order: 6
 og_image: '/assets/img/og/portfolio-devicescope.jpg'
 alt_url: "/en/portfolio/devicescope/"
+translation_key: case-devicescope
 
 ---
 

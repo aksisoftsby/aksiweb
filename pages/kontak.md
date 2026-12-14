@@ -6,6 +6,7 @@ eyebrow: Hubungi Kami
 permalink: /kontak/
 og_image: '/assets/img/og/kontak-og.jpg'
 alt_url: "/en/contact/"
+translation_key: contact
 
 ---
 

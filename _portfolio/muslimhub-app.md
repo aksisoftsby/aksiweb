@@ -13,6 +13,7 @@ gallery:
 order: 7
 og_image: '/assets/img/og/portfolio-muslimhub-app.jpg'
 alt_url: "/en/portfolio/muslimhub-app/"
+translation_key: case-muslimhub-app
 
 ---
 

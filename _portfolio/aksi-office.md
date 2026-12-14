@@ -12,6 +12,7 @@ gallery:
 order: 11
 og_image: '/assets/img/og/portfolio-aksi-office.jpg'
 alt_url: "/en/portfolio/aksi-office/"
+translation_key: case-aksi-office
 
 ---
 

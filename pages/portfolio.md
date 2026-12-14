@@ -6,6 +6,7 @@ eyebrow: Hasil Karya
 permalink: /portfolio/
 og_image: '/assets/img/og/portfolio-og.jpg'
 alt_url: "/en/portfolio/"
+translation_key: portfolio-index
 
 ---
 

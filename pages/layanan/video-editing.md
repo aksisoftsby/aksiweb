@@ -5,6 +5,7 @@ description: Layanan Content Creator Video untuk konten media sosial, promosi pr
 permalink: /layanan/video-editing/
 og_image: '/assets/img/og/layanan-video-editing.jpg'
 alt_url: "/en/services/video-editing/"
+translation_key: service-video-editing
 
 ---
 

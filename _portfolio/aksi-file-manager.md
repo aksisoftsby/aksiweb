@@ -12,6 +12,7 @@ gallery:
 order: 10
 og_image: '/assets/img/og/portfolio-aksi-file-manager.jpg'
 alt_url: "/en/portfolio/aksi-file-manager/"
+translation_key: case-aksi-file-manager
 
 ---
 

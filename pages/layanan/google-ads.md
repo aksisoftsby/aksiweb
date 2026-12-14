@@ -5,6 +5,7 @@ description: Layanan manajemen dan optimasi kampanye Google Ads profesional untu
 permalink: /layanan/google-ads/
 og_image: '/assets/img/og/layanan-google-ads.jpg'
 alt_url: "/en/services/google-ads/"
+translation_key: service-google-ads
 
 ---
 

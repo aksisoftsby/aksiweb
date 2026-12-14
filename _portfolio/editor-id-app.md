@@ -9,6 +9,7 @@ site_label: Google Play
 order: 4
 og_image: '/assets/img/og/portfolio-editor-id-app.jpg'
 alt_url: "/en/portfolio/editor-id-app/"
+translation_key: case-editor-id-app
 
 ---
 
