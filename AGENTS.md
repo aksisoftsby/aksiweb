@@ -262,6 +262,17 @@ Bahasa Indonesia natural, tanpa hype. "Anda" untuk pembaca. Istilah teknis boleh
 
 Format entri: `YYYY-MM-DD · commit · ringkasan`. Tambah baris baru di **atas** setiap kali deploy. Riwayat penuh: `git log --date=short --pretty="%ad %h %s" source`.
 
+### 2026-12-15 (batch artikel kota EN)
+
+- **100 halaman kota berbahasa Inggris** di koleksi baru `_seo_articles_en/`: 50 kota × 2 layanan, URL `/en/custom-website-development/<kota>/` dan `/en/custom-application-development/<kota>/`. Kota: 10 Australia, 3 Selandia Baru, 12 Inggris Raya, 15 Amerika Serikat, 4 Kanada, 1 Irlandia, 3 Jerman, 2 Belanda. Hub: `/en/locations/` (dikelompokkan per negara, 100 tautan).
+- **Isi hanya fakta yang bisa diperiksa**: zona waktu dan aturan daylight saving, mata uang, nama undang-undang privasi, dan tabel tumpang tindih jam kerja 09:00–17:00 WIB yang dihitung dari offset UTC. Tidak ada klaim klien, jumlah proyek, rating, atau jaminan peringkat.
+- **Variasi dibangkitkan, bukan disalin**: `scripts/gen-seo-en.py` memilih dari 6 pembuka, 4 susunan judul bagian, 12 blok sudut pandang per layanan, 10 butir cakupan (6 dipakai), 3 alur proses, 3 paragraf harga, 3 paragraf kepatuhan, dan 5 dari 8 FAQ per halaman. Kemiripan 5-gram antar 4.950 pasangan: rata-rata **10,7%**, median 7,6%, maksimum **59,9%** (tidak ada pasangan > 60%). Rata-rata 610 kata per halaman.
+- **Tabel jam kerja** diberi gaya di `redesign10.css` (`.seo-body table`, gulir horizontal di bawah 680px) lalu `build-css.py`.
+- **Breadcrumb** untuk dua segmen URL baru dipetakan di `_includes/breadcrumb.html` dan `_includes/seo.html` agar tidak menunjuk ke `/en/custom-website-development/` yang tidak ada; label schema menjadi "Custom website development" / "Custom application development".
+- **Tautan internal**: kedua halaman layanan inti menautkan hub dan empat kota contoh; setiap halaman kota menautkan layanan, pricing, halaman negara (kalau ada), portofolio, dan 10 kota lain.
+- **Keputusan platform**: tetap Jekyll. Build 485 halaman selesai ±10 detik, tidak ada kebutuhan database; D1 tidak dipakai karena halaman ini statis dan tidak punya pencarian/form dinamis. Tidak pindah ke subdomain `en.` karena `/en/` sudah terindeks dan hreflang ID↔EN sudah berjalan.
+- Build: **485 halaman**, sitemap bertambah 102 URL, audit **BERSIH**.
+
 ### 2026-12-15
 
 - **Situs Inggris diposisikan ulang untuk pasar luar negeri** (bukan lagi terjemahan beranda ID): `/en/` menjual dua layanan inti — **Custom Website Development** dan **Custom Application Development** — sementara SEO, email marketing, ads, dan video turun menjadi layanan pendukung. Nav EN kini Services · Products · Portfolio · Pricing · Blog · About · Contact (item **Store** dihapus).

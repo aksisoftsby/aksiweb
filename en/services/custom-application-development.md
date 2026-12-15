@@ -203,6 +203,11 @@ faq:
       </div>
     </div>
 
+    <div class="section-note">
+      <h2>Working from a specific city?</h2>
+      <p>{{ site.seo_articles_en | size }} city pages carry the local working hours, privacy rules and currency for the same service. Start with <a href="{{ '/en/locations/' | relative_url }}">all cities and countries</a>, or go straight to <a href="{{ '/en/custom-application-development/london/' | relative_url }}">London</a>, <a href="{{ '/en/custom-application-development/sydney/' | relative_url }}">Sydney</a>, <a href="{{ '/en/custom-application-development/new-york/' | relative_url }}">New York</a> or <a href="{{ '/en/custom-application-development/toronto/' | relative_url }}">Toronto</a>.</p>
+    </div>
+
     <div class="cta-section">
       <h2>Have a workflow that costs your team hours?</h2>
       <p>Describe it in a few paragraphs. You get a module list, an estimate and a first-release timeline.</p>

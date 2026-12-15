@@ -205,6 +205,11 @@ faq:
       </div>
     </div>
 
+    <div class="section-note">
+      <h2>Working from a specific city?</h2>
+      <p>{{ site.seo_articles_en | size }} city pages carry the local working hours, privacy rules and currency for the same service. Start with <a href="{{ '/en/locations/' | relative_url }}">all cities and countries</a>, or go straight to <a href="{{ '/en/custom-website-development/london/' | relative_url }}">London</a>, <a href="{{ '/en/custom-website-development/sydney/' | relative_url }}">Sydney</a>, <a href="{{ '/en/custom-website-development/new-york/' | relative_url }}">New York</a> or <a href="{{ '/en/custom-website-development/toronto/' | relative_url }}">Toronto</a>.</p>
+    </div>
+
     <div class="cta-section">
       <h2>Have a page list or a design file?</h2>
       <p>Send either. You get a scope, a price and a delivery window — no discovery workshop to sit through first.</p>

@@ -238,3 +238,13 @@
 /* CTA di dalam .content-wrap (halaman biasa seperti /en/services/) butuh padding */
 .content-wrap .cta-section{padding:clamp(26px,3.4vw,42px);text-align:left}
 .content-wrap .cta-section h2{margin-top:0}
+
+/* Tabel jam kerja di halaman kota EN (_seo_articles_en) */
+.seo-body table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:.92rem}
+.seo-body th,.seo-body td{padding:10px 12px;border-bottom:1px solid var(--color-border);text-align:left;vertical-align:top}
+.seo-body th{background:var(--color-surface);font-weight:700;color:var(--color-text);white-space:nowrap}
+.seo-body td{color:#463539}
+.seo-body td:first-child{font-weight:600;color:var(--color-text)}
+@media (max-width:680px){
+  .seo-body table{display:block;overflow-x:auto;white-space:nowrap}
+}

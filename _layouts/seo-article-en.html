@@ -1,0 +1,97 @@
+---
+layout: default
+---
+<article class="seo-article">
+  <header class="seo-head">
+    <p class="seo-badges">
+      <span class="seo-badge seo-badge-city">{{ page.city }}{% if page.region and page.region != page.city %}, {{ page.region }}{% endif %}</span>
+      <span class="seo-badge">{{ page.service_label }}</span>
+    </p>
+    <h1>{{ page.title_h1 }}</h1>
+    <p class="seo-lead">{{ page.description }}</p>
+    <div class="seo-head-actions">
+      <a class="btn btn-primary" href="{{ page.cta_url | relative_url }}">{{ page.cta_text }} <span aria-hidden="true">→</span></a>
+      <a class="btn btn-outline" href="{{ '/en/pricing/' | relative_url }}">See published prices</a>
+    </div>
+    <p class="seo-meta">Maintained by the Aksisoft team · English-language projects</p>
+  </header>
+
+  <div class="seo-body">
+    {{ content }}
+  </div>
+
+  <section class="seo-related" id="faq">
+    <h2>Questions we get from {{ page.city }} buyers</h2>
+    {% for f in page.faq %}
+    <h3>{{ f.q }}</h3>
+    <p>{{ f.a }}</p>
+    {% endfor %}
+  </section>
+
+  <aside class="seo-cta">
+    <h2>Need {{ page.service_short }} for a {{ page.city }} business?</h2>
+    <p>Send the brief in English. You get a written scope and price before any work starts, and a named contact for the whole build.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ '/en/contact/' | relative_url }}">Send a brief</a>
+      {% if page.country_url and page.country_url != '' %}
+      <a class="btn btn-outline" href="{{ page.country_url | relative_url }}">Working with {{ page.country_name }}</a>
+      {% else %}
+      <a class="btn btn-outline" href="{{ '/en/services/' | relative_url }}">All services</a>
+      {% endif %}
+    </div>
+  </aside>
+
+  <section class="seo-related">
+    <h2>Related pages</h2>
+    <ul>
+      <li><a href="{{ page.service_url | relative_url }}">{{ page.service_label }} — scope, process and prices</a></li>
+      <li><a href="{{ '/en/pricing/' | relative_url }}">Custom website and app development cost</a></li>
+      {% if page.country_url and page.country_url != '' %}
+      <li><a href="{{ page.country_url | relative_url }}">{{ page.country_name }}: time zones, privacy rules and payment</a></li>
+      {% endif %}
+      <li><a href="{{ '/en/portfolio/' | relative_url }}">Portfolio</a></li>
+      <li><a href="{{ '/en/contact/' | relative_url }}">Contact</a></li>
+    </ul>
+  </section>
+
+  <nav class="seo-siblings" aria-label="Other cities">
+    <h2>{{ page.service_label }} in other cities</h2>
+    <ul>
+      {% for s in page.siblings limit: 10 %}
+      <li><a href="{{ s.url | relative_url }}">{{ s.title }}</a></li>
+      {% endfor %}
+    </ul>
+    <p><a href="{{ '/en/locations/' | relative_url }}">All cities and countries we cover</a></p>
+  </nav>
+</article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": {{ page.title_h1 | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "serviceType": {{ page.service_label | jsonify }},
+  "areaServed": { "@type": "City", "name": {{ page.city | jsonify }}, "address": { "@type": "PostalAddress", "addressCountry": {{ page.country_code | jsonify }} } },
+  "provider": {
+    "@type": "Organization",
+    "name": "Aksisoft Media",
+    "url": {{ site.url | append: '/' | jsonify }},
+    "address": { "@type": "PostalAddress", "addressLocality": "Surabaya", "addressCountry": "ID" }
+  }
+}
+</script>
+{% if page.faq %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {% for f in page.faq %}
+    { "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+</script>
+{% endif %}

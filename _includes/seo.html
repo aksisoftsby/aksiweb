@@ -156,11 +156,15 @@
     {%- when 'portfolio' %}{%- assign crumb_name = 'Portfolio' -%}
     {%- when 'about' %}{%- assign crumb_name = 'About' -%}
     {%- when 'contact' %}{%- assign crumb_name = 'Contact' -%}
+    {%- when 'custom-website-development' %}{%- assign crumb_name = 'Custom website development' -%}
+    {%- when 'custom-application-development' %}{%- assign crumb_name = 'Custom application development' -%}
     {%- when nil %}{%- assign crumb_name = '' -%}
     {%- when '' %}{%- assign crumb_name = '' -%}
     {%- else %}{%- assign crumb_name = seg1 | capitalize -%}
   {%- endcase -%}
   {%- assign crumb_url = crumb_root | append: seg1 | append: '/' -%}
+  {%- if seg1 == 'custom-website-development' -%}{%- assign crumb_url = site.url | append: '/en/services/custom-website-development/' -%}{%- endif -%}
+  {%- if seg1 == 'custom-application-development' -%}{%- assign crumb_url = site.url | append: '/en/services/custom-application-development/' -%}{%- endif -%}
   {%- assign is_index = false -%}
   {%- if segs.size <= 3 -%}{%- assign is_index = true -%}{%- endif -%}
 {%- else -%}

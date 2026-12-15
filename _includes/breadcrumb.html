@@ -15,10 +15,15 @@
     {%- when 'portfolio' %}{%- assign crumb_name = 'Portfolio' -%}
     {%- when 'about' %}{%- assign crumb_name = 'About' -%}
     {%- when 'contact' %}{%- assign crumb_name = 'Contact' -%}
+    {%- when 'custom-website-development' %}{%- assign crumb_name = 'Custom website development' -%}
+    {%- when 'custom-application-development' %}{%- assign crumb_name = 'Custom application development' -%}
     {%- when nil %}{%- assign crumb_name = '' -%}
     {%- when '' %}{%- assign crumb_name = '' -%}
     {%- else %}{%- assign crumb_name = seg1 | capitalize -%}
   {%- endcase -%}
+  {%- assign crumb_url = home_url | append: seg1 | append: '/' -%}
+  {%- if seg1 == 'custom-website-development' -%}{%- assign crumb_url = home_url | append: 'services/custom-website-development/' -%}{%- endif -%}
+  {%- if seg1 == 'custom-application-development' -%}{%- assign crumb_url = home_url | append: 'services/custom-application-development/' -%}{%- endif -%}
   {%- assign is_detail = false -%}
   {%- if segs.size > 3 -%}{%- assign is_detail = true -%}{%- endif -%}
 {%- else -%}
@@ -44,6 +49,7 @@
     {%- when '' %}{%- assign crumb_name = '' -%}
     {%- else %}{%- assign crumb_name = seg1 | capitalize -%}
   {%- endcase -%}
+  {%- assign crumb_url = home_url | append: seg1 | append: '/' -%}
   {%- assign is_detail = false -%}
   {%- if segs.size > 2 -%}{%- assign is_detail = true -%}{%- endif -%}
 {%- endif -%}
@@ -52,7 +58,7 @@
   <a href="{{ home_url | relative_url }}">{{ home_label }}</a>
   <span aria-hidden="true">›</span>
   {%- if is_detail -%}
-    <a href="{{ home_url | relative_url }}{{ seg1 }}/">{{ crumb_name }}</a>
+    <a href="{{ crumb_url | relative_url }}">{{ crumb_name }}</a>
     <span aria-hidden="true">›</span>
     {%- assign crumb_here = page.title | default: segs[3] -%}
     {%- if page.lang == 'en' and page.product_name %}{%- assign crumb_here = page.product_name -%}{%- endif -%}

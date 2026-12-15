@@ -70,6 +70,9 @@ collections:
   seo_articles:
     output: true
     permalink: /jasa/:name/
+  seo_articles_en:
+    output: true
+    permalink: /en/locations/:name/
 
 nav:
   - title: Beranda
