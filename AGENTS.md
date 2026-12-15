@@ -262,6 +262,18 @@ Bahasa Indonesia natural, tanpa hype. "Anda" untuk pembaca. Istilah teknis boleh
 
 Format entri: `YYYY-MM-DD · commit · ringkasan`. Tambah baris baru di **atas** setiap kali deploy. Riwayat penuh: `git log --date=short --pretty="%ad %h %s" source`.
 
+### 2026-12-15
+
+- **Situs Inggris diposisikan ulang untuk pasar luar negeri** (bukan lagi terjemahan beranda ID): `/en/` menjual dua layanan inti — **Custom Website Development** dan **Custom Application Development** — sementara SEO, email marketing, ads, dan video turun menjadi layanan pendukung. Nav EN kini Services · Products · Portfolio · Pricing · Blog · About · Contact (item **Store** dihapus).
+- **Slug layanan EN baru**: `/en/services/custom-website-development/` dan `/en/services/custom-application-development/`. Slug lama (`website-static`, `custom-app-android`) menjadi halaman meta-refresh + `canonical` + `noindex` + `sitemap: false` lewat `_layouts/redirect.html` karena `jekyll-redirect-from` tidak terpasang. Kunci hreflang ke halaman ID (`/layanan/website-static/`, `/layanan/aplikasi-custom-android/`) tetap.
+- **Lima halaman negara** (tanpa halaman kota): `/en/australia/`, `/en/singapore/`, `/en/united-kingdom/`, `/en/united-states/`, `/en/europe/`. Masing-masing memuat tabel overlap jam kerja musim dingin dan musim panas, bagian aturan privasi setempat tanpa klaim sertifikasi, contoh portofolio berbeda, dan FAQ. Kemiripan teks antar halaman 10–12% (batas 60%).
+- **Halaman `/en/pricing/`** baru dengan harga awal per layanan, penjelasan termin pembayaran, dan tautan ke lima pasar. **PayPal** ditampilkan di pricing, contact, kelima halaman negara, halaman layanan, dan footer EN (menggantikan QRIS).
+- **`/en/payment/`** dibuat dengan `published: false` + `noindex`; footer EN otomatis menautkannya begitu halaman diterbitkan. Isi belum lengkap sampai pemilik mengisi alamat PayPal, mata uang, termin DP, dan kebijakan refund — daftar TODO ada di `INTERNATIONAL-TODO.md`.
+- **Empat artikel blog EN** ditulis sebagai draft `published: false` (brief untuk tim offshore, kerja lintas zona waktu AU/SG, custom website vs template, custom app vs software jadi) dan `/en/blog/` menjelaskan statusnya tanpa menautkan halaman draft.
+- **Teknis**: `_includes/hreflang.html` baru, `_includes/seo.html` menambah `hreflang` en/id/x-default dan `og:locale` per halaman, `robots.txt` menjadi Liquid, `_data/translations.yml` memetakan 36 pasang URL ID↔EN, `_layouts/post-en.html` untuk artikel EN, CSS layanan dua kolom di `redesign10.css`.
+- **Portofolio Casto Calypso**: halaman ID dan EN untuk game fighting 2D `id.aksisoft.game.castocalypso`, tiga gambar WebP (hero 1200×843 + 2 tile galeri 1200×791), og:image sendiri, entri di `_data/translations.yml`, dan bagian baru di hub `/privacy-policy/` (ID + ringkasan EN). Tidak ada klaim unduhan karena listing Play belum menampilkannya.
+- Build: **384 halaman**, 2.034 `<img>` (100% WebP lokal), sitemap 385 URL, audit **BERSIH**. Draft yang tidak tayang: `/en/payment/` + 4 artikel blog.
+
 ### 2026-12-11
 
 - **Hero beranda memakai screenshot produk**: mockup browser kini menampilkan **Aksisoft ERP** (daftar Faktur Penjualan dari akun demo Depo Bangunan Sentosa, 1440×900) dan mockup HP menampilkan dasbor ERP versi ponsel (400×689, rasio 9:15,5). Berkas baru: `assets/img/erp-hero-desktop.webp` (121 KB) dan `assets/img/erp-hero-mobile.webp` (52 KB); alt, atribut dimensi, dan preload LCP ikut diperbarui. Ilustrasi AI `aksisoft-hero-banner.webp` disimpan sebagai cadangan (tidak dipakai di beranda).
