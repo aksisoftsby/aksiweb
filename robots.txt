@@ -4,5 +4,5 @@ Disallow: /proposal/
 Disallow: /company-profile.html
 Disallow: /company-profile-en.html
 
-# Aksisoft — https://aksisoft.web.id
+# Aksisoft Media — https://aksisoft.web.id
 Sitemap: https://aksisoft.web.id/sitemap.xml
