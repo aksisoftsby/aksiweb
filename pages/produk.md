@@ -66,6 +66,13 @@ translation_key: products-index
     <p>ERP cloud untuk UMKM: penjualan, pembelian, stok per gudang, akuntansi otomatis, CRM, SDM, dan chat tim dalam satu aplikasi web.</p>
     <a href="{{ '/produk/aksisoft-erp/' | relative_url }}">Pelajari Aksisoft ERP <span aria-hidden="true">↗</span></a>
   </article>
+  <article class="product-index-card product-index-seotools">
+    <span class="product-card-no">08</span>
+    <span class="product-card-initial">SEO</span>
+    <h2>Aksisoft SEO Tools</h2>
+    <p>22 alat SEO gratis di browser untuk audit halaman, cek kecepatan, robots.txt, sitemap XML, riset keyword, dan generator markup tanpa daftar akun.</p>
+    <a href="{{ '/produk/seotools/' | relative_url }}">Pelajari SEO Tools <span aria-hidden="true">↗</span></a>
+  </article>
 </section>
 
 <section class="product-index-note reveal-section">

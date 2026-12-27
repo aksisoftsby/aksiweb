@@ -96,5 +96,19 @@
     "hero_image": "/assets/img/products/aksisoft-erp-dashboard.webp",
     "hero_alt": "Dasbor Aksisoft ERP pada akun demo Depo Bangunan Sentosa",
     "description": "Aksisoft ERP menyatukan penjualan, pembelian, stok per gudang, akuntansi otomatis, CRM, SDM, dan chat tim dalam satu aplikasi web yang bisa dibuka dari browser maupun ponsel."
+  },
+  {
+    "product_name": "Aksisoft SEO Tools",
+    "product_initial": "SEO",
+    "product_label": "Perkakas SEO gratis di browser",
+    "product_key": "seotools",
+    "product_order": 8,
+    "product_domain": "seotools.aksisoft.web.id",
+    "product_url": "https://seotools.aksisoft.web.id/",
+    "logo": "",
+    "url": "/produk/seotools/",
+    "hero_image": "/assets/img/products/seotools-banner.webp",
+    "hero_alt": "Banner Aksisoft SEO Tools dengan skor SEO 86 dan 22 alat SEO gratis",
+    "description": "Aksisoft SEO Tools menyatukan 22 alat SEO gratis di browser untuk audit halaman, cek kecepatan, robots.txt, sitemap XML, riset keyword, dan generator markup tanpa perlu daftar akun."
   }
 ]

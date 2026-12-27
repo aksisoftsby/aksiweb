@@ -719,6 +719,10 @@
 "h": 630,
 "w": 1200
 },
+"/assets/img/og/produk-seotools.jpg": {
+"h": 630,
+"w": 1200
+},
 "/assets/img/og/produk-websekolah.jpg": {
 "h": 630,
 "w": 1200
@@ -1186,6 +1190,10 @@
 "/assets/img/products/ridesip-logo.webp": {
 "h": 200,
 "w": 200
+},
+"/assets/img/products/seotools-banner.webp": {
+"h": 675,
+"w": 1200
 },
 "/assets/img/products/websekolah-home.webp": {
 "h": 654,

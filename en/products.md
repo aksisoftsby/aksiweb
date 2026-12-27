@@ -65,6 +65,13 @@ translation_key: products-index
     <h2>Aksisoft ERP</h2>
     <p>Cloud ERP for growing businesses: sales, purchasing, multi-warehouse stock, automated accounting, CRM, HR, and team chat in one web app.</p>
     <a href="{{ '/en/products/aksisoft-erp/' | relative_url }}">Learn about Aksisoft ERP <span aria-hidden="true">↗</span></a>
+  </article>
+  <article class="product-index-card product-index-seotools">
+    <span class="product-card-no">08</span>
+    <span class="product-card-initial">SEO</span>
+    <h2>Aksisoft SEO Tools</h2>
+    <p>22 free browser-based SEO tools for on-page audits, page speed, robots.txt, XML sitemaps, keyword research, and markup generators — no account needed.</p>
+    <a href="{{ '/en/products/seotools/' | relative_url }}">Learn about SEO Tools <span aria-hidden="true">↗</span></a>
   </article></section>
 
 <section class="product-index-note reveal-section">

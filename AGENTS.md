@@ -273,6 +273,10 @@ Format entri: `YYYY-MM-DD · commit · ringkasan`. Tambah baris baru di **atas**
 - **Keputusan platform**: tetap Jekyll. Build 485 halaman selesai ±10 detik, tidak ada kebutuhan database; D1 tidak dipakai karena halaman ini statis dan tidak punya pencarian/form dinamis. Tidak pindah ke subdomain `en.` karena `/en/` sudah terindeks dan hreflang ID↔EN sudah berjalan.
 - Build: **485 halaman**, sitemap bertambah 102 URL, audit **BERSIH**.
 
+### 2026-12-27
+
+- **Produk baru: Aksisoft SEO Tools** (`/produk/seotools/`, EN `/en/products/seotools/`): 22 alat SEO gratis di browser tanpa daftar akun. Halaman produk ID + EN, kartu 08 di katalog `/produk/` dan `/en/products/`, entri menu Produk, `_data/products.json`, `_data/translations.yml`, serta seksi promo bergambar banner di beranda ID. Aset baru: `assets/img/products/seotools-banner.webp` (1200×675) dan `assets/img/og/produk-seotools.jpg` (1200×630).
+
 ### 2026-12-15
 
 - **Situs Inggris diposisikan ulang untuk pasar luar negeri** (bukan lagi terjemahan beranda ID): `/en/` menjual dua layanan inti — **Custom Website Development** dan **Custom Application Development** — sementara SEO, email marketing, ads, dan video turun menjadi layanan pendukung. Nav EN kini Services · Products · Portfolio · Pricing · Blog · About · Contact (item **Store** dihapus).

@@ -115,6 +115,8 @@ nav:
         url: /produk/ai-chat/
       - title: Aksisoft ERP
         url: /produk/aksisoft-erp/
+      - title: Aksisoft SEO Tools
+        url: /produk/seotools/
   - title: Toko Grosir
     url: https://tokogrosirbest.aksisoft.web.id/
     hide_parent: true
@@ -177,6 +179,8 @@ nav_en:
         url: /en/products/ai-chat/
       - title: Aksisoft ERP
         url: /en/products/aksisoft-erp/
+      - title: Aksisoft SEO Tools
+        url: /en/products/seotools/
   - title: Portfolio
     url: /en/portfolio/
   - title: Pricing

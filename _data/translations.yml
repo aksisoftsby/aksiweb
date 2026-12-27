@@ -79,6 +79,9 @@ product-muslimhub:
 product-ridesip:
   id: "/produk/ridesip/"
   en: "/en/products/ridesip/"
+product-seotools:
+  id: "/produk/seotools/"
+  en: "/en/products/seotools/"
 product-websekolah:
   id: "/produk/websekolah/"
   en: "/en/products/websekolah/"
